@@ -1,20 +1,38 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/south-africa/",
-  "page_title": "TOP 10 on Streaming in South Africa on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in South Africa on January 2, 2027",
   "region": "south-africa",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:05:19.163224+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:25:06.626825+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in South Africa on December 29, 2026",
+      "heading": "TOP Movies on Netflix in South Africa on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "One Last Shot",
+          "tmdb": {
+            "id": 1607127,
+            "media_type": "movie",
+            "release_date": "2026-09-22"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Focus",
+          "tmdb": {
+            "id": 256591,
+            "media_type": "movie",
+            "release_date": "2015-02-25"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Another Disaster Holiday",
           "tmdb": {
             "id": 1780021,
@@ -23,7 +41,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 4,
           "title": "Give Me Some Sugah",
           "tmdb": {
             "id": 1559982,
@@ -32,25 +50,16 @@
           }
         },
         {
-          "rank": 3,
-          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-          "tmdb": {
-            "id": 1457866,
-            "media_type": "movie",
-            "release_date": "2026-11-24"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Proxies",
-          "tmdb": {
-            "id": 1623160,
-            "media_type": "movie",
-            "release_date": "2026-12-11"
-          }
-        },
-        {
           "rank": 5,
+          "title": "Sonic the Hedgehog 2",
+          "tmdb": {
+            "id": 675353,
+            "media_type": "movie",
+            "release_date": "2022-03-30"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Bad Day",
           "tmdb": {
             "id": 1515392,
@@ -59,58 +68,49 @@
           }
         },
         {
-          "rank": 6,
-          "title": "King Arthur: Legend of the Sword",
-          "tmdb": {
-            "id": 274857,
-            "media_type": "movie",
-            "release_date": "2017-05-09"
-          }
-        },
-        {
           "rank": 7,
-          "title": "Mission: Cross 2",
+          "title": "Proxies",
           "tmdb": {
-            "id": 1579433,
+            "id": 1623160,
             "media_type": "movie",
-            "release_date": "2026-12-25"
+            "release_date": "2026-12-11"
           }
         },
         {
           "rank": 8,
-          "title": "Ray Gunn",
+          "title": "Repentance",
           "tmdb": {
-            "id": 940009,
+            "id": 80920,
             "media_type": "movie",
-            "release_date": "2026-12-02"
+            "release_date": "2014-02-28"
           }
         },
         {
           "rank": 9,
-          "title": "Top Gun: Maverick",
+          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
           "tmdb": {
-            "id": 361743,
+            "id": 1457866,
             "media_type": "movie",
-            "release_date": "2022-05-21"
+            "release_date": "2026-11-24"
           }
         },
         {
           "rank": 10,
-          "title": "Spider-Man: Brand New Day",
+          "title": "Revenge",
           "tmdb": {
-            "id": 969681,
+            "id": 1620334,
             "media_type": "movie",
-            "release_date": "2026-07-29"
+            "release_date": "2026-12-23"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in South Africa on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in South Africa on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -124,6 +124,15 @@
         },
         {
           "rank": 2,
+          "title": "Rick and Morty",
+          "tmdb": {
+            "id": 60625,
+            "media_type": "tv",
+            "release_date": "2013-12-02"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Love Is Blind: South Africa",
           "tmdb": {
             "id": 334629,
@@ -132,7 +141,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "Raising the Cannons",
           "tmdb": {
             "id": 342511,
@@ -141,7 +150,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "Lioness",
           "tmdb": {
             "id": 113962,
@@ -150,34 +159,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "From",
-          "tmdb": {
-            "id": 124364,
-            "media_type": "tv",
-            "release_date": "2022-02-20"
-          }
-        },
-        {
           "rank": 6,
-          "title": "Trinity",
-          "tmdb": {
-            "id": 294607,
-            "media_type": "tv",
-            "release_date": "2026-12-01"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Unaccustomed Earth",
-          "tmdb": {
-            "id": 289729,
-            "media_type": "tv",
-            "release_date": "2026-12-17"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Black Gold",
           "tmdb": {
             "id": 304401,
@@ -186,12 +168,30 @@
           }
         },
         {
-          "rank": 9,
-          "title": "How to Ruin Diwali: Meet the Parents",
+          "rank": 7,
+          "title": "From",
           "tmdb": {
-            "id": 336241,
+            "id": 124364,
             "media_type": "tv",
-            "release_date": "2026-10-30"
+            "release_date": "2022-02-20"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Trinity",
+          "tmdb": {
+            "id": 294607,
+            "media_type": "tv",
+            "release_date": "2026-12-01"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Four of Us",
+          "tmdb": {
+            "id": 327273,
+            "media_type": "tv",
+            "release_date": "2026-06-29"
           }
         },
         {
@@ -206,211 +206,11 @@
       ]
     },
     {
-      "catalog_id": "netflix.kids-movies",
-      "heading": "TOP Kids Movies on Netflix in South Africa on December 29, 2026",
-      "category": "kids movies",
-      "platform": "Netflix",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "Another Disaster Holiday",
-          "tmdb": {
-            "id": 1780021,
-            "media_type": "movie",
-            "release_date": "2026-12-11"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Ray Gunn",
-          "tmdb": {
-            "id": 940009,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Charlie and the Chocolate Factory",
-          "tmdb": {
-            "id": 118,
-            "media_type": "movie",
-            "release_date": "2005-07-13"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "The Grinch",
-          "tmdb": {
-            "id": 360920,
-            "media_type": "movie",
-            "release_date": "2018-11-08"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Despicable Me 4",
-          "tmdb": {
-            "id": 519182,
-            "media_type": "movie",
-            "release_date": "2024-06-20"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Steps",
-          "tmdb": {
-            "id": 1595124,
-            "media_type": "movie",
-            "release_date": "2026-11-20"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Dolphins: My Close Encounters",
-          "tmdb": {
-            "id": 1766439,
-            "media_type": "movie",
-            "release_date": "2026-09-28"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "PAW Patrol: The Movie",
-          "tmdb": {
-            "id": 675445,
-            "media_type": "movie",
-            "release_date": "2021-08-09"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Disaster Holiday",
-          "tmdb": {
-            "id": 1387866,
-            "media_type": "movie",
-            "release_date": "2024-12-12"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "KPop Demon Hunters",
-          "tmdb": {
-            "id": 803796,
-            "media_type": "movie",
-            "release_date": "2025-06-20"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "netflix.kids-tv-shows",
-      "heading": "TOP Kids TV Shows on Netflix in South Africa on December 29, 2026",
-      "category": "kids tv shows",
-      "platform": "Netflix",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "Sunshine Girls",
-          "tmdb": {
-            "id": 331822,
-            "media_type": "tv",
-            "release_date": "2026-12-15"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Ms. Rachel",
-          "tmdb": {
-            "id": 282238,
-            "media_type": "tv",
-            "release_date": "2025-01-27"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Cocomelon",
-          "tmdb": {
-            "id": 114718,
-            "media_type": "tv",
-            "release_date": "2020-05-31"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "CoComelon Lane",
-          "tmdb": {
-            "id": 209710,
-            "media_type": "tv",
-            "release_date": "2023-11-17"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Miraculous World: London, At the Edge of Time",
-          "tmdb": {
-            "id": 1147416,
-            "media_type": "movie",
-            "release_date": "2024-11-14"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Salish's 12 Games of Christmas",
-          "tmdb": {
-            "id": 341600,
-            "media_type": "tv",
-            "release_date": "2026-11-28"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Danny Go!",
-          "tmdb": {
-            "id": 258124,
-            "media_type": "tv",
-            "release_date": "2019-08-21"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Man Vs Baby",
-          "tmdb": {
-            "id": 279601,
-            "media_type": "tv",
-            "release_date": "2025-12-11"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Masha and the Bear",
-          "tmdb": {
-            "id": 46080,
-            "media_type": "tv",
-            "release_date": "2009-01-07"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Peppa Pig",
-          "tmdb": {
-            "id": 12225,
-            "media_type": "tv",
-            "release_date": "2004-05-31"
-          }
-        }
-      ]
-    },
-    {
       "catalog_id": "amazon-prime.overall",
-      "heading": "TOP Overall on Amazon Prime in South Africa on December 29, 2026",
+      "heading": "TOP Overall on Amazon Prime in South Africa on January 2, 2027",
       "category": "overall",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -424,33 +224,6 @@
         },
         {
           "rank": 2,
-          "title": "The Man with the Bag",
-          "tmdb": {
-            "id": 1137888,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "The Beast",
-          "tmdb": {
-            "id": 1185344,
-            "media_type": "movie",
-            "release_date": "2026-10-08"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Maxton Hall - The World Between Us",
-          "tmdb": {
-            "id": 250670,
-            "media_type": "tv",
-            "release_date": "2024-05-09"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Beast Games",
           "tmdb": {
             "id": 249522,
@@ -459,16 +232,34 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Clashing Through the Snow",
+          "rank": 3,
+          "title": "The Man with the Bag",
           "tmdb": {
-            "id": 1611767,
+            "id": 1137888,
             "media_type": "movie",
-            "release_date": "2026-11-11"
+            "release_date": "2026-12-02"
           }
         },
         {
-          "rank": 7,
+          "rank": 4,
+          "title": "The Beast",
+          "tmdb": {
+            "id": 1185344,
+            "media_type": "movie",
+            "release_date": "2026-10-08"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Your Mother Your Mother Your Mother",
+          "tmdb": {
+            "id": 1437396,
+            "media_type": "movie",
+            "release_date": "2026-09-25"
+          }
+        },
+        {
+          "rank": 6,
           "title": "The Mongoose",
           "tmdb": {
             "id": 1294189,
@@ -477,40 +268,45 @@
           }
         },
         {
+          "rank": 7,
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
+        },
+        {
           "rank": 8,
-          "title": "Harry Potter and the Philosopher's Stone",
+          "title": "Clashing Through the Snow",
           "tmdb": {
-            "id": 671,
+            "id": 1611767,
             "media_type": "movie",
-            "release_date": "2001-11-16"
+            "release_date": "2026-11-11"
           }
         },
         {
           "rank": 9,
-          "title": "Normal",
+          "title": "Maxton Hall - The World Between Us",
           "tmdb": {
-            "id": 1242332,
-            "media_type": "movie",
-            "release_date": "2026-04-16"
+            "id": 250670,
+            "media_type": "tv",
+            "release_date": "2024-05-09"
           }
         },
         {
           "rank": 10,
-          "title": "Oh. What. Fun.",
+          "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
-            "id": 1261825,
+            "id": 672,
             "media_type": "movie",
-            "release_date": "2025-12-02"
+            "release_date": "2002-11-13"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in South Africa on December 29, 2026",
+      "heading": "TOP Movies on Amazon Prime in South Africa on January 2, 2027",
       "category": "movies",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -542,11 +338,11 @@
         },
         {
           "rank": 4,
-          "title": "Clashing Through the Snow",
+          "title": "Your Mother Your Mother Your Mother",
           "tmdb": {
-            "id": 1611767,
+            "id": 1437396,
             "media_type": "movie",
-            "release_date": "2026-11-11"
+            "release_date": "2026-09-25"
           }
         },
         {
@@ -560,33 +356,20 @@
         },
         {
           "rank": 6,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 7,
-          "title": "Normal",
+          "title": "Clashing Through the Snow",
           "tmdb": {
-            "id": 1242332,
+            "id": 1611767,
             "media_type": "movie",
-            "release_date": "2026-04-16"
+            "release_date": "2026-11-11"
           }
         },
         {
           "rank": 8,
-          "title": "Oh. What. Fun.",
-          "tmdb": {
-            "id": 1261825,
-            "media_type": "movie",
-            "release_date": "2025-12-02"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
             "id": 672,
@@ -595,40 +378,49 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "A Working Man",
           "tmdb": {
             "id": 1197306,
             "media_type": "movie",
             "release_date": "2025-03-26"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Harry Potter and the Prisoner of Azkaban",
+          "tmdb": {
+            "id": 673,
+            "media_type": "movie",
+            "release_date": "2004-05-31"
+          }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in South Africa on December 29, 2026",
+      "heading": "TOP TV Shows on Amazon Prime in South Africa on January 2, 2027",
       "category": "tv shows",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Maxton Hall - The World Between Us",
-          "tmdb": {
-            "id": 250670,
-            "media_type": "tv",
-            "release_date": "2024-05-09"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Beast Games",
           "tmdb": {
             "id": 249522,
             "media_type": "tv",
             "release_date": "2024-12-19"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Maxton Hall - The World Between Us",
+          "tmdb": {
+            "id": 250670,
+            "media_type": "tv",
+            "release_date": "2024-05-09"
           }
         },
         {
@@ -642,11 +434,11 @@
         },
         {
           "rank": 4,
-          "title": "Off Campus",
+          "title": "Blade Runner 2099",
           "tmdb": {
-            "id": 273240,
+            "id": 171802,
             "media_type": "tv",
-            "release_date": "2026-05-13"
+            "release_date": "2026-11-24"
           }
         },
         {
@@ -660,11 +452,11 @@
         },
         {
           "rank": 6,
-          "title": "Blade Runner 2099",
+          "title": "Off Campus",
           "tmdb": {
-            "id": 171802,
+            "id": 273240,
             "media_type": "tv",
-            "release_date": "2026-11-24"
+            "release_date": "2026-05-13"
           }
         },
         {
@@ -678,57 +470,57 @@
         },
         {
           "rank": 8,
-          "title": "Sacred Jewel",
+          "title": "Carrie",
           "tmdb": {
-            "id": 258862,
+            "id": 288673,
             "media_type": "tv",
-            "release_date": "2026-12-05"
+            "release_date": "2026-10-07"
           }
         },
         {
           "rank": 9,
-          "title": "The Chosen",
+          "title": "One Night in Idaho: The College Murders",
           "tmdb": {
-            "id": 85077,
+            "id": 293691,
             "media_type": "tv",
-            "release_date": "2019-04-21"
+            "release_date": "2025-07-11"
           }
         },
         {
           "rank": 10,
-          "title": "The Better Sister",
+          "title": "Steal",
           "tmdb": {
-            "id": 253321,
+            "id": 254071,
             "media_type": "tv",
-            "release_date": "2025-05-29"
+            "release_date": "2026-01-21"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in South Africa on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in South Africa on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Catch Me If You Can",
+          "tmdb": {
+            "id": 640,
+            "media_type": "movie",
+            "release_date": "2002-12-16"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Way of the Warrior Kid",
           "tmdb": {
             "id": 1280115,
             "media_type": "movie",
             "release_date": "2026-11-24"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Matchbox the Movie",
-          "tmdb": {
-            "id": 1148365,
-            "media_type": "movie",
-            "release_date": "2026-10-05"
           }
         },
         {
@@ -742,11 +534,11 @@
         },
         {
           "rank": 4,
-          "title": "F1",
+          "title": "Matchbox the Movie",
           "tmdb": {
-            "id": 911430,
+            "id": 1148365,
             "media_type": "movie",
-            "release_date": "2025-06-25"
+            "release_date": "2026-10-05"
           }
         },
         {
@@ -760,6 +552,15 @@
         },
         {
           "rank": 6,
+          "title": "F1",
+          "tmdb": {
+            "id": 911430,
+            "media_type": "movie",
+            "release_date": "2025-06-25"
+          }
+        },
+        {
+          "rank": 7,
           "title": "The Gorge",
           "tmdb": {
             "id": 950396,
@@ -768,21 +569,12 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Luck",
-          "tmdb": {
-            "id": 585511,
-            "media_type": "movie",
-            "release_date": "2022-08-05"
-          }
-        },
-        {
           "rank": 8,
-          "title": "Men in Black",
+          "title": "The Family Plan",
           "tmdb": {
-            "id": 607,
+            "id": 1029575,
             "media_type": "movie",
-            "release_date": "1997-07-02"
+            "release_date": "2023-12-14"
           }
         },
         {
@@ -796,43 +588,25 @@
         },
         {
           "rank": 10,
-          "title": "The Family Plan",
+          "title": "Luck",
           "tmdb": {
-            "id": 1029575,
+            "id": 585511,
             "media_type": "movie",
-            "release_date": "2023-12-14"
+            "release_date": "2022-08-05"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in South Africa on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in South Africa on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Nocturne",
-          "tmdb": {
-            "id": 292741,
-            "media_type": "tv",
-            "release_date": "2026-10-29"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "12 12 12",
-          "tmdb": {
-            "id": 254630,
-            "media_type": "tv",
-            "release_date": "2026-11-12"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Stick",
           "tmdb": {
             "id": 248830,
@@ -841,7 +615,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 2,
           "title": "Bad Monkey",
           "tmdb": {
             "id": 130853,
@@ -850,21 +624,39 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Timberlake",
+          "rank": 3,
+          "title": "Nocturne",
           "tmdb": {
-            "id": 343253,
+            "id": 292741,
             "media_type": "tv",
-            "release_date": "2026-12-10"
+            "release_date": "2026-10-29"
           }
         },
         {
-          "rank": 6,
+          "rank": 4,
+          "title": "12 12 12",
+          "tmdb": {
+            "id": 254630,
+            "media_type": "tv",
+            "release_date": "2026-11-12"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Ted Lasso",
           "tmdb": {
             "id": 97546,
             "media_type": "tv",
             "release_date": "2020-08-14"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Timberlake",
+          "tmdb": {
+            "id": 343253,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
           }
         },
         {
@@ -907,10 +699,10 @@
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in South Africa on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in South Africa on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -924,20 +716,20 @@
         },
         {
           "rank": 2,
-          "title": "Heart of the Beast",
-          "tmdb": {
-            "id": 1263337,
-            "media_type": "movie",
-            "release_date": "2026-09-23"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Runner",
           "tmdb": {
             "id": 1377237,
             "media_type": "movie",
             "release_date": "2026-09-07"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Heart of the Beast",
+          "tmdb": {
+            "id": 1263337,
+            "media_type": "movie",
+            "release_date": "2026-09-23"
           }
         },
         {
@@ -951,11 +743,11 @@
         },
         {
           "rank": 5,
-          "title": "Verity",
+          "title": "Street Fighter",
           "tmdb": {
-            "id": 1283515,
+            "id": 1153576,
             "media_type": "movie",
-            "release_date": "2026-09-30"
+            "release_date": "2026-10-13"
           }
         },
         {
@@ -978,29 +770,29 @@
         },
         {
           "rank": 8,
-          "title": "Obsession",
+          "title": "Verity",
           "tmdb": {
-            "id": 1339713,
+            "id": 1283515,
             "media_type": "movie",
-            "release_date": "2026-05-13"
+            "release_date": "2026-09-30"
           }
         },
         {
           "rank": 9,
+          "title": "Digger",
+          "tmdb": {
+            "id": 1248832,
+            "media_type": "movie",
+            "release_date": "2026-09-28"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Mutiny",
           "tmdb": {
             "id": 1288445,
             "media_type": "movie",
             "release_date": "2026-08-19"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Once Upon a Time... in Hollywood",
-          "tmdb": {
-            "id": 466272,
-            "media_type": "movie",
-            "release_date": "2019-07-24"
           }
         }
       ]

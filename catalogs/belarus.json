@@ -1,16 +1,16 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/belarus/",
-  "page_title": "TOP 10 on Streaming in Belarus on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Belarus on January 2, 2027",
   "region": "belarus",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T21:56:27.656141+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:22:18.582495+00:00",
   "charts": [
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Belarus on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Belarus on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -24,15 +24,6 @@
         },
         {
           "rank": 2,
-          "title": "Mayday",
-          "tmdb": {
-            "id": 1137844,
-            "media_type": "movie",
-            "release_date": "2026-09-03"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Greyhound",
           "tmdb": {
             "id": 516486,
@@ -41,43 +32,7 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Napoleon",
-          "tmdb": {
-            "id": 753342,
-            "media_type": "movie",
-            "release_date": "2023-11-22"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Snoopy Presents: For Auld Lang Syne",
-          "tmdb": {
-            "id": 881211,
-            "media_type": "movie",
-            "release_date": "2021-12-09"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "A Charlie Brown Christmas",
-          "tmdb": {
-            "id": 13187,
-            "media_type": "movie",
-            "release_date": "1965-12-09"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Finch",
-          "tmdb": {
-            "id": 522402,
-            "media_type": "movie",
-            "release_date": "2021-11-04"
-          }
-        },
-        {
-          "rank": 8,
+          "rank": 3,
           "title": "Spirited",
           "tmdb": {
             "id": 632856,
@@ -86,12 +41,57 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 4,
+          "title": "Mayday",
+          "tmdb": {
+            "id": 1137844,
+            "media_type": "movie",
+            "release_date": "2026-09-03"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Snoopy Presents: 12 Days of Snoopy",
           "tmdb": {
             "id": 1780407,
             "media_type": "movie",
             "release_date": "2026-11-12"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Napoleon",
+          "tmdb": {
+            "id": 753342,
+            "media_type": "movie",
+            "release_date": "2023-11-22"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Way of the Warrior Kid",
+          "tmdb": {
+            "id": 1280115,
+            "media_type": "movie",
+            "release_date": "2026-11-24"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Tenzing",
+          "tmdb": {
+            "id": 1288069,
+            "media_type": "movie",
+            "release_date": "2026-10-09"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Luck",
+          "tmdb": {
+            "id": 585511,
+            "media_type": "movie",
+            "release_date": "2022-08-05"
           }
         },
         {
@@ -107,10 +107,10 @@
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Belarus on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Belarus on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -124,15 +124,6 @@
         },
         {
           "rank": 2,
-          "title": "Nocturne",
-          "tmdb": {
-            "id": 292741,
-            "media_type": "tv",
-            "release_date": "2026-10-29"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Ted Lasso",
           "tmdb": {
             "id": 97546,
@@ -141,52 +132,7 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Slow Horses",
-          "tmdb": {
-            "id": 95480,
-            "media_type": "tv",
-            "release_date": "2022-04-01"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Silo",
-          "tmdb": {
-            "id": 125988,
-            "media_type": "tv",
-            "release_date": "2023-05-04"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Timberlake",
-          "tmdb": {
-            "id": 343253,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Bad Monkey",
-          "tmdb": {
-            "id": 130853,
-            "media_type": "tv",
-            "release_date": "2024-08-13"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Foundation",
-          "tmdb": {
-            "id": 93740,
-            "media_type": "tv",
-            "release_date": "2021-09-23"
-          }
-        },
-        {
-          "rank": 9,
+          "rank": 3,
           "title": "Stick",
           "tmdb": {
             "id": 248830,
@@ -195,35 +141,116 @@
           }
         },
         {
-          "rank": 10,
-          "title": "For All Mankind",
+          "rank": 4,
+          "title": "Nocturne",
           "tmdb": {
-            "id": 87917,
+            "id": 292741,
             "media_type": "tv",
-            "release_date": "2019-11-01"
+            "release_date": "2026-10-29"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Bad Monkey",
+          "tmdb": {
+            "id": 130853,
+            "media_type": "tv",
+            "release_date": "2024-08-13"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Slow Horses",
+          "tmdb": {
+            "id": 95480,
+            "media_type": "tv",
+            "release_date": "2022-04-01"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Timberlake",
+          "tmdb": {
+            "id": 343253,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Dark Matter",
+          "tmdb": {
+            "id": 62425,
+            "media_type": "tv",
+            "release_date": "2015-06-12"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Silo",
+          "tmdb": {
+            "id": 125988,
+            "media_type": "tv",
+            "release_date": "2023-05-04"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Foundation",
+          "tmdb": {
+            "id": 93740,
+            "media_type": "tv",
+            "release_date": "2021-09-23"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Belarus on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Belarus on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Dune",
+          "title": "The Odyssey",
           "tmdb": {
-            "id": 438631,
+            "id": 1368337,
             "media_type": "movie",
-            "release_date": "2021-09-15"
+            "release_date": "2026-07-15"
           }
         },
         {
           "rank": 2,
+          "title": "Harry Potter and the Chamber of Secrets",
+          "tmdb": {
+            "id": 672,
+            "media_type": "movie",
+            "release_date": "2002-11-13"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "SPECTRE",
+          "tmdb": {
+            "id": 206647,
+            "media_type": "movie",
+            "release_date": "2015-10-26"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Michael",
+          "tmdb": {
+            "id": 936075,
+            "media_type": "movie",
+            "release_date": "2026-04-22"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "tmdb": {
             "id": 12445,
@@ -232,75 +259,48 @@
           }
         },
         {
-          "rank": 3,
-          "title": "The Matrix Resurrections",
-          "tmdb": {
-            "id": 624860,
-            "media_type": "movie",
-            "release_date": "2021-12-16"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "The Wild Robot",
-          "tmdb": {
-            "id": 1184918,
-            "media_type": "movie",
-            "release_date": "2024-09-12"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "A Bad Moms Christmas",
-          "tmdb": {
-            "id": 431530,
-            "media_type": "movie",
-            "release_date": "2017-08-04"
-          }
-        },
-        {
           "rank": 6,
-          "title": "Courageous",
+          "title": "Casino Royale",
           "tmdb": {
-            "id": 72213,
+            "id": 36557,
             "media_type": "movie",
-            "release_date": "2011-09-30"
+            "release_date": "2006-11-14"
           }
         },
         {
           "rank": 7,
-          "title": "Love Actually",
+          "title": "The Hobbit: The Battle of the Five Armies",
           "tmdb": {
-            "id": 508,
+            "id": 122917,
             "media_type": "movie",
-            "release_date": "2003-09-07"
+            "release_date": "2014-12-10"
           }
         },
         {
           "rank": 8,
-          "title": "Devil",
+          "title": "Harry Potter and the Half-Blood Prince",
           "tmdb": {
-            "id": 44040,
+            "id": 767,
             "media_type": "movie",
-            "release_date": "2010-09-16"
+            "release_date": "2009-07-15"
           }
         },
         {
           "rank": 9,
-          "title": "The Gentlemen",
+          "title": "Snatch",
           "tmdb": {
-            "id": 522627,
+            "id": 107,
             "media_type": "movie",
-            "release_date": "2020-01-01"
+            "release_date": "2000-09-01"
           }
         },
         {
           "rank": 10,
-          "title": "Interstellar",
+          "title": "Meet Joe Black",
           "tmdb": {
-            "id": 157336,
+            "id": 297,
             "media_type": "movie",
-            "release_date": "2014-11-04"
+            "release_date": "1998-11-12"
           }
         }
       ]

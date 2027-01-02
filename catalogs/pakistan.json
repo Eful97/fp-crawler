@@ -1,16 +1,16 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/pakistan/",
-  "page_title": "TOP 10 on Streaming in Pakistan on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Pakistan on January 2, 2027",
   "region": "pakistan",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:03:45.641726+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:24:40.491075+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Pakistan on December 29, 2026",
+      "heading": "TOP Movies on Netflix in Pakistan on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -24,24 +24,15 @@
         },
         {
           "rank": 2,
-          "title": "Adhure Hum Adhure Tum",
+          "title": "One Last Shot",
           "tmdb": {
-            "id": 1395907,
+            "id": 1607127,
             "media_type": "movie",
-            "release_date": "2026-12-24"
+            "release_date": "2026-09-22"
           }
         },
         {
           "rank": 3,
-          "title": "Chor Nikal Ke Bhaga 2",
-          "tmdb": {
-            "id": 1417487,
-            "media_type": "movie",
-            "release_date": "2026-12-16"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Nakhrewaalii",
           "tmdb": {
             "id": 1202167,
@@ -50,7 +41,25 @@
           }
         },
         {
+          "rank": 4,
+          "title": "Chor Nikal Ke Bhaga 2",
+          "tmdb": {
+            "id": 1417487,
+            "media_type": "movie",
+            "release_date": "2026-12-16"
+          }
+        },
+        {
           "rank": 5,
+          "title": "Adhure Hum Adhure Tum",
+          "tmdb": {
+            "id": 1395907,
+            "media_type": "movie",
+            "release_date": "2026-12-24"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Udta Teer",
           "tmdb": {
             "id": 1375156,
@@ -59,34 +68,7 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Proxies",
-          "tmdb": {
-            "id": 1623160,
-            "media_type": "movie",
-            "release_date": "2026-12-11"
-          }
-        },
-        {
           "rank": 7,
-          "title": "Hail Mary",
-          "tmdb": {
-            "id": 1704200,
-            "media_type": "movie",
-            "release_date": "2026-11-26"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Mission: Cross 2",
-          "tmdb": {
-            "id": 1579433,
-            "media_type": "movie",
-            "release_date": "2026-12-25"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Pehla Pyaar Doosri Baar",
           "tmdb": {
             "id": 1772549,
@@ -95,22 +77,40 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Drishyam: The Conclusion",
+          "rank": 8,
+          "title": "Hail Mary",
           "tmdb": {
-            "id": 1269325,
+            "id": 1704200,
             "media_type": "movie",
-            "release_date": "2026-10-01"
+            "release_date": "2026-11-26"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Proxies",
+          "tmdb": {
+            "id": 1623160,
+            "media_type": "movie",
+            "release_date": "2026-12-11"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Mission: Cross 2",
+          "tmdb": {
+            "id": 1579433,
+            "media_type": "movie",
+            "release_date": "2026-12-25"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Pakistan on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in Pakistan on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -133,15 +133,6 @@
         },
         {
           "rank": 3,
-          "title": "Unaccustomed Earth",
-          "tmdb": {
-            "id": 289729,
-            "media_type": "tv",
-            "release_date": "2026-12-17"
-          }
-        },
-        {
-          "rank": 4,
           "title": "O Saathi Re",
           "tmdb": {
             "id": 281722,
@@ -150,25 +141,25 @@
           }
         },
         {
-          "rank": 5,
-          "title": "MTV Roadies",
+          "rank": 4,
+          "title": "The Åre Murders",
           "tmdb": {
-            "id": 8426,
+            "id": 224021,
             "media_type": "tv",
-            "release_date": "2003-11-03"
+            "release_date": "2025-02-06"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Unaccustomed Earth",
+          "tmdb": {
+            "id": 289729,
+            "media_type": "tv",
+            "release_date": "2026-12-17"
           }
         },
         {
           "rank": 6,
-          "title": "Trinity",
-          "tmdb": {
-            "id": 294607,
-            "media_type": "tv",
-            "release_date": "2026-12-01"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Lupin",
           "tmdb": {
             "id": 96677,
@@ -177,7 +168,25 @@
           }
         },
         {
+          "rank": 7,
+          "title": "Trinity",
+          "tmdb": {
+            "id": 294607,
+            "media_type": "tv",
+            "release_date": "2026-12-01"
+          }
+        },
+        {
           "rank": 8,
+          "title": "Ishk Dum aur Idli Rasam",
+          "tmdb": {
+            "id": 323297,
+            "media_type": "tv",
+            "release_date": "2026-05-11"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Tantara",
           "tmdb": {
             "id": 256726,
@@ -186,31 +195,22 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Great Indian Kapil Show",
-          "tmdb": {
-            "id": 247769,
-            "media_type": "tv",
-            "release_date": "2024-03-30"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Ishk Dum aur Idli Rasam",
+          "title": "Dead-End Job",
           "tmdb": {
-            "id": 323297,
+            "id": 289517,
             "media_type": "tv",
-            "release_date": "2026-05-11"
+            "release_date": "2026-10-30"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.overall",
-      "heading": "TOP Overall on HBO Max in Pakistan on December 29, 2026",
+      "heading": "TOP Overall on HBO Max in Pakistan on January 2, 2027",
       "category": "overall",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -260,24 +260,6 @@
         },
         {
           "rank": 6,
-          "title": "Practical Magic 2",
-          "tmdb": {
-            "id": 1302904,
-            "media_type": "movie",
-            "release_date": "2026-09-09"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Gilded Age",
-          "tmdb": {
-            "id": 81723,
-            "media_type": "tv",
-            "release_date": "2022-01-24"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Harry Potter and the Order of the Phoenix",
           "tmdb": {
             "id": 675,
@@ -286,21 +268,39 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Harry Potter and the Philosopher's Stone",
+          "rank": 7,
+          "title": "Harry Potter and the Half-Blood Prince",
           "tmdb": {
-            "id": 671,
+            "id": 767,
             "media_type": "movie",
-            "release_date": "2001-11-16"
+            "release_date": "2009-07-15"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Harry Potter and the Deathly Hallows: Part 1",
+          "tmdb": {
+            "id": 12444,
+            "media_type": "movie",
+            "release_date": "2010-11-17"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Harry Potter and the Deathly Hallows: Part 2",
+          "tmdb": {
+            "id": 12445,
+            "media_type": "movie",
+            "release_date": "2011-07-12"
           }
         },
         {
           "rank": 10,
-          "title": "Dune: Prophecy",
+          "title": "Making Magic",
           "tmdb": {
-            "id": 90228,
+            "id": 346891,
             "media_type": "tv",
-            "release_date": "2024-11-17"
+            "release_date": "2026-12-28"
           }
         }
       ]

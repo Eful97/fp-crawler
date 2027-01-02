@@ -1,16 +1,16 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/kazakhstan/",
-  "page_title": "TOP 10 on Streaming in Kazakhstan on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Kazakhstan on January 2, 2027",
   "region": "kazakhstan",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:00:50.973925+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:23:42.297804+00:00",
   "charts": [
     {
       "catalog_id": "hbo-max.overall",
-      "heading": "TOP Overall on HBO Max in Kazakhstan on December 29, 2026",
+      "heading": "TOP Overall on HBO Max in Kazakhstan on January 2, 2027",
       "category": "overall",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -24,15 +24,6 @@
         },
         {
           "rank": 2,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
             "id": 672,
@@ -41,13 +32,18 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
             "id": 673,
             "media_type": "movie",
             "release_date": "2004-05-31"
           }
+        },
+        {
+          "rank": 4,
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 5,
@@ -69,11 +65,11 @@
         },
         {
           "rank": 7,
-          "title": "Practical Magic 2",
+          "title": "Making Magic",
           "tmdb": {
-            "id": 1302904,
-            "media_type": "movie",
-            "release_date": "2026-09-09"
+            "id": 346891,
+            "media_type": "tv",
+            "release_date": "2026-12-28"
           }
         },
         {
@@ -87,30 +83,30 @@
         },
         {
           "rank": 9,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "tmdb": {
             "id": 12444,
             "media_type": "movie",
             "release_date": "2010-11-17"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Harry Potter and the Deathly Hallows: Part 2",
+          "tmdb": {
+            "id": 12445,
+            "media_type": "movie",
+            "release_date": "2011-07-12"
+          }
         }
       ]
     },
     {
       "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in Kazakhstan on December 29, 2026",
+      "heading": "TOP Movies on Google in Kazakhstan on January 2, 2027",
       "category": "movies",
       "platform": "Google",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -142,6 +138,15 @@
         },
         {
           "rank": 4,
+          "title": "Ebenezer",
+          "tmdb": {
+            "id": 1567605,
+            "media_type": "movie",
+            "release_date": "2026-11-11"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Heart of the Beast",
           "tmdb": {
             "id": 1263337,
@@ -150,7 +155,16 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
+          "title": "Resident Evil",
+          "tmdb": {
+            "id": 1423191,
+            "media_type": "movie",
+            "release_date": "2026-09-16"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Other Mommy",
           "tmdb": {
             "id": 1400837,
@@ -159,7 +173,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 8,
           "title": "Obsession",
           "tmdb": {
             "id": 1339713,
@@ -168,16 +182,7 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Mutiny",
-          "tmdb": {
-            "id": 1288445,
-            "media_type": "movie",
-            "release_date": "2026-08-19"
-          }
-        },
-        {
-          "rank": 8,
+          "rank": 9,
           "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
           "tmdb": {
             "id": 695721,
@@ -186,21 +191,12 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Runner",
-          "tmdb": {
-            "id": 1377237,
-            "media_type": "movie",
-            "release_date": "2026-09-07"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Backrooms",
+          "title": "Mutiny",
           "tmdb": {
-            "id": 1083381,
+            "id": 1288445,
             "media_type": "movie",
-            "release_date": "2026-05-27"
+            "release_date": "2026-08-19"
           }
         }
       ]

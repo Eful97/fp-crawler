@@ -1,20 +1,38 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/luxembourg/",
-  "page_title": "TOP 10 on Streaming in Luxembourg on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Luxembourg on January 2, 2027",
   "region": "luxembourg",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:01:40.653211+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:28:46.121199+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Luxembourg on December 29, 2026",
+      "heading": "TOP Movies on Netflix in Luxembourg on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "One Last Shot",
+          "tmdb": {
+            "id": 1607127,
+            "media_type": "movie",
+            "release_date": "2026-09-22"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Sonic the Hedgehog 2",
+          "tmdb": {
+            "id": 675353,
+            "media_type": "movie",
+            "release_date": "2022-03-30"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Trust",
           "tmdb": {
             "id": 44945,
@@ -23,7 +41,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 4,
           "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
           "tmdb": {
             "id": 1457866,
@@ -32,30 +50,12 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 5,
           "title": "Proxies",
           "tmdb": {
             "id": 1623160,
             "media_type": "movie",
             "release_date": "2026-12-11"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Give Me Some Sugah",
-          "tmdb": {
-            "id": 1559982,
-            "media_type": "movie",
-            "release_date": "2026-12-16"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Revenge",
-          "tmdb": {
-            "id": 1620334,
-            "media_type": "movie",
-            "release_date": "2026-12-23"
           }
         },
         {
@@ -69,24 +69,15 @@
         },
         {
           "rank": 7,
-          "title": "Mission: Cross 2",
+          "title": "Revenge",
           "tmdb": {
-            "id": 1579433,
+            "id": 1620334,
             "media_type": "movie",
-            "release_date": "2026-12-25"
+            "release_date": "2026-12-23"
           }
         },
         {
           "rank": 8,
-          "title": "Ray Gunn",
-          "tmdb": {
-            "id": 940009,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Bad Day",
           "tmdb": {
             "id": 1515392,
@@ -95,22 +86,31 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Top Gun: Maverick",
+          "rank": 9,
+          "title": "Give Me Some Sugah",
           "tmdb": {
-            "id": 361743,
+            "id": 1559982,
             "media_type": "movie",
-            "release_date": "2022-05-21"
+            "release_date": "2026-12-16"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Ray Gunn",
+          "tmdb": {
+            "id": 940009,
+            "media_type": "movie",
+            "release_date": "2026-12-02"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Luxembourg on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in Luxembourg on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -133,15 +133,24 @@
         },
         {
           "rank": 3,
-          "title": "The Cage",
+          "title": "Rick and Morty",
           "tmdb": {
-            "id": 230003,
+            "id": 60625,
             "media_type": "tv",
-            "release_date": "2024-11-08"
+            "release_date": "2013-12-02"
           }
         },
         {
           "rank": 4,
+          "title": "Too Hot to Handle: Germany",
+          "tmdb": {
+            "id": 219053,
+            "media_type": "tv",
+            "release_date": "2023-02-28"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Grifters",
           "tmdb": {
             "id": 336108,
@@ -150,7 +159,16 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
+          "title": "The Cage",
+          "tmdb": {
+            "id": 230003,
+            "media_type": "tv",
+            "release_date": "2024-11-08"
+          }
+        },
+        {
+          "rank": 7,
           "title": "From",
           "tmdb": {
             "id": 124364,
@@ -159,7 +177,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 8,
           "title": "The Murder of JonBenét Ramsey",
           "tmdb": {
             "id": 270596,
@@ -168,7 +186,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 9,
           "title": "Les caméras cachées de François Damiens",
           "tmdb": {
             "id": 342320,
@@ -177,40 +195,22 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Between Lands",
-          "tmdb": {
-            "id": 233592,
-            "media_type": "tv",
-            "release_date": "2023-09-10"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Unaccustomed Earth",
-          "tmdb": {
-            "id": 289729,
-            "media_type": "tv",
-            "release_date": "2026-12-17"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Six Kings Slam",
+          "title": "Les caméras cachées de François Damiens, le best of",
           "tmdb": {
-            "id": 303214,
+            "id": 342320,
             "media_type": "tv",
-            "release_date": "2025-10-15"
+            "release_date": "2026-12-18"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in Luxembourg on December 29, 2026",
+      "heading": "TOP Movies on Disney+ in Luxembourg on January 2, 2027",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -242,24 +242,6 @@
         },
         {
           "rank": 4,
-          "title": "Avengers: Endgame",
-          "tmdb": {
-            "id": 299534,
-            "media_type": "movie",
-            "release_date": "2019-04-24"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "The Avengers",
-          "tmdb": {
-            "id": 24428,
-            "media_type": "movie",
-            "release_date": "2012-04-25"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Frozen II",
           "tmdb": {
             "id": 330457,
@@ -268,49 +250,67 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Avengers: Infinity War",
+          "rank": 5,
+          "title": "Ratatouille",
           "tmdb": {
-            "id": 299536,
+            "id": 2062,
             "media_type": "movie",
-            "release_date": "2018-04-25"
+            "release_date": "2007-06-28"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Top Gun: Maverick",
+          "tmdb": {
+            "id": 361743,
+            "media_type": "movie",
+            "release_date": "2022-05-21"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Zootopia 2",
+          "tmdb": {
+            "id": 1084242,
+            "media_type": "movie",
+            "release_date": "2025-11-26"
           }
         },
         {
           "rank": 8,
-          "title": "The Grinch",
+          "title": "The Avengers",
           "tmdb": {
-            "id": 360920,
+            "id": 24428,
             "media_type": "movie",
-            "release_date": "2018-11-08"
+            "release_date": "2012-04-25"
           }
         },
         {
           "rank": 9,
-          "title": "Avengers: Age of Ultron",
-          "tmdb": {
-            "id": 99861,
-            "media_type": "movie",
-            "release_date": "2015-04-22"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Moana",
           "tmdb": {
             "id": 1108427,
             "media_type": "movie",
             "release_date": "2026-07-08"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Avengers: Endgame",
+          "tmdb": {
+            "id": 299534,
+            "media_type": "movie",
+            "release_date": "2019-04-24"
+          }
         }
       ]
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in Luxembourg on December 29, 2026",
+      "heading": "TOP TV Shows on Disney+ in Luxembourg on January 2, 2027",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -333,15 +333,6 @@
         },
         {
           "rank": 3,
-          "title": "Percy Jackson and the Olympians",
-          "tmdb": {
-            "id": 103540,
-            "media_type": "tv",
-            "release_date": "2023-12-19"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Bluey Compilations",
           "tmdb": {
             "id": 328337,
@@ -350,43 +341,34 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Loki",
+          "rank": 4,
+          "title": "Animal Oddballs",
           "tmdb": {
-            "id": 84958,
+            "id": 343816,
             "media_type": "tv",
-            "release_date": "2021-06-09"
+            "release_date": "2026-12-26"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Percy Jackson and the Olympians",
+          "tmdb": {
+            "id": 103540,
+            "media_type": "tv",
+            "release_date": "2023-12-19"
           }
         },
         {
           "rank": 6,
-          "title": "VisionQuest",
+          "title": "9-1-1: Nashville",
           "tmdb": {
-            "id": 213375,
+            "id": 284838,
             "media_type": "tv",
-            "release_date": "2026-10-13"
+            "release_date": "2025-10-09"
           }
         },
         {
           "rank": 7,
-          "title": "Bluey",
-          "tmdb": {
-            "id": 82728,
-            "media_type": "tv",
-            "release_date": "2018-10-01"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "The Lowdown",
-          "tmdb": {
-            "id": 273247,
-            "media_type": "tv",
-            "release_date": "2025-09-23"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Charmed",
           "tmdb": {
             "id": 1981,
@@ -395,26 +377,53 @@
           }
         },
         {
-          "rank": 10,
-          "title": "9-1-1: Nashville",
+          "rank": 8,
+          "title": "Spidey and His Amazing Friends",
           "tmdb": {
-            "id": 284838,
+            "id": 127635,
             "media_type": "tv",
-            "release_date": "2025-10-09"
+            "release_date": "2021-08-06"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Dragon Ball Super: Beerus",
+          "tmdb": {
+            "id": 312359,
+            "media_type": "tv",
+            "release_date": "2026-10-11"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "VisionQuest",
+          "tmdb": {
+            "id": 213375,
+            "media_type": "tv",
+            "release_date": "2026-10-13"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Luxembourg on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Luxembourg on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Catch Me If You Can",
+          "tmdb": {
+            "id": 640,
+            "media_type": "movie",
+            "release_date": "2002-12-16"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Mayday",
           "tmdb": {
             "id": 1137844,
@@ -423,21 +432,12 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "Way of the Warrior Kid",
           "tmdb": {
             "id": 1280115,
             "media_type": "movie",
             "release_date": "2026-11-24"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "The Family Plan 2",
-          "tmdb": {
-            "id": 1363123,
-            "media_type": "movie",
-            "release_date": "2025-11-11"
           }
         },
         {
@@ -460,20 +460,20 @@
         },
         {
           "rank": 6,
+          "title": "Minority Report",
+          "tmdb": {
+            "id": 180,
+            "media_type": "movie",
+            "release_date": "2002-06-20"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Matchbox the Movie",
           "tmdb": {
             "id": 1148365,
             "media_type": "movie",
             "release_date": "2026-10-05"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Sunshine",
-          "tmdb": {
-            "id": 1272,
-            "media_type": "movie",
-            "release_date": "2007-04-05"
           }
         },
         {
@@ -487,30 +487,30 @@
         },
         {
           "rank": 9,
-          "title": "Spider-Man: Far from Home",
+          "title": "Sunshine",
           "tmdb": {
-            "id": 429617,
+            "id": 1272,
             "media_type": "movie",
-            "release_date": "2019-06-28"
+            "release_date": "2007-04-05"
           }
         },
         {
           "rank": 10,
-          "title": "Spirited",
+          "title": "Snoopy Presents: For Auld Lang Syne",
           "tmdb": {
-            "id": 632856,
+            "id": 881211,
             "media_type": "movie",
-            "release_date": "2022-11-10"
+            "release_date": "2021-12-09"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Luxembourg on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Luxembourg on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -524,11 +524,11 @@
         },
         {
           "rank": 2,
-          "title": "12 12 12",
+          "title": "Stick",
           "tmdb": {
-            "id": 254630,
+            "id": 248830,
             "media_type": "tv",
-            "release_date": "2026-11-12"
+            "release_date": "2025-06-03"
           }
         },
         {
@@ -542,24 +542,15 @@
         },
         {
           "rank": 4,
-          "title": "Timberlake",
+          "title": "12 12 12",
           "tmdb": {
-            "id": 343253,
+            "id": 254630,
             "media_type": "tv",
-            "release_date": "2026-12-10"
+            "release_date": "2026-11-12"
           }
         },
         {
           "rank": 5,
-          "title": "Stick",
-          "tmdb": {
-            "id": 248830,
-            "media_type": "tv",
-            "release_date": "2025-06-03"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Ted Lasso",
           "tmdb": {
             "id": 97546,
@@ -568,7 +559,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "Slow Horses",
           "tmdb": {
             "id": 95480,
@@ -577,12 +568,21 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "Silo",
           "tmdb": {
             "id": 125988,
             "media_type": "tv",
             "release_date": "2023-05-04"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Timberlake",
+          "tmdb": {
+            "id": 343253,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
           }
         },
         {
@@ -596,21 +596,21 @@
         },
         {
           "rank": 10,
-          "title": "For All Mankind",
+          "title": "Severance",
           "tmdb": {
-            "id": 87917,
+            "id": 95396,
             "media_type": "tv",
-            "release_date": "2019-11-01"
+            "release_date": "2022-02-17"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Luxembourg on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Luxembourg on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -633,24 +633,15 @@
         },
         {
           "rank": 3,
-          "title": "Tombé du ciel",
+          "title": "De Gaulle: Liberté",
           "tmdb": {
-            "id": 1564831,
+            "id": 1165369,
             "media_type": "movie",
-            "release_date": "2026-08-12"
+            "release_date": "2026-06-26"
           }
         },
         {
           "rank": 4,
-          "title": "Ebenezer",
-          "tmdb": {
-            "id": 1567605,
-            "media_type": "movie",
-            "release_date": "2026-11-11"
-          }
-        },
-        {
-          "rank": 5,
           "title": "The Invite",
           "tmdb": {
             "id": 950028,
@@ -659,12 +650,21 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Dune: Part Two",
+          "rank": 5,
+          "title": "De Gaulle: Résistance",
           "tmdb": {
-            "id": 693134,
+            "id": 1165366,
             "media_type": "movie",
-            "release_date": "2024-02-27"
+            "release_date": "2026-06-03"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Tombé du ciel",
+          "tmdb": {
+            "id": 1564831,
+            "media_type": "movie",
+            "release_date": "2026-08-12"
           }
         },
         {
@@ -678,39 +678,39 @@
         },
         {
           "rank": 8,
-          "title": "French Fried Vacation 2",
+          "title": "Ebenezer",
           "tmdb": {
-            "id": 33701,
+            "id": 1567605,
             "media_type": "movie",
-            "release_date": "1979-11-22"
+            "release_date": "2026-11-11"
           }
         },
         {
           "rank": 9,
-          "title": "Gran Torino",
+          "title": "Dune: Part Two",
           "tmdb": {
-            "id": 13223,
+            "id": 693134,
             "media_type": "movie",
-            "release_date": "2008-12-12"
+            "release_date": "2024-02-27"
           }
         },
         {
           "rank": 10,
-          "title": "Dune: Part Three",
+          "title": "Home Alone",
           "tmdb": {
-            "id": 1170608,
+            "id": 771,
             "media_type": "movie",
-            "release_date": "2026-12-15"
+            "release_date": "1990-11-16"
           }
         }
       ]
     },
     {
       "catalog_id": "rakuten-tv.movies",
-      "heading": "TOP Movies on Rakuten TV in Luxembourg on December 29, 2026",
+      "heading": "TOP Movies on Rakuten TV in Luxembourg on January 2, 2027",
       "category": "movies",
       "platform": "Rakuten TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -724,6 +724,15 @@
         },
         {
           "rank": 2,
+          "title": "Masters of the Universe",
+          "tmdb": {
+            "id": 454639,
+            "media_type": "movie",
+            "release_date": "2026-06-03"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Heart of the Beast",
           "tmdb": {
             "id": 1263337,
@@ -732,39 +741,30 @@
           }
         },
         {
-          "rank": 3,
-          "title": "De Gaulle: Liberté",
-          "tmdb": {
-            "id": 1165369,
-            "media_type": "movie",
-            "release_date": "2026-06-26"
-          }
-        },
-        {
           "rank": 4,
-          "title": "Resident Evil",
+          "title": "Ghost Soldier",
           "tmdb": {
-            "id": 1423191,
+            "id": 1562642,
             "media_type": "movie",
-            "release_date": "2026-09-16"
+            "release_date": "2026-11-04"
           }
         },
         {
           "rank": 5,
-          "title": "Forgotten Island",
+          "title": "Ebenezer",
           "tmdb": {
-            "id": 1465063,
+            "id": 1567605,
             "media_type": "movie",
-            "release_date": "2026-09-10"
+            "release_date": "2026-11-11"
           }
         },
         {
           "rank": 6,
-          "title": "Whalefall",
+          "title": "Moana",
           "tmdb": {
-            "id": 1255833,
+            "id": 1108427,
             "media_type": "movie",
-            "release_date": "2026-10-14"
+            "release_date": "2026-07-08"
           }
         },
         {
@@ -778,20 +778,20 @@
         },
         {
           "rank": 8,
-          "title": "Moana",
+          "title": "Whalefall",
           "tmdb": {
-            "id": 1108427,
+            "id": 1255833,
             "media_type": "movie",
-            "release_date": "2026-07-08"
+            "release_date": "2026-10-14"
           }
         },
         {
           "rank": 9,
-          "title": "George Michael: The Faith Tour",
+          "title": "Scary Movie",
           "tmdb": {
-            "id": 1649403,
+            "id": 1273221,
             "media_type": "movie",
-            "release_date": "2026-11-04"
+            "release_date": "2026-06-03"
           }
         },
         {

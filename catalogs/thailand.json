@@ -1,16 +1,16 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/thailand/",
-  "page_title": "TOP 10 on Streaming in the Thailand on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in the Thailand on January 2, 2027",
   "region": "thailand",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:06:10.297082+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:25:21.209287+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in the Thailand on December 29, 2026",
+      "heading": "TOP Movies on Netflix in the Thailand on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -24,15 +24,6 @@
         },
         {
           "rank": 2,
-          "title": "God Skin",
-          "tmdb": {
-            "id": 1278971,
-            "media_type": "movie",
-            "release_date": "2026-08-27"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Confessions of a Shaman",
           "tmdb": {
             "id": 1536008,
@@ -41,43 +32,34 @@
           }
         },
         {
-          "rank": 4,
-          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "rank": 3,
+          "title": "One Last Shot",
           "tmdb": {
-            "id": 1457866,
+            "id": 1607127,
             "media_type": "movie",
-            "release_date": "2026-11-24"
+            "release_date": "2026-09-22"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "God Skin",
+          "tmdb": {
+            "id": 1278971,
+            "media_type": "movie",
+            "release_date": "2026-08-27"
           }
         },
         {
           "rank": 5,
-          "title": "Mission: Cross",
+          "title": "The Rope Curse 4: Kuntilanak",
           "tmdb": {
-            "id": 1002088,
+            "id": 1433568,
             "media_type": "movie",
-            "release_date": "2024-08-08"
+            "release_date": "2026-08-27"
           }
         },
         {
           "rank": 6,
-          "title": "Ray Gunn",
-          "tmdb": {
-            "id": 940009,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
@@ -86,49 +68,67 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Proxies",
+          "rank": 7,
+          "title": "Mission: Cross",
           "tmdb": {
-            "id": 1623160,
+            "id": 1002088,
             "media_type": "movie",
-            "release_date": "2026-12-11"
+            "release_date": "2024-08-08"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Ray Gunn",
+          "tmdb": {
+            "id": 940009,
+            "media_type": "movie",
+            "release_date": "2026-12-02"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Dune",
+          "tmdb": {
+            "id": 438631,
+            "media_type": "movie",
+            "release_date": "2021-09-15"
           }
         },
         {
           "rank": 10,
-          "title": "Charlie and the Chocolate Factory",
+          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
           "tmdb": {
-            "id": 118,
+            "id": 1457866,
             "media_type": "movie",
-            "release_date": "2005-07-13"
+            "release_date": "2026-11-24"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in the Thailand on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in the Thailand on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Gift",
-          "tmdb": {
-            "id": 314647,
-            "media_type": "tv",
-            "release_date": "2026-04-12"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Purple Dahlia",
           "tmdb": {
             "id": 297430,
             "media_type": "tv",
             "release_date": "2026-12-24"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Gift",
+          "tmdb": {
+            "id": 302987,
+            "media_type": "tv",
+            "release_date": "2026-12-05"
           }
         },
         {
@@ -151,20 +151,20 @@
         },
         {
           "rank": 5,
+          "title": "We Live in Nanjing",
+          "tmdb": {
+            "id": 290897,
+            "media_type": "tv",
+            "release_date": "2026-12-31"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Necromancer",
           "tmdb": {
             "id": 311141,
             "media_type": "tv",
             "release_date": "2026-01-16"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Empress of Flames",
-          "tmdb": {
-            "id": 334379,
-            "media_type": "tv",
-            "release_date": "2026-12-03"
           }
         },
         {
@@ -187,11 +187,11 @@
         },
         {
           "rank": 9,
-          "title": "Firefly Wedding",
+          "title": "Empress of Flames",
           "tmdb": {
-            "id": 320909,
+            "id": 334379,
             "media_type": "tv",
-            "release_date": "2026-10-09"
+            "release_date": "2026-12-03"
           }
         },
         {
@@ -207,41 +207,28 @@
     },
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in the Thailand on December 29, 2026",
+      "heading": "TOP Movies on HBO Max in the Thailand on January 2, 2027",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Harry Potter and the Philosopher's Stone",
+          "title": "Obsession",
           "tmdb": {
-            "id": 671,
+            "id": 1339713,
             "media_type": "movie",
-            "release_date": "2001-11-16"
+            "release_date": "2026-05-13"
           }
         },
         {
           "rank": 2,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 3,
-          "title": "Scary Movie",
-          "tmdb": {
-            "id": 1273221,
-            "media_type": "movie",
-            "release_date": "2026-06-03"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
             "id": 673,
@@ -250,34 +237,16 @@
           }
         },
         {
+          "rank": 4,
+          "title": "Harry Potter and the Chamber of Secrets",
+          "tmdb": {
+            "id": 672,
+            "media_type": "movie",
+            "release_date": "2002-11-13"
+          }
+        },
+        {
           "rank": 5,
-          "title": "Harry Potter and the Chamber of Secrets",
-          "tmdb": {
-            "id": 672,
-            "media_type": "movie",
-            "release_date": "2002-11-13"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Harry Potter and the Chamber of Secrets",
-          "tmdb": {
-            "id": 672,
-            "media_type": "movie",
-            "release_date": "2002-11-13"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Harry Potter and the Goblet of Fire",
           "tmdb": {
             "id": 674,
@@ -286,186 +255,9 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Disclosure Day",
-          "tmdb": {
-            "id": 1275779,
-            "media_type": "movie",
-            "release_date": "2026-06-10"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Harry Potter and the Order of the Phoenix",
-          "tmdb": {
-            "id": 675,
-            "media_type": "movie",
-            "release_date": "2007-07-08"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in the Thailand on December 29, 2026",
-      "category": "tv shows",
-      "platform": "HBO Max",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "Harry Potter",
-          "tmdb": {
-            "id": 224377,
-            "media_type": "tv",
-            "release_date": "2026-12-25"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Signal",
-          "tmdb": {
-            "id": 64840,
-            "media_type": "tv",
-            "release_date": "2016-01-22"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "The Village Barber",
-          "tmdb": {
-            "id": 312826,
-            "media_type": "tv",
-            "release_date": "2026-01-30"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "The Gilded Age",
-          "tmdb": {
-            "id": 81723,
-            "media_type": "tv",
-            "release_date": "2022-01-24"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "On Your Ground",
-          "tmdb": {
-            "id": 302986,
-            "media_type": "tv",
-            "release_date": "2026-12-25"
-          }
-        },
-        {
           "rank": 6,
-          "title": "Dune: Prophecy",
-          "tmdb": {
-            "id": 90228,
-            "media_type": "tv",
-            "release_date": "2024-11-17"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Substitute",
-          "tmdb": {
-            "id": 303552,
-            "media_type": "tv",
-            "release_date": "2026-11-23"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "The Last of Us",
-          "tmdb": {
-            "id": 100088,
-            "media_type": "tv",
-            "release_date": "2023-01-15"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Harry Potter: The Official Series Podcast",
-          "tmdb": {
-            "id": 346530,
-            "media_type": "tv",
-            "release_date": "2026-12-25"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Heated Rivalry",
-          "tmdb": {
-            "id": 301507,
-            "media_type": "tv",
-            "release_date": "2025-11-28"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "amazon-prime.overall",
-      "heading": "TOP Overall on Amazon Prime in the Thailand on December 29, 2026",
-      "category": "overall",
-      "platform": "Amazon Prime",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "Sacred Jewel",
-          "tmdb": {
-            "id": 258862,
-            "media_type": "tv",
-            "release_date": "2026-12-05"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Nine to Six",
-          "tmdb": {
-            "id": 310209,
-            "media_type": "tv",
-            "release_date": "2026-11-25"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Verity",
-          "tmdb": {
-            "id": 1283515,
-            "media_type": "movie",
-            "release_date": "2026-09-30"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "The Man with the Bag",
-          "tmdb": {
-            "id": 1137888,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Love in Disguise",
-          "tmdb": {
-            "id": 303745,
-            "media_type": "tv",
-            "release_date": "2026-10-19"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 7,
@@ -474,106 +266,6 @@
             "id": 672,
             "media_type": "movie",
             "release_date": "2002-11-13"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Final Table",
-          "tmdb": {
-            "id": 316702,
-            "media_type": "tv",
-            "release_date": "2026-10-24"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Harry Potter and the Prisoner of Azkaban",
-          "tmdb": {
-            "id": 673,
-            "media_type": "movie",
-            "release_date": "2004-05-31"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Marry My Husband",
-          "tmdb": {
-            "id": 221851,
-            "media_type": "tv",
-            "release_date": "2024-01-01"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in the Thailand on December 29, 2026",
-      "category": "movies",
-      "platform": "Amazon Prime",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "Verity",
-          "tmdb": {
-            "id": 1283515,
-            "media_type": "movie",
-            "release_date": "2026-09-30"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "The Man with the Bag",
-          "tmdb": {
-            "id": 1137888,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Harry Potter and the Chamber of Secrets",
-          "tmdb": {
-            "id": 672,
-            "media_type": "movie",
-            "release_date": "2002-11-13"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Harry Potter and the Prisoner of Azkaban",
-          "tmdb": {
-            "id": 673,
-            "media_type": "movie",
-            "release_date": "2004-05-31"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Crime 101",
-          "tmdb": {
-            "id": 1171145,
-            "media_type": "movie",
-            "release_date": "2026-02-11"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Harry Potter and the Goblet of Fire",
-          "tmdb": {
-            "id": 674,
-            "media_type": "movie",
-            "release_date": "2005-11-16"
           }
         },
         {
@@ -596,25 +288,134 @@
         },
         {
           "rank": 10,
-          "title": "Project Hail Mary",
+          "title": "Scary Movie",
           "tmdb": {
-            "id": 687163,
+            "id": 1273221,
             "media_type": "movie",
-            "release_date": "2026-03-15"
+            "release_date": "2026-06-03"
           }
         }
       ]
     },
     {
-      "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in the Thailand on December 29, 2026",
+      "catalog_id": "hbo-max.series",
+      "heading": "TOP TV Shows on HBO Max in the Thailand on January 2, 2027",
       "category": "tv shows",
-      "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "platform": "HBO Max",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Harry Potter",
+          "tmdb": {
+            "id": 224377,
+            "media_type": "tv",
+            "release_date": "2026-12-25"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Making Magic",
+          "tmdb": {
+            "id": 346891,
+            "media_type": "tv",
+            "release_date": "2026-12-28"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Signal",
+          "tmdb": {
+            "id": 64840,
+            "media_type": "tv",
+            "release_date": "2016-01-22"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "The Legend of Kitchen Soldier",
+          "tmdb": {
+            "id": 295509,
+            "media_type": "tv",
+            "release_date": "2026-05-11"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "On Your Ground",
+          "tmdb": {
+            "id": 302986,
+            "media_type": "tv",
+            "release_date": "2026-12-25"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "House of the Dragon",
+          "tmdb": {
+            "id": 94997,
+            "media_type": "tv",
+            "release_date": "2022-08-21"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Substitute",
+          "tmdb": {
+            "id": 303552,
+            "media_type": "tv",
+            "release_date": "2026-11-23"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Lanterns",
+          "tmdb": {
+            "id": 95350,
+            "media_type": "tv",
+            "release_date": "2026-08-16"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Last of Us",
+          "tmdb": {
+            "id": 100088,
+            "media_type": "tv",
+            "release_date": "2023-01-15"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Friends",
+          "tmdb": {
+            "id": 1668,
+            "media_type": "tv",
+            "release_date": "1994-09-22"
+          }
+        }
+      ]
+    },
+    {
+      "catalog_id": "amazon-prime.overall",
+      "heading": "TOP Overall on Amazon Prime in the Thailand on January 2, 2027",
+      "category": "overall",
+      "platform": "Amazon Prime",
+      "date": "January 2, 2027",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
+          "title": "Nine to Six",
+          "tmdb": {
+            "id": 310209,
+            "media_type": "tv",
+            "release_date": "2026-11-25"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Sacred Jewel",
           "tmdb": {
             "id": 258862,
@@ -623,12 +424,195 @@
           }
         },
         {
+          "rank": 3,
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
+        },
+        {
+          "rank": 4,
+          "title": "Verity",
+          "tmdb": {
+            "id": 1283515,
+            "media_type": "movie",
+            "release_date": "2026-09-30"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Harry Potter and the Chamber of Secrets",
+          "tmdb": {
+            "id": 672,
+            "media_type": "movie",
+            "release_date": "2002-11-13"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "The Man with the Bag",
+          "tmdb": {
+            "id": 1137888,
+            "media_type": "movie",
+            "release_date": "2026-12-02"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Harry Potter and the Prisoner of Azkaban",
+          "tmdb": {
+            "id": 673,
+            "media_type": "movie",
+            "release_date": "2004-05-31"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Love in Disguise",
+          "tmdb": {
+            "id": 303745,
+            "media_type": "tv",
+            "release_date": "2026-10-19"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Harry Potter and the Goblet of Fire",
+          "tmdb": {
+            "id": 674,
+            "media_type": "movie",
+            "release_date": "2005-11-16"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Final Table",
+          "tmdb": {
+            "id": 316702,
+            "media_type": "tv",
+            "release_date": "2026-10-24"
+          }
+        }
+      ]
+    },
+    {
+      "catalog_id": "amazon-prime.movies",
+      "heading": "TOP Movies on Amazon Prime in the Thailand on January 2, 2027",
+      "category": "movies",
+      "platform": "Amazon Prime",
+      "date": "January 2, 2027",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
+        },
+        {
           "rank": 2,
+          "title": "Verity",
+          "tmdb": {
+            "id": 1283515,
+            "media_type": "movie",
+            "release_date": "2026-09-30"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Harry Potter and the Chamber of Secrets",
+          "tmdb": {
+            "id": 672,
+            "media_type": "movie",
+            "release_date": "2002-11-13"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "The Man with the Bag",
+          "tmdb": {
+            "id": 1137888,
+            "media_type": "movie",
+            "release_date": "2026-12-02"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Harry Potter and the Prisoner of Azkaban",
+          "tmdb": {
+            "id": 673,
+            "media_type": "movie",
+            "release_date": "2004-05-31"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Harry Potter and the Goblet of Fire",
+          "tmdb": {
+            "id": 674,
+            "media_type": "movie",
+            "release_date": "2005-11-16"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Harry Potter and the Order of the Phoenix",
+          "tmdb": {
+            "id": 675,
+            "media_type": "movie",
+            "release_date": "2007-07-08"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Project Hail Mary",
+          "tmdb": {
+            "id": 687163,
+            "media_type": "movie",
+            "release_date": "2026-03-15"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Harry Potter and the Half-Blood Prince",
+          "tmdb": {
+            "id": 767,
+            "media_type": "movie",
+            "release_date": "2009-07-15"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Crime 101",
+          "tmdb": {
+            "id": 1171145,
+            "media_type": "movie",
+            "release_date": "2026-02-11"
+          }
+        }
+      ]
+    },
+    {
+      "catalog_id": "amazon-prime.series",
+      "heading": "TOP TV Shows on Amazon Prime in the Thailand on January 2, 2027",
+      "category": "tv shows",
+      "platform": "Amazon Prime",
+      "date": "January 2, 2027",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
           "title": "Nine to Six",
           "tmdb": {
             "id": 310209,
             "media_type": "tv",
             "release_date": "2026-11-25"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Sacred Jewel",
+          "tmdb": {
+            "id": 258862,
+            "media_type": "tv",
+            "release_date": "2026-12-05"
           }
         },
         {
@@ -651,6 +635,15 @@
         },
         {
           "rank": 5,
+          "title": "Beast Games",
+          "tmdb": {
+            "id": 249522,
+            "media_type": "tv",
+            "release_date": "2024-12-19"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Marry My Husband",
           "tmdb": {
             "id": 221851,
@@ -659,7 +652,16 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
+          "title": "The Terminal List",
+          "tmdb": {
+            "id": 120911,
+            "media_type": "tv",
+            "release_date": "2022-06-30"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Tulsa King",
           "tmdb": {
             "id": 153312,
@@ -668,30 +670,12 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 9,
           "title": "The Lord of the Rings: The Rings of Power",
           "tmdb": {
             "id": 84773,
             "media_type": "tv",
             "release_date": "2022-09-01"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "From",
-          "tmdb": {
-            "id": 124364,
-            "media_type": "tv",
-            "release_date": "2022-02-20"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "The Terminal List",
-          "tmdb": {
-            "id": 120911,
-            "media_type": "tv",
-            "release_date": "2022-06-30"
           }
         },
         {
@@ -707,10 +691,10 @@
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in the Thailand on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in the Thailand on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -760,20 +744,20 @@
         },
         {
           "rank": 6,
+          "title": "Mayday",
+          "tmdb": {
+            "id": 1137844,
+            "media_type": "movie",
+            "release_date": "2026-09-03"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Matchbox the Movie",
           "tmdb": {
             "id": 1148365,
             "media_type": "movie",
             "release_date": "2026-10-05"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Snoopy Presents: 12 Days of Snoopy",
-          "tmdb": {
-            "id": 1780407,
-            "media_type": "movie",
-            "release_date": "2026-11-12"
           }
         },
         {
@@ -787,30 +771,30 @@
         },
         {
           "rank": 9,
+          "title": "Snoopy Presents: 12 Days of Snoopy",
+          "tmdb": {
+            "id": 1780407,
+            "media_type": "movie",
+            "release_date": "2026-11-12"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Finch",
           "tmdb": {
             "id": 522402,
             "media_type": "movie",
             "release_date": "2021-11-04"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Mayday",
-          "tmdb": {
-            "id": 1137844,
-            "media_type": "movie",
-            "release_date": "2026-09-03"
-          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in the Thailand on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in the Thailand on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -842,24 +826,6 @@
         },
         {
           "rank": 4,
-          "title": "Ted Lasso",
-          "tmdb": {
-            "id": 97546,
-            "media_type": "tv",
-            "release_date": "2020-08-14"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Slow Horses",
-          "tmdb": {
-            "id": 95480,
-            "media_type": "tv",
-            "release_date": "2022-04-01"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Stick",
           "tmdb": {
             "id": 248830,
@@ -868,16 +834,25 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Severance",
+          "rank": 5,
+          "title": "Ted Lasso",
           "tmdb": {
-            "id": 95396,
+            "id": 97546,
             "media_type": "tv",
-            "release_date": "2022-02-17"
+            "release_date": "2020-08-14"
           }
         },
         {
-          "rank": 8,
+          "rank": 6,
+          "title": "Slow Horses",
+          "tmdb": {
+            "id": 95480,
+            "media_type": "tv",
+            "release_date": "2022-04-01"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Timberlake",
           "tmdb": {
             "id": 343253,
@@ -886,12 +861,21 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Foundation",
+          "rank": 8,
+          "title": "Bad Monkey",
           "tmdb": {
-            "id": 93740,
+            "id": 130853,
             "media_type": "tv",
-            "release_date": "2021-09-23"
+            "release_date": "2024-08-13"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Severance",
+          "tmdb": {
+            "id": 95396,
+            "media_type": "tv",
+            "release_date": "2022-02-17"
           }
         },
         {
@@ -907,23 +891,14 @@
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in the Thailand on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in the Thailand on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 2,
           "title": "The Odyssey",
           "tmdb": {
             "id": 1368337,
@@ -932,16 +907,16 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Back to the Future",
+          "rank": 2,
+          "title": "Dune: Part Two",
           "tmdb": {
-            "id": 105,
+            "id": 693134,
             "media_type": "movie",
-            "release_date": "1985-07-03"
+            "release_date": "2024-02-27"
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Resident Evil",
           "tmdb": {
             "id": 1423191,
@@ -950,21 +925,30 @@
           }
         },
         {
+          "rank": 4,
+          "title": "Blue Moon",
+          "tmdb": {
+            "id": 1299655,
+            "media_type": "movie",
+            "release_date": "2025-10-17"
+          }
+        },
+        {
           "rank": 5,
+          "title": "Ghostbusters",
+          "tmdb": {
+            "id": 620,
+            "media_type": "movie",
+            "release_date": "1984-06-08"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Skyfall",
           "tmdb": {
             "id": 37724,
             "media_type": "movie",
             "release_date": "2012-10-24"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Tropic Thunder",
-          "tmdb": {
-            "id": 7446,
-            "media_type": "movie",
-            "release_date": "2008-08-09"
           }
         },
         {
@@ -978,48 +962,43 @@
         },
         {
           "rank": 8,
-          "title": "Heart of the Beast",
+          "title": "Project Hail Mary",
           "tmdb": {
-            "id": 1263337,
+            "id": 687163,
             "media_type": "movie",
-            "release_date": "2026-09-23"
+            "release_date": "2026-03-15"
           }
         },
         {
           "rank": 9,
+          "title": "22 Jump Street",
+          "tmdb": {
+            "id": 187017,
+            "media_type": "movie",
+            "release_date": "2014-06-05"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Obsession",
           "tmdb": {
             "id": 1339713,
             "media_type": "movie",
             "release_date": "2026-05-13"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Challengers",
-          "tmdb": {
-            "id": 937287,
-            "media_type": "movie",
-            "release_date": "2024-04-18"
-          }
         }
       ]
     },
     {
       "catalog_id": "trueid.movies",
-      "heading": "TOP Movies on TrueID in the Thailand on December 29, 2026",
+      "heading": "TOP Movies on TrueID in the Thailand on January 2, 2027",
       "category": "movies",
       "platform": "TrueID",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "สิ่งที่ Prompt ให้ไม่ได้",
-          "tmdb": null
-        },
-        {
-          "rank": 2,
           "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
           "tmdb": {
             "id": 1311031,
@@ -1028,17 +1007,17 @@
           }
         },
         {
+          "rank": 2,
+          "title": "สิ่งที่ Prompt ให้ไม่ได้",
+          "tmdb": null
+        },
+        {
           "rank": 3,
           "title": "เกษียณSmart : ชีวิตมูลค่าสูง",
           "tmdb": null
         },
         {
           "rank": 4,
-          "title": "Close Friend presented by TRUE 5G",
-          "tmdb": null
-        },
-        {
-          "rank": 5,
           "title": "Detective Conan Drama Special 1: The Letter of Challenge",
           "tmdb": {
             "id": 334118,
@@ -1047,7 +1026,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "Crayon Shin-chan the Movie: Our Dinosaur Diary",
           "tmdb": {
             "id": 1221404,
@@ -1056,7 +1035,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "Jumanji: The Next Level",
           "tmdb": {
             "id": 512200,
@@ -1065,32 +1044,41 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "Special EP | Good Doctor",
           "tmdb": null
         },
         {
+          "rank": 8,
+          "title": "Resident Evil",
+          "tmdb": {
+            "id": 1423191,
+            "media_type": "movie",
+            "release_date": "2026-09-16"
+          }
+        },
+        {
           "rank": 9,
-          "title": "Home: Short film",
-          "tmdb": null
+          "title": "Detective Conan Drama Special 2: Confrontation With the Men in Black",
+          "tmdb": {
+            "id": 47338,
+            "media_type": "movie",
+            "release_date": "2007-12-17"
+          }
         },
         {
           "rank": 10,
-          "title": "The Undertaker",
-          "tmdb": {
-            "id": 1113119,
-            "media_type": "movie",
-            "release_date": "2023-10-05"
-          }
+          "title": "เกษียณSmart : เกษียณที่ไม่มีวันหมดอายุ",
+          "tmdb": null
         }
       ]
     },
     {
       "catalog_id": "trueid.series",
-      "heading": "TOP TV Shows on TrueID in the Thailand on December 29, 2026",
+      "heading": "TOP TV Shows on TrueID in the Thailand on January 2, 2027",
       "category": "tv shows",
       "platform": "TrueID",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1140,29 +1128,6 @@
         },
         {
           "rank": 6,
-          "title": "Good Doctor",
-          "tmdb": {
-            "id": 57647,
-            "media_type": "tv",
-            "release_date": "2013-08-05"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Celebrities",
-          "tmdb": null
-        },
-        {
-          "rank": 8,
-          "title": "Glory",
-          "tmdb": {
-            "id": 284512,
-            "media_type": "tv",
-            "release_date": "2025-12-29"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Vivant",
           "tmdb": {
             "id": 218038,
@@ -1171,18 +1136,45 @@
           }
         },
         {
-          "rank": 10,
-          "title": "The Little Mission",
+          "rank": 7,
+          "title": "Glory",
+          "tmdb": {
+            "id": 284512,
+            "media_type": "tv",
+            "release_date": "2025-12-29"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Good Doctor",
+          "tmdb": {
+            "id": 57647,
+            "media_type": "tv",
+            "release_date": "2013-08-05"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Celebrities",
           "tmdb": null
+        },
+        {
+          "rank": 10,
+          "title": "The Rebel Princess",
+          "tmdb": {
+            "id": 116293,
+            "media_type": "tv",
+            "release_date": "2021-01-09"
+          }
         }
       ]
     },
     {
       "catalog_id": "viu.series",
-      "heading": "TOP TV Shows on Viu in the Thailand on December 29, 2026",
+      "heading": "TOP TV Shows on Viu in the Thailand on January 2, 2027",
       "category": "tv shows",
       "platform": "Viu",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {

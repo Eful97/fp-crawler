@@ -1,20 +1,29 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/bahamas/",
-  "page_title": "TOP 10 on Streaming in the Bahamas on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in the Bahamas on January 2, 2027",
   "region": "bahamas",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T21:56:09.459201+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:22:08.728974+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in the Bahamas on December 29, 2026",
+      "heading": "TOP Movies on Netflix in the Bahamas on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Repentance",
+          "tmdb": {
+            "id": 80920,
+            "media_type": "movie",
+            "release_date": "2014-02-28"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Superman",
           "tmdb": {
             "id": 1061474,
@@ -23,7 +32,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "Give Me Some Sugah",
           "tmdb": {
             "id": 1559982,
@@ -32,7 +41,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "Mission: Cross 2",
           "tmdb": {
             "id": 1579433,
@@ -41,25 +50,7 @@
           }
         },
         {
-          "rank": 4,
-          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-          "tmdb": {
-            "id": 1457866,
-            "media_type": "movie",
-            "release_date": "2026-11-24"
-          }
-        },
-        {
           "rank": 5,
-          "title": "The Replacement Killers",
-          "tmdb": {
-            "id": 11702,
-            "media_type": "movie",
-            "release_date": "1998-02-06"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Revenge",
           "tmdb": {
             "id": 1620334,
@@ -68,21 +59,30 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Ray Gunn",
+          "rank": 6,
+          "title": "Surf's Up 2: WaveMania",
           "tmdb": {
-            "id": 940009,
+            "id": 411840,
             "media_type": "movie",
-            "release_date": "2026-12-02"
+            "release_date": "2017-01-26"
           }
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "Bad Day",
           "tmdb": {
             "id": 1515392,
             "media_type": "movie",
             "release_date": "2026-12-11"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Grinch",
+          "tmdb": {
+            "id": 360920,
+            "media_type": "movie",
+            "release_date": "2018-11-08"
           }
         },
         {
@@ -96,34 +96,25 @@
         },
         {
           "rank": 10,
-          "title": "The Grinch",
+          "title": "Ray Gunn",
           "tmdb": {
-            "id": 360920,
+            "id": 940009,
             "media_type": "movie",
-            "release_date": "2018-11-08"
+            "release_date": "2026-12-02"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in the Bahamas on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in the Bahamas on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Raw",
-          "tmdb": {
-            "id": 4656,
-            "media_type": "tv",
-            "release_date": "1993-01-11"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Emily in Paris",
           "tmdb": {
             "id": 82596,
@@ -132,7 +123,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 2,
           "title": "Raising the Cannons",
           "tmdb": {
             "id": 342511,
@@ -141,7 +132,25 @@
           }
         },
         {
+          "rank": 3,
+          "title": "Rick and Morty",
+          "tmdb": {
+            "id": 60625,
+            "media_type": "tv",
+            "release_date": "2013-12-02"
+          }
+        },
+        {
           "rank": 4,
+          "title": "The Åre Murders",
+          "tmdb": {
+            "id": 224021,
+            "media_type": "tv",
+            "release_date": "2025-02-06"
+          }
+        },
+        {
+          "rank": 5,
           "title": "The Rookie",
           "tmdb": {
             "id": 79744,
@@ -150,7 +159,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "Trinity",
           "tmdb": {
             "id": 294607,
@@ -159,7 +168,16 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
+          "title": "Between Lands",
+          "tmdb": {
+            "id": 233592,
+            "media_type": "tv",
+            "release_date": "2023-09-10"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Will Trent",
           "tmdb": {
             "id": 208569,
@@ -168,62 +186,35 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Murder of JonBenét Ramsey",
-          "tmdb": {
-            "id": 270596,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Power",
-          "tmdb": {
-            "id": 54650,
-            "media_type": "tv",
-            "release_date": "2014-06-07"
-          }
-        },
-        {
           "rank": 9,
-          "title": "Collect & Praise",
+          "title": "Coulda Been Records Auditions",
           "tmdb": {
-            "id": 340862,
+            "id": 347779,
             "media_type": "tv",
-            "release_date": "2026-12-01"
+            "release_date": null
           }
         },
         {
           "rank": 10,
-          "title": "The Åre Murders",
+          "title": "New Amsterdam",
           "tmdb": {
-            "id": 224021,
+            "id": 80350,
             "media_type": "tv",
-            "release_date": "2025-02-06"
+            "release_date": "2018-09-25"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in the Bahamas on December 29, 2026",
+      "heading": "TOP Movies on HBO Max in the Bahamas on January 2, 2027",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Spider-Man: Brand New Day",
-          "tmdb": {
-            "id": 969681,
-            "media_type": "movie",
-            "release_date": "2026-07-29"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Michael",
           "tmdb": {
             "id": 936075,
@@ -232,7 +223,21 @@
           }
         },
         {
+          "rank": 2,
+          "title": "Spider-Man: Brand New Day",
+          "tmdb": {
+            "id": 969681,
+            "media_type": "movie",
+            "release_date": "2026-07-29"
+          }
+        },
+        {
           "rank": 3,
+          "title": "New Year&#39;s Eve",
+          "tmdb": null
+        },
+        {
+          "rank": 4,
           "title": "Resident Evil",
           "tmdb": {
             "id": 1423191,
@@ -241,16 +246,21 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Harry Potter and the Philosopher's Stone",
+          "rank": 5,
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
+        },
+        {
+          "rank": 6,
+          "title": "Lockout",
           "tmdb": {
-            "id": 671,
+            "id": 81796,
             "media_type": "movie",
-            "release_date": "2001-11-16"
+            "release_date": "2012-04-12"
           }
         },
         {
-          "rank": 5,
+          "rank": 7,
           "title": "Practical Magic 2",
           "tmdb": {
             "id": 1302904,
@@ -259,30 +269,12 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
           "rank": 8,
-          "title": "Harry Potter and the Chamber of Secrets",
+          "title": "Knock at the Cabin",
           "tmdb": {
-            "id": 672,
+            "id": 631842,
             "media_type": "movie",
-            "release_date": "2002-11-13"
+            "release_date": "2023-02-01"
           }
         },
         {
@@ -296,21 +288,21 @@
         },
         {
           "rank": 10,
-          "title": "Forbidden Fruits",
+          "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
-            "id": 1450527,
+            "id": 672,
             "media_type": "movie",
-            "release_date": "2026-03-26"
+            "release_date": "2002-11-13"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in the Bahamas on December 29, 2026",
+      "heading": "TOP TV Shows on HBO Max in the Bahamas on January 2, 2027",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -342,15 +334,6 @@
         },
         {
           "rank": 4,
-          "title": "Georgie & Mandy's First Marriage",
-          "tmdb": {
-            "id": 243875,
-            "media_type": "tv",
-            "release_date": "2024-10-17"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Line of Fire",
           "tmdb": {
             "id": 321958,
@@ -359,7 +342,43 @@
           }
         },
         {
+          "rank": 5,
+          "title": "The Pitt",
+          "tmdb": {
+            "id": 250307,
+            "media_type": "tv",
+            "release_date": "2025-01-09"
+          }
+        },
+        {
           "rank": 6,
+          "title": "Georgie & Mandy's First Marriage",
+          "tmdb": {
+            "id": 243875,
+            "media_type": "tv",
+            "release_date": "2024-10-17"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Next Level Chef",
+          "tmdb": {
+            "id": 129500,
+            "media_type": "tv",
+            "release_date": "2022-01-02"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Making Magic",
+          "tmdb": {
+            "id": 346891,
+            "media_type": "tv",
+            "release_date": "2026-12-28"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Dragon Ball Super: Beerus",
           "tmdb": {
             "id": 312359,
@@ -368,49 +387,22 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Dune: Prophecy",
-          "tmdb": {
-            "id": 90228,
-            "media_type": "tv",
-            "release_date": "2024-11-17"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "It's Florida, Man.",
-          "tmdb": {
-            "id": 273801,
-            "media_type": "tv",
-            "release_date": "2024-10-18"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Strike",
-          "tmdb": {
-            "id": 72748,
-            "media_type": "tv",
-            "release_date": "2017-08-27"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Heated Rivalry",
+          "title": "Entourage",
           "tmdb": {
-            "id": 301507,
+            "id": 1940,
             "media_type": "tv",
-            "release_date": "2025-11-28"
+            "release_date": "2004-07-18"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in the Bahamas on December 29, 2026",
+      "heading": "TOP Movies on Disney+ in the Bahamas on January 2, 2027",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -433,15 +425,6 @@
         },
         {
           "rank": 3,
-          "title": "The Avengers",
-          "tmdb": {
-            "id": 24428,
-            "media_type": "movie",
-            "release_date": "2012-04-25"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Avengers: Endgame",
           "tmdb": {
             "id": 299534,
@@ -450,25 +433,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Deadpool & Wolverine",
-          "tmdb": {
-            "id": 533535,
-            "media_type": "movie",
-            "release_date": "2024-07-24"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Fantastic 4: First Steps",
-          "tmdb": {
-            "id": 617126,
-            "media_type": "movie",
-            "release_date": "2025-07-23"
-          }
-        },
-        {
-          "rank": 7,
+          "rank": 4,
           "title": "Ratatouille",
           "tmdb": {
             "id": 2062,
@@ -477,16 +442,25 @@
           }
         },
         {
-          "rank": 8,
-          "title": "The Dog Stars",
+          "rank": 5,
+          "title": "The Avengers",
           "tmdb": {
-            "id": 1384216,
+            "id": 24428,
             "media_type": "movie",
-            "release_date": "2026-08-26"
+            "release_date": "2012-04-25"
           }
         },
         {
-          "rank": 9,
+          "rank": 6,
+          "title": "Deadpool & Wolverine",
+          "tmdb": {
+            "id": 533535,
+            "media_type": "movie",
+            "release_date": "2024-07-24"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Avengers: Age of Ultron",
           "tmdb": {
             "id": 99861,
@@ -495,22 +469,40 @@
           }
         },
         {
-          "rank": 10,
-          "title": "The Grinch",
+          "rank": 8,
+          "title": "Iron Man",
           "tmdb": {
-            "id": 360920,
+            "id": 1726,
             "media_type": "movie",
-            "release_date": "2018-11-08"
+            "release_date": "2008-04-30"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Fantastic 4: First Steps",
+          "tmdb": {
+            "id": 617126,
+            "media_type": "movie",
+            "release_date": "2025-07-23"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Captain America: Civil War",
+          "tmdb": {
+            "id": 271110,
+            "media_type": "movie",
+            "release_date": "2016-04-27"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in the Bahamas on December 29, 2026",
+      "heading": "TOP TV Shows on Disney+ in the Bahamas on January 2, 2027",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -533,33 +525,6 @@
         },
         {
           "rank": 3,
-          "title": "The Remarried Empress",
-          "tmdb": {
-            "id": 279246,
-            "media_type": "tv",
-            "release_date": "2026-11-03"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "VisionQuest",
-          "tmdb": {
-            "id": 213375,
-            "media_type": "tv",
-            "release_date": "2026-10-13"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Percy Jackson and the Olympians",
-          "tmdb": {
-            "id": 103540,
-            "media_type": "tv",
-            "release_date": "2023-12-19"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Bluey",
           "tmdb": {
             "id": 82728,
@@ -568,25 +533,34 @@
           }
         },
         {
+          "rank": 4,
+          "title": "The Remarried Empress",
+          "tmdb": {
+            "id": 279246,
+            "media_type": "tv",
+            "release_date": "2026-11-03"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Bluey Compilations",
+          "tmdb": {
+            "id": 328337,
+            "media_type": "tv",
+            "release_date": "2026-07-02"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "VisionQuest",
+          "tmdb": {
+            "id": 213375,
+            "media_type": "tv",
+            "release_date": "2026-10-13"
+          }
+        },
+        {
           "rank": 7,
-          "title": "Tokyo Revengers",
-          "tmdb": {
-            "id": 105009,
-            "media_type": "tv",
-            "release_date": "2021-04-11"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Malcolm in the Middle",
-          "tmdb": {
-            "id": 2004,
-            "media_type": "tv",
-            "release_date": "2000-01-09"
-          }
-        },
-        {
-          "rank": 9,
           "title": "The Simpsons",
           "tmdb": {
             "id": 456,
@@ -595,80 +569,62 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Bluey Compilations",
+          "rank": 8,
+          "title": "Percy Jackson and the Olympians",
           "tmdb": {
-            "id": 328337,
+            "id": 103540,
             "media_type": "tv",
-            "release_date": "2026-07-02"
+            "release_date": "2023-12-19"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Malcolm in the Middle",
+          "tmdb": {
+            "id": 2004,
+            "media_type": "tv",
+            "release_date": "2000-01-09"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Miraculous: Tales of Ladybug & Cat Noir",
+          "tmdb": {
+            "id": 65334,
+            "media_type": "tv",
+            "release_date": "2015-10-19"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in the Bahamas on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in the Bahamas on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Fountain of Youth",
+          "title": "Catch Me If You Can",
           "tmdb": {
-            "id": 1098006,
+            "id": 640,
             "media_type": "movie",
-            "release_date": "2025-05-19"
+            "release_date": "2002-12-16"
           }
         },
         {
           "rank": 2,
-          "title": "Way of the Warrior Kid",
+          "title": "Ghosted",
           "tmdb": {
-            "id": 1280115,
+            "id": 868759,
             "media_type": "movie",
-            "release_date": "2026-11-24"
+            "release_date": "2023-04-18"
           }
         },
         {
           "rank": 3,
-          "title": "Matchbox the Movie",
-          "tmdb": {
-            "id": 1148365,
-            "media_type": "movie",
-            "release_date": "2026-10-05"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Spider-Man: Far from Home",
-          "tmdb": {
-            "id": 429617,
-            "media_type": "movie",
-            "release_date": "2019-06-28"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Mayday",
-          "tmdb": {
-            "id": 1137844,
-            "media_type": "movie",
-            "release_date": "2026-09-03"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Luck",
-          "tmdb": {
-            "id": 585511,
-            "media_type": "movie",
-            "release_date": "2022-08-05"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Men in Black",
           "tmdb": {
             "id": 607,
@@ -677,40 +633,76 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Sherlock Holmes",
+          "rank": 4,
+          "title": "The Proposal",
           "tmdb": {
-            "id": 10528,
+            "id": 18240,
             "media_type": "movie",
-            "release_date": "2009-12-23"
+            "release_date": "2009-06-02"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "F1",
+          "tmdb": {
+            "id": 911430,
+            "media_type": "movie",
+            "release_date": "2025-06-25"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Way of the Warrior Kid",
+          "tmdb": {
+            "id": 1280115,
+            "media_type": "movie",
+            "release_date": "2026-11-24"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Fountain of Youth",
+          "tmdb": {
+            "id": 1098006,
+            "media_type": "movie",
+            "release_date": "2025-05-19"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Matchbox the Movie",
+          "tmdb": {
+            "id": 1148365,
+            "media_type": "movie",
+            "release_date": "2026-10-05"
           }
         },
         {
           "rank": 9,
-          "title": "The Lost Bus",
+          "title": "The Family Plan 2",
           "tmdb": {
-            "id": 1236470,
+            "id": 1363123,
             "media_type": "movie",
-            "release_date": "2025-09-19"
+            "release_date": "2025-11-11"
           }
         },
         {
           "rank": 10,
-          "title": "A Charlie Brown Christmas",
+          "title": "Sunshine",
           "tmdb": {
-            "id": 13187,
+            "id": 1272,
             "media_type": "movie",
-            "release_date": "1965-12-09"
+            "release_date": "2007-04-05"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in the Bahamas on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in the Bahamas on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -724,11 +716,11 @@
         },
         {
           "rank": 2,
-          "title": "Nocturne",
+          "title": "Silo",
           "tmdb": {
-            "id": 292741,
+            "id": 125988,
             "media_type": "tv",
-            "release_date": "2026-10-29"
+            "release_date": "2023-05-04"
           }
         },
         {
@@ -742,15 +734,6 @@
         },
         {
           "rank": 4,
-          "title": "Swagger",
-          "tmdb": {
-            "id": 94245,
-            "media_type": "tv",
-            "release_date": "2021-10-29"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Stick",
           "tmdb": {
             "id": 248830,
@@ -759,7 +742,25 @@
           }
         },
         {
+          "rank": 5,
+          "title": "Nocturne",
+          "tmdb": {
+            "id": 292741,
+            "media_type": "tv",
+            "release_date": "2026-10-29"
+          }
+        },
+        {
           "rank": 6,
+          "title": "Invasion",
+          "tmdb": {
+            "id": 127235,
+            "media_type": "tv",
+            "release_date": "2021-10-21"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Timberlake",
           "tmdb": {
             "id": 343253,
@@ -768,25 +769,7 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Silo",
-          "tmdb": {
-            "id": 125988,
-            "media_type": "tv",
-            "release_date": "2023-05-04"
-          }
-        },
-        {
           "rank": 8,
-          "title": "Hijack",
-          "tmdb": {
-            "id": 198102,
-            "media_type": "tv",
-            "release_date": "2023-06-28"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Dark Matter",
           "tmdb": {
             "id": 62425,
@@ -795,12 +778,21 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Slow Horses",
+          "rank": 9,
+          "title": "Swagger",
           "tmdb": {
-            "id": 95480,
+            "id": 94245,
             "media_type": "tv",
-            "release_date": "2022-04-01"
+            "release_date": "2021-10-29"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Last Seen",
+          "tmdb": {
+            "id": 258230,
+            "media_type": "tv",
+            "release_date": "2026-09-09"
           }
         }
       ]

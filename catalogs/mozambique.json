@@ -1,25 +1,25 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/mozambique/",
-  "page_title": "TOP 10 on Streaming in Mozambique on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Mozambique on January 2, 2027",
   "region": "mozambique",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:02:43.085352+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:28:52.081769+00:00",
   "charts": [
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Mozambique on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Mozambique on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Matchbox the Movie",
+          "title": "Catch Me If You Can",
           "tmdb": {
-            "id": 1148365,
+            "id": 640,
             "media_type": "movie",
-            "release_date": "2026-10-05"
+            "release_date": "2002-12-16"
           }
         },
         {
@@ -33,6 +33,24 @@
         },
         {
           "rank": 3,
+          "title": "Matchbox the Movie",
+          "tmdb": {
+            "id": 1148365,
+            "media_type": "movie",
+            "release_date": "2026-10-05"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "F1",
+          "tmdb": {
+            "id": 911430,
+            "media_type": "movie",
+            "release_date": "2025-06-25"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Mayday",
           "tmdb": {
             "id": 1137844,
@@ -41,25 +59,25 @@
           }
         },
         {
-          "rank": 4,
-          "title": "The Family Plan",
-          "tmdb": {
-            "id": 1029575,
-            "media_type": "movie",
-            "release_date": "2023-12-14"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "The Instigators",
-          "tmdb": {
-            "id": 1059064,
-            "media_type": "movie",
-            "release_date": "2024-08-02"
-          }
-        },
-        {
           "rank": 6,
+          "title": "Wolfs",
+          "tmdb": {
+            "id": 877817,
+            "media_type": "movie",
+            "release_date": "2024-09-20"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Argylle",
+          "tmdb": {
+            "id": 848538,
+            "media_type": "movie",
+            "release_date": "2024-01-31"
+          }
+        },
+        {
+          "rank": 8,
           "title": "The Family Plan 2",
           "tmdb": {
             "id": 1363123,
@@ -68,49 +86,31 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Ghosted",
-          "tmdb": {
-            "id": 868759,
-            "media_type": "movie",
-            "release_date": "2023-04-18"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Mad Max: Fury Road",
-          "tmdb": {
-            "id": 76341,
-            "media_type": "movie",
-            "release_date": "2015-05-13"
-          }
-        },
-        {
           "rank": 9,
-          "title": "The Accountant",
+          "title": "The Instigators",
           "tmdb": {
-            "id": 302946,
+            "id": 1059064,
             "media_type": "movie",
-            "release_date": "2016-10-13"
+            "release_date": "2024-08-02"
           }
         },
         {
           "rank": 10,
-          "title": "F1",
+          "title": "The Gorge",
           "tmdb": {
-            "id": 911430,
+            "id": 950396,
             "media_type": "movie",
-            "release_date": "2025-06-25"
+            "release_date": "2025-02-13"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Mozambique on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Mozambique on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -151,24 +151,15 @@
         },
         {
           "rank": 5,
-          "title": "Timberlake",
+          "title": "Silo",
           "tmdb": {
-            "id": 343253,
+            "id": 125988,
             "media_type": "tv",
-            "release_date": "2026-12-10"
+            "release_date": "2023-05-04"
           }
         },
         {
           "rank": 6,
-          "title": "Hijack",
-          "tmdb": {
-            "id": 198102,
-            "media_type": "tv",
-            "release_date": "2023-06-28"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Stick",
           "tmdb": {
             "id": 248830,
@@ -177,7 +168,25 @@
           }
         },
         {
+          "rank": 7,
+          "title": "Timberlake",
+          "tmdb": {
+            "id": 343253,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
+          }
+        },
+        {
           "rank": 8,
+          "title": "Hijack",
+          "tmdb": {
+            "id": 198102,
+            "media_type": "tv",
+            "release_date": "2023-06-28"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Monarch: Legacy of Monsters",
           "tmdb": {
             "id": 202411,
@@ -186,98 +195,26 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Ted Lasso",
-          "tmdb": {
-            "id": 97546,
-            "media_type": "tv",
-            "release_date": "2020-08-14"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Your Friends & Neighbors",
+          "title": "Echo 3",
           "tmdb": {
-            "id": 241609,
+            "id": 106116,
             "media_type": "tv",
-            "release_date": "2025-04-10"
+            "release_date": "2022-11-22"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Mozambique on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Mozambique on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Marvels",
-          "tmdb": {
-            "id": 609681,
-            "media_type": "movie",
-            "release_date": "2023-11-08"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "The Avengers",
-          "tmdb": {
-            "id": 24428,
-            "media_type": "movie",
-            "release_date": "2012-04-25"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Spider-Man: Brand New Day",
-          "tmdb": {
-            "id": 969681,
-            "media_type": "movie",
-            "release_date": "2026-07-29"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Toy Story 5",
-          "tmdb": {
-            "id": 1084244,
-            "media_type": "movie",
-            "release_date": "2026-06-17"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Heart of the Beast",
-          "tmdb": {
-            "id": 1263337,
-            "media_type": "movie",
-            "release_date": "2026-09-23"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Menu",
-          "tmdb": {
-            "id": 593643,
-            "media_type": "movie",
-            "release_date": "2022-11-17"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Shelter",
-          "tmdb": {
-            "id": 1290821,
-            "media_type": "movie",
-            "release_date": "2026-01-28"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Mutiny",
           "tmdb": {
             "id": 1288445,
@@ -286,7 +223,34 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 2,
+          "title": "The Odyssey",
+          "tmdb": {
+            "id": 1368337,
+            "media_type": "movie",
+            "release_date": "2026-07-15"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Obsession",
+          "tmdb": {
+            "id": 1339713,
+            "media_type": "movie",
+            "release_date": "2026-05-13"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Angels & Demons",
+          "tmdb": {
+            "id": 13448,
+            "media_type": "movie",
+            "release_date": "2009-04-20"
+          }
+        },
+        {
+          "rank": 5,
           "title": "In the Grey",
           "tmdb": {
             "id": 1122573,
@@ -295,12 +259,48 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Den of Thieves 2: Pantera",
+          "rank": 6,
+          "title": "The Avengers",
           "tmdb": {
-            "id": 604685,
+            "id": 24428,
             "media_type": "movie",
-            "release_date": "2025-01-08"
+            "release_date": "2012-04-25"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Amateur",
+          "tmdb": {
+            "id": 1087891,
+            "media_type": "movie",
+            "release_date": "2025-04-09"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Premium Rush",
+          "tmdb": {
+            "id": 49526,
+            "media_type": "movie",
+            "release_date": "2012-08-24"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Life in a Year",
+          "tmdb": {
+            "id": 447362,
+            "media_type": "movie",
+            "release_date": "2020-11-27"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Braveheart",
+          "tmdb": {
+            "id": 197,
+            "media_type": "movie",
+            "release_date": "1995-05-24"
           }
         }
       ]

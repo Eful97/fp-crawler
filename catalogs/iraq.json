@@ -1,20 +1,29 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/iraq/",
-  "page_title": "TOP 10 on Streaming in Iraq on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Iraq on January 2, 2027",
   "region": "iraq",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:00:07.558509+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:23:24.511766+00:00",
   "charts": [
     {
       "catalog_id": "shahid.movies",
-      "heading": "TOP Movies on Shahid in Iraq on December 29, 2026",
+      "heading": "TOP Movies on Shahid in Iraq on January 2, 2027",
       "category": "movies",
       "platform": "Shahid",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Al Pasha",
+          "tmdb": {
+            "id": 1884456,
+            "media_type": "movie",
+            "release_date": "2026-12-31"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Hepta 2: The Last Debate",
           "tmdb": {
             "id": 1330337,
@@ -23,25 +32,7 @@
           }
         },
         {
-          "rank": 2,
-          "title": "What is the matter?",
-          "tmdb": {
-            "id": 1513183,
-            "media_type": "movie",
-            "release_date": "2026-05-13"
-          }
-        },
-        {
           "rank": 3,
-          "title": "The Gang of El Max",
-          "tmdb": {
-            "id": 1250602,
-            "media_type": "movie",
-            "release_date": "2024-06-14"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Another One",
           "tmdb": {
             "id": 961761,
@@ -50,34 +41,34 @@
           }
         },
         {
-          "rank": 5,
-          "title": "What's the Big Deal?!",
+          "rank": 4,
+          "title": "What is the matter?",
           "tmdb": {
-            "id": 1324315,
+            "id": 1513183,
             "media_type": "movie",
-            "release_date": "2025-10-01"
+            "release_date": "2026-05-13"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "The Gang of El Max",
+          "tmdb": {
+            "id": 1250602,
+            "media_type": "movie",
+            "release_date": "2024-06-14"
           }
         },
         {
           "rank": 6,
-          "title": "Diablo",
+          "title": "Masha and the Bear: Friends – At Yeti's",
           "tmdb": {
-            "id": 1127110,
+            "id": 1866426,
             "media_type": "movie",
-            "release_date": "2025-06-13"
+            "release_date": "2026-12-01"
           }
         },
         {
           "rank": 7,
-          "title": "Ahmed & Ahmed",
-          "tmdb": {
-            "id": 1316404,
-            "media_type": "movie",
-            "release_date": "2025-07-02"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Shelter",
           "tmdb": {
             "id": 1290821,
@@ -86,27 +77,40 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Bahebek",
+          "rank": 8,
+          "title": "Again, Again",
           "tmdb": {
-            "id": 969880,
+            "id": 1135285,
             "media_type": "movie",
-            "release_date": "2022-07-07"
+            "release_date": "2026-05-11"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "What's the Big Deal?!",
+          "tmdb": {
+            "id": 1324315,
+            "media_type": "movie",
+            "release_date": "2025-10-01"
           }
         },
         {
           "rank": 10,
-          "title": "Ma Waraa' Anbar El Mout",
-          "tmdb": null
+          "title": "Ahmed & Ahmed",
+          "tmdb": {
+            "id": 1316404,
+            "media_type": "movie",
+            "release_date": "2025-07-02"
+          }
         }
       ]
     },
     {
       "catalog_id": "shahid.series",
-      "heading": "TOP TV Shows on Shahid in Iraq on December 29, 2026",
+      "heading": "TOP TV Shows on Shahid in Iraq on January 2, 2027",
       "category": "tv shows",
       "platform": "Shahid",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -116,15 +120,6 @@
         },
         {
           "rank": 2,
-          "title": "Sins and Roses",
-          "tmdb": {
-            "id": 300388,
-            "media_type": "tv",
-            "release_date": "2025-10-11"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Far Away",
           "tmdb": {
             "id": 274556,
@@ -133,16 +128,16 @@
           }
         },
         {
-          "rank": 4,
-          "title": "You are the One I Love",
+          "rank": 3,
+          "title": "Sins and Roses",
           "tmdb": {
-            "id": 306215,
+            "id": 300388,
             "media_type": "tv",
-            "release_date": "2026-02-12"
+            "release_date": "2025-10-11"
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Torn Apart",
           "tmdb": {
             "id": 317883,
@@ -151,12 +146,21 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "Underground",
           "tmdb": {
             "id": 309328,
             "media_type": "tv",
             "release_date": "2026-01-28"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Master Omur",
+          "tmdb": {
+            "id": 322280,
+            "media_type": "tv",
+            "release_date": "2026-09-27"
           }
         },
         {
@@ -170,11 +174,11 @@
         },
         {
           "rank": 8,
-          "title": "Master Omur",
+          "title": "You are the One I Love",
           "tmdb": {
-            "id": 322280,
+            "id": 306215,
             "media_type": "tv",
-            "release_date": "2026-09-27"
+            "release_date": "2026-02-12"
           }
         },
         {
@@ -188,11 +192,11 @@
         },
         {
           "rank": 10,
-          "title": "Possible Love",
+          "title": "Dry Summer",
           "tmdb": {
-            "id": 322499,
+            "id": 340591,
             "media_type": "tv",
-            "release_date": "2026-06-18"
+            "release_date": "2026-12-01"
           }
         }
       ]

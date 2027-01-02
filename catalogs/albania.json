@@ -1,29 +1,20 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/albania/",
-  "page_title": "TOP 10 on Streaming in Albania on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Albania on January 2, 2027",
   "region": "albania",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T21:55:20.005619+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:21:59.125897+00:00",
   "charts": [
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in Albania on December 29, 2026",
+      "heading": "TOP Movies on HBO Max in Albania on January 2, 2027",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
             "id": 672,
@@ -32,13 +23,18 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 2,
           "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
             "id": 673,
             "media_type": "movie",
             "release_date": "2004-05-31"
           }
+        },
+        {
+          "rank": 3,
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 4,
@@ -51,20 +47,20 @@
         },
         {
           "rank": 5,
-          "title": "Harry Potter and the Order of the Phoenix",
-          "tmdb": {
-            "id": 675,
-            "media_type": "movie",
-            "release_date": "2007-07-08"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Harry Potter and the Half-Blood Prince",
           "tmdb": {
             "id": 767,
             "media_type": "movie",
             "release_date": "2009-07-15"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Harry Potter and the Order of the Phoenix",
+          "tmdb": {
+            "id": 675,
+            "media_type": "movie",
+            "release_date": "2007-07-08"
           }
         },
         {
@@ -78,6 +74,15 @@
         },
         {
           "rank": 8,
+          "title": "Harry Potter and the Deathly Hallows: Part 2",
+          "tmdb": {
+            "id": 12445,
+            "media_type": "movie",
+            "release_date": "2011-07-12"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Practical Magic 2",
           "tmdb": {
             "id": 1302904,
@@ -86,31 +91,22 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Harry Potter and the Deathly Hallows: Part 2",
+          "title": "Fantastic Beasts and Where to Find Them",
           "tmdb": {
-            "id": 12445,
+            "id": 259316,
             "media_type": "movie",
-            "release_date": "2011-07-12"
+            "release_date": "2016-11-16"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in Albania on December 29, 2026",
+      "heading": "TOP TV Shows on HBO Max in Albania on January 2, 2027",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -124,33 +120,15 @@
         },
         {
           "rank": 2,
-          "title": "Strike",
+          "title": "Making Magic",
           "tmdb": {
-            "id": 72748,
+            "id": 346891,
             "media_type": "tv",
-            "release_date": "2017-08-27"
+            "release_date": "2026-12-28"
           }
         },
         {
           "rank": 3,
-          "title": "Silent Night",
-          "tmdb": {
-            "id": 305245,
-            "media_type": "tv",
-            "release_date": "2026-11-13"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "The Gilded Age",
-          "tmdb": {
-            "id": 81723,
-            "media_type": "tv",
-            "release_date": "2022-01-24"
-          }
-        },
-        {
-          "rank": 5,
           "title": "The Pitt",
           "tmdb": {
             "id": 250307,
@@ -159,16 +137,25 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Dune: Prophecy",
+          "rank": 4,
+          "title": "Silent Night",
           "tmdb": {
-            "id": 90228,
+            "id": 305245,
             "media_type": "tv",
-            "release_date": "2024-11-17"
+            "release_date": "2026-11-13"
           }
         },
         {
-          "rank": 7,
+          "rank": 5,
+          "title": "The Last of Us",
+          "tmdb": {
+            "id": 100088,
+            "media_type": "tv",
+            "release_date": "2023-01-15"
+          }
+        },
+        {
+          "rank": 6,
           "title": "A Knight of the Seven Kingdoms",
           "tmdb": {
             "id": 224372,
@@ -177,53 +164,53 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Heated Rivalry",
+          "rank": 7,
+          "title": "The Gilded Age",
           "tmdb": {
-            "id": 301507,
+            "id": 81723,
             "media_type": "tv",
-            "release_date": "2025-11-28"
+            "release_date": "2022-01-24"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Dune: Prophecy",
+          "tmdb": {
+            "id": 90228,
+            "media_type": "tv",
+            "release_date": "2024-11-17"
           }
         },
         {
           "rank": 9,
-          "title": "His Dark Materials",
+          "title": "Chernobyl",
           "tmdb": {
-            "id": 68507,
+            "id": 87108,
             "media_type": "tv",
-            "release_date": "2019-11-03"
+            "release_date": "2019-05-06"
           }
         },
         {
           "rank": 10,
-          "title": "Andrew Tate: Toxic Empire",
+          "title": "Strike",
           "tmdb": {
-            "id": 343245,
+            "id": 72748,
             "media_type": "tv",
-            "release_date": "2026-11-25"
+            "release_date": "2017-08-27"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in Albania on December 29, 2026",
+      "heading": "TOP Movies on Disney+ in Albania on January 2, 2027",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Home Alone 2: Lost in New York",
-          "tmdb": {
-            "id": 772,
-            "media_type": "movie",
-            "release_date": "1992-11-15"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Home Alone",
           "tmdb": {
             "id": 771,
@@ -232,16 +219,16 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Avengers: Endgame",
+          "rank": 2,
+          "title": "Home Alone 2: Lost in New York",
           "tmdb": {
-            "id": 299534,
+            "id": 772,
             "media_type": "movie",
-            "release_date": "2019-04-24"
+            "release_date": "1992-11-15"
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Frozen",
           "tmdb": {
             "id": 109445,
@@ -250,43 +237,34 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Avatar: Fire and Ash",
+          "rank": 4,
+          "title": "Avengers: Endgame",
           "tmdb": {
-            "id": 83533,
+            "id": 299534,
             "media_type": "movie",
-            "release_date": "2025-12-17"
+            "release_date": "2019-04-24"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "The Avengers",
+          "tmdb": {
+            "id": 24428,
+            "media_type": "movie",
+            "release_date": "2012-04-25"
           }
         },
         {
           "rank": 6,
-          "title": "Home Alone 4",
+          "title": "Zootopia 2",
           "tmdb": {
-            "id": 12536,
+            "id": 1084242,
             "media_type": "movie",
-            "release_date": "2002-11-03"
+            "release_date": "2025-11-26"
           }
         },
         {
           "rank": 7,
-          "title": "Frozen II",
-          "tmdb": {
-            "id": 330457,
-            "media_type": "movie",
-            "release_date": "2019-11-20"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Home Alone 3",
-          "tmdb": {
-            "id": 9714,
-            "media_type": "movie",
-            "release_date": "1997-12-12"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Avengers: Infinity War",
           "tmdb": {
             "id": 299536,
@@ -295,22 +273,40 @@
           }
         },
         {
-          "rank": 10,
-          "title": "The Avengers",
+          "rank": 8,
+          "title": "Frozen II",
           "tmdb": {
-            "id": 24428,
+            "id": 330457,
             "media_type": "movie",
-            "release_date": "2012-04-25"
+            "release_date": "2019-11-20"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Avatar: Fire and Ash",
+          "tmdb": {
+            "id": 83533,
+            "media_type": "movie",
+            "release_date": "2025-12-17"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Avengers: Age of Ultron",
+          "tmdb": {
+            "id": 99861,
+            "media_type": "movie",
+            "release_date": "2015-04-22"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in Albania on December 29, 2026",
+      "heading": "TOP TV Shows on Disney+ in Albania on January 2, 2027",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -324,24 +320,6 @@
         },
         {
           "rank": 2,
-          "title": "Percy Jackson and the Olympians",
-          "tmdb": {
-            "id": 103540,
-            "media_type": "tv",
-            "release_date": "2023-12-19"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Loki",
-          "tmdb": {
-            "id": 84958,
-            "media_type": "tv",
-            "release_date": "2021-06-09"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Tracker",
           "tmdb": {
             "id": 211288,
@@ -350,7 +328,43 @@
           }
         },
         {
+          "rank": 3,
+          "title": "Animal Oddballs",
+          "tmdb": {
+            "id": 343816,
+            "media_type": "tv",
+            "release_date": "2026-12-26"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Percy Jackson and the Olympians",
+          "tmdb": {
+            "id": 103540,
+            "media_type": "tv",
+            "release_date": "2023-12-19"
+          }
+        },
+        {
           "rank": 5,
+          "title": "Loki",
+          "tmdb": {
+            "id": 84958,
+            "media_type": "tv",
+            "release_date": "2021-06-09"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "High Potential",
+          "tmdb": {
+            "id": 226637,
+            "media_type": "tv",
+            "release_date": "2024-09-17"
+          }
+        },
+        {
+          "rank": 7,
           "title": "VisionQuest",
           "tmdb": {
             "id": 213375,
@@ -359,134 +373,71 @@
           }
         },
         {
-          "rank": 6,
-          "title": "The Lowdown",
+          "rank": 8,
+          "title": "Bluey",
           "tmdb": {
-            "id": 273247,
+            "id": 82728,
             "media_type": "tv",
-            "release_date": "2025-09-23"
+            "release_date": "2018-10-01"
           }
         },
         {
-          "rank": 7,
+          "rank": 9,
+          "title": "Bluey Compilations",
+          "tmdb": {
+            "id": 328337,
+            "media_type": "tv",
+            "release_date": "2026-07-02"
+          }
+        },
+        {
+          "rank": 10,
           "title": "The Remarried Empress",
           "tmdb": {
             "id": 279246,
             "media_type": "tv",
             "release_date": "2026-11-03"
           }
-        },
-        {
-          "rank": 8,
-          "title": "Coven Academy",
-          "tmdb": {
-            "id": 298505,
-            "media_type": "tv",
-            "release_date": "2026-10-01"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Grey's Anatomy",
-          "tmdb": {
-            "id": 1416,
-            "media_type": "tv",
-            "release_date": "2005-03-27"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Animal Oddballs",
-          "tmdb": {
-            "id": 343816,
-            "media_type": "tv",
-            "release_date": "2026-12-26"
-          }
         }
       ]
     },
     {
       "catalog_id": "skyshowtime.movies",
-      "heading": "TOP Movies on SkyShowtime in Albania on December 29, 2026",
+      "heading": "TOP Movies on SkyShowtime in Albania on January 2, 2027",
       "category": "movies",
       "platform": "SkyShowtime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Enemy at the Gates",
+          "title": "Obsession",
           "tmdb": {
-            "id": 853,
+            "id": 1339713,
             "media_type": "movie",
-            "release_date": "2001-02-28"
+            "release_date": "2026-05-13"
           }
         },
         {
           "rank": 2,
-          "title": "Michael",
+          "title": "Inglourious Basterds",
           "tmdb": {
-            "id": 936075,
+            "id": 16869,
             "media_type": "movie",
-            "release_date": "2026-04-22"
+            "release_date": "2009-08-02"
           }
         },
         {
           "rank": 3,
-          "title": "Clear and Present Danger",
+          "title": "The Infernal Machine",
           "tmdb": {
-            "id": 9331,
+            "id": 916605,
             "media_type": "movie",
-            "release_date": "1994-08-03"
+            "release_date": "2022-09-23"
           }
         },
         {
           "rank": 4,
-          "title": "American Refugee",
-          "tmdb": {
-            "id": 827315,
-            "media_type": "movie",
-            "release_date": "2021-12-10"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Scent of a Woman",
-          "tmdb": {
-            "id": 9475,
-            "media_type": "movie",
-            "release_date": "1992-12-23"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Miami Vice",
-          "tmdb": {
-            "id": 82,
-            "media_type": "movie",
-            "release_date": "2006-07-27"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Sneakers",
-          "tmdb": {
-            "id": 2322,
-            "media_type": "movie",
-            "release_date": "1992-09-09"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "This Is Christmas",
-          "tmdb": {
-            "id": 1029208,
-            "media_type": "movie",
-            "release_date": "2022-12-04"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Scary Movie",
           "tmdb": {
             "id": 1273221,
@@ -495,22 +446,67 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Salting the Battlefield",
+          "rank": 5,
+          "title": "You, Me & Tuscany",
           "tmdb": {
-            "id": 260339,
+            "id": 1455079,
             "media_type": "movie",
-            "release_date": "2014-03-27"
+            "release_date": "2026-04-09"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Death Race",
+          "tmdb": {
+            "id": 10483,
+            "media_type": "movie",
+            "release_date": "2008-08-22"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Seventh Son",
+          "tmdb": {
+            "id": 68737,
+            "media_type": "movie",
+            "release_date": "2014-12-12"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Everybody's Fine",
+          "tmdb": {
+            "id": 26171,
+            "media_type": "movie",
+            "release_date": "2009-12-04"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Super Mario Galaxy Movie",
+          "tmdb": {
+            "id": 1226863,
+            "media_type": "movie",
+            "release_date": "2026-04-01"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Stretch",
+          "tmdb": {
+            "id": 227300,
+            "media_type": "movie",
+            "release_date": "2014-10-14"
           }
         }
       ]
     },
     {
       "catalog_id": "skyshowtime.series",
-      "heading": "TOP TV Shows on SkyShowtime in Albania on December 29, 2026",
+      "heading": "TOP TV Shows on SkyShowtime in Albania on January 2, 2027",
       "category": "tv shows",
       "platform": "SkyShowtime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -542,51 +538,15 @@
         },
         {
           "rank": 4,
-          "title": "The F Ward",
+          "title": "The Irrational",
           "tmdb": {
-            "id": 325549,
+            "id": 217211,
             "media_type": "tv",
-            "release_date": "2026-07-17"
+            "release_date": "2023-09-25"
           }
         },
         {
           "rank": 5,
-          "title": "Crime Scene Raw",
-          "tmdb": {
-            "id": 333609,
-            "media_type": "tv",
-            "release_date": "2026-08-31"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Yellowjackets",
-          "tmdb": {
-            "id": 117488,
-            "media_type": "tv",
-            "release_date": "2021-11-14"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Miami Vice",
-          "tmdb": {
-            "id": 1908,
-            "media_type": "tv",
-            "release_date": "1984-09-16"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "MobLand",
-          "tmdb": {
-            "id": 247718,
-            "media_type": "tv",
-            "release_date": "2025-03-30"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Marshals",
           "tmdb": {
             "id": 290856,
@@ -595,12 +555,48 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Shades of Blue",
+          "rank": 6,
+          "title": "Miami Vice",
           "tmdb": {
-            "id": 64433,
+            "id": 1908,
             "media_type": "tv",
-            "release_date": "2016-01-07"
+            "release_date": "1984-09-16"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Lioness",
+          "tmdb": {
+            "id": 113962,
+            "media_type": "tv",
+            "release_date": "2023-07-23"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Paper",
+          "tmdb": {
+            "id": 253941,
+            "media_type": "tv",
+            "release_date": "2025-09-04"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "MobLand",
+          "tmdb": {
+            "id": 247718,
+            "media_type": "tv",
+            "release_date": "2025-03-30"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "The Day of the Jackal",
+          "tmdb": {
+            "id": 222766,
+            "media_type": "tv",
+            "release_date": "2024-11-07"
           }
         }
       ]

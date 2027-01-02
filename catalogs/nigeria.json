@@ -1,20 +1,29 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/nigeria/",
-  "page_title": "TOP 10 on Streaming in Nigeria on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Nigeria on January 2, 2027",
   "region": "nigeria",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:03:19.949794+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:24:28.837080+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Nigeria on December 29, 2026",
+      "heading": "TOP Movies on Netflix in Nigeria on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "One Last Shot",
+          "tmdb": {
+            "id": 1607127,
+            "media_type": "movie",
+            "release_date": "2026-09-22"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Chelot",
           "tmdb": {
             "id": 1601174,
@@ -23,7 +32,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "Mission: Cross 2",
           "tmdb": {
             "id": 1579433,
@@ -32,7 +41,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "Proxies",
           "tmdb": {
             "id": 1623160,
@@ -41,30 +50,21 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Everything Is New Again",
-          "tmdb": {
-            "id": 1887161,
-            "media_type": "movie",
-            "release_date": "2026-01-30"
-          }
-        },
-        {
           "rank": 5,
-          "title": "Mission: Cross",
-          "tmdb": {
-            "id": 1002088,
-            "media_type": "movie",
-            "release_date": "2024-08-08"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Ray Gunn",
           "tmdb": {
             "id": 940009,
             "media_type": "movie",
             "release_date": "2026-12-02"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Everything Is New Again",
+          "tmdb": {
+            "id": 1887161,
+            "media_type": "movie",
+            "release_date": "2026-01-30"
           }
         },
         {
@@ -87,43 +87,34 @@
         },
         {
           "rank": 9,
+          "title": "Mission: Cross",
+          "tmdb": {
+            "id": 1002088,
+            "media_type": "movie",
+            "release_date": "2024-08-08"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
             "media_type": "movie",
             "release_date": "2026-07-29"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Oversabi Aunty",
-          "tmdb": {
-            "id": 1594952,
-            "media_type": "movie",
-            "release_date": "2025-12-19"
-          }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Nigeria on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in Nigeria on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Emily in Paris",
-          "tmdb": {
-            "id": 82596,
-            "media_type": "tv",
-            "release_date": "2020-10-02"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Lioness",
           "tmdb": {
             "id": 113962,
@@ -132,7 +123,25 @@
           }
         },
         {
+          "rank": 2,
+          "title": "Emily in Paris",
+          "tmdb": {
+            "id": 82596,
+            "media_type": "tv",
+            "release_date": "2020-10-02"
+          }
+        },
+        {
           "rank": 3,
+          "title": "Rick and Morty",
+          "tmdb": {
+            "id": 60625,
+            "media_type": "tv",
+            "release_date": "2013-12-02"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Trinity",
           "tmdb": {
             "id": 294607,
@@ -141,7 +150,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "From",
           "tmdb": {
             "id": 124364,
@@ -150,7 +159,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "Ordinary People",
           "tmdb": {
             "id": 223165,
@@ -159,21 +168,12 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "Sunshine Girls",
           "tmdb": {
             "id": 331822,
             "media_type": "tv",
             "release_date": "2026-12-15"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Unaccustomed Earth",
-          "tmdb": {
-            "id": 289729,
-            "media_type": "tv",
-            "release_date": "2026-12-17"
           }
         },
         {
@@ -187,34 +187,43 @@
         },
         {
           "rank": 9,
-          "title": "Gift",
+          "title": "100 Days of Deception",
           "tmdb": {
-            "id": 314647,
+            "id": 293607,
             "media_type": "tv",
-            "release_date": "2026-04-12"
+            "release_date": "2026-10-10"
           }
         },
         {
           "rank": 10,
-          "title": "Raising the Cannons",
+          "title": "Power Book II: Ghost",
           "tmdb": {
-            "id": 342511,
+            "id": 97890,
             "media_type": "tv",
-            "release_date": "2026-12-18"
+            "release_date": "2020-09-06"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in Nigeria on December 29, 2026",
+      "heading": "TOP Movies on Amazon Prime in Nigeria on January 2, 2027",
       "category": "movies",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Your Mother Your Mother Your Mother",
+          "tmdb": {
+            "id": 1437396,
+            "media_type": "movie",
+            "release_date": "2026-09-25"
+          }
+        },
+        {
+          "rank": 2,
           "title": "The Beast",
           "tmdb": {
             "id": 1185344,
@@ -223,7 +232,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "Verity",
           "tmdb": {
             "id": 1283515,
@@ -232,7 +241,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "The Man with the Bag",
           "tmdb": {
             "id": 1137888,
@@ -241,7 +250,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "The Mongoose",
           "tmdb": {
             "id": 1294189,
@@ -250,7 +259,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "One Night Guests",
           "tmdb": {
             "id": 1409672,
@@ -259,7 +268,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "A Working Man",
           "tmdb": {
             "id": 1197306,
@@ -268,21 +277,12 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Love Hurts",
-          "tmdb": {
-            "id": 1226406,
-            "media_type": "movie",
-            "release_date": "2025-02-06"
-          }
-        },
-        {
           "rank": 8,
-          "title": "Apocalypse Z: New World",
+          "title": "The Domestics",
           "tmdb": {
-            "id": 1507696,
+            "id": 426814,
             "media_type": "movie",
-            "release_date": "2026-10-09"
+            "release_date": "2018-06-28"
           }
         },
         {
@@ -307,10 +307,10 @@
     },
     {
       "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in Nigeria on December 29, 2026",
+      "heading": "TOP TV Shows on Amazon Prime in Nigeria on January 2, 2027",
       "category": "tv shows",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -324,24 +324,6 @@
         },
         {
           "rank": 2,
-          "title": "The Lord of the Rings: The Rings of Power",
-          "tmdb": {
-            "id": 84773,
-            "media_type": "tv",
-            "release_date": "2022-09-01"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Maxton Hall - The World Between Us",
-          "tmdb": {
-            "id": 250670,
-            "media_type": "tv",
-            "release_date": "2024-05-09"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Beast Games",
           "tmdb": {
             "id": 249522,
@@ -350,7 +332,16 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 3,
+          "title": "The Lord of the Rings: The Rings of Power",
+          "tmdb": {
+            "id": 84773,
+            "media_type": "tv",
+            "release_date": "2022-09-01"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Blade Runner 2099",
           "tmdb": {
             "id": 171802,
@@ -359,7 +350,25 @@
           }
         },
         {
+          "rank": 5,
+          "title": "Maxton Hall - The World Between Us",
+          "tmdb": {
+            "id": 250670,
+            "media_type": "tv",
+            "release_date": "2024-05-09"
+          }
+        },
+        {
           "rank": 6,
+          "title": "Neagley",
+          "tmdb": {
+            "id": 273207,
+            "media_type": "tv",
+            "release_date": "2026-09-16"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Nine to Six",
           "tmdb": {
             "id": 310209,
@@ -368,21 +377,12 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "Love in Disguise",
           "tmdb": {
             "id": 303745,
             "media_type": "tv",
             "release_date": "2026-10-19"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Neagley",
-          "tmdb": {
-            "id": 273207,
-            "media_type": "tv",
-            "release_date": "2026-09-16"
           }
         },
         {
@@ -396,11 +396,11 @@
         },
         {
           "rank": 10,
-          "title": "Off Campus",
+          "title": "Steal",
           "tmdb": {
-            "id": 273240,
+            "id": 254071,
             "media_type": "tv",
-            "release_date": "2026-05-13"
+            "release_date": "2026-01-21"
           }
         }
       ]

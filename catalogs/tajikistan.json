@@ -1,16 +1,16 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/tajikistan/",
-  "page_title": "TOP 10 on Streaming in Tajikistan on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Tajikistan on January 2, 2027",
   "region": "tajikistan",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:06:03.155567+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:25:20.271575+00:00",
   "charts": [
     {
       "catalog_id": "hbo-max.overall",
-      "heading": "TOP Overall on HBO Max in Tajikistan on December 29, 2026",
+      "heading": "TOP Overall on HBO Max in Tajikistan on January 2, 2027",
       "category": "overall",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -24,15 +24,6 @@
         },
         {
           "rank": 2,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
             "id": 672,
@@ -41,13 +32,18 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
             "id": 673,
             "media_type": "movie",
             "release_date": "2004-05-31"
           }
+        },
+        {
+          "rank": 4,
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 5,
@@ -69,11 +65,11 @@
         },
         {
           "rank": 7,
-          "title": "Practical Magic 2",
+          "title": "Making Magic",
           "tmdb": {
-            "id": 1302904,
-            "media_type": "movie",
-            "release_date": "2026-09-09"
+            "id": 346891,
+            "media_type": "tv",
+            "release_date": "2026-12-28"
           }
         },
         {
@@ -87,30 +83,30 @@
         },
         {
           "rank": 9,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "tmdb": {
             "id": 12444,
             "media_type": "movie",
             "release_date": "2010-11-17"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Harry Potter and the Deathly Hallows: Part 2",
+          "tmdb": {
+            "id": 12445,
+            "media_type": "movie",
+            "release_date": "2011-07-12"
+          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Tajikistan on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Tajikistan on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -124,33 +120,15 @@
         },
         {
           "rank": 2,
-          "title": "Way of the Warrior Kid",
+          "title": "Napoleon",
           "tmdb": {
-            "id": 1280115,
+            "id": 753342,
             "media_type": "movie",
-            "release_date": "2026-11-24"
+            "release_date": "2023-11-22"
           }
         },
         {
           "rank": 3,
-          "title": "Spirited",
-          "tmdb": {
-            "id": 632856,
-            "media_type": "movie",
-            "release_date": "2022-11-10"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "The Banker",
-          "tmdb": {
-            "id": 627725,
-            "media_type": "movie",
-            "release_date": "2020-03-06"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Luck",
           "tmdb": {
             "id": 585511,
@@ -159,25 +137,25 @@
           }
         },
         {
+          "rank": 4,
+          "title": "Spirited",
+          "tmdb": {
+            "id": 632856,
+            "media_type": "movie",
+            "release_date": "2022-11-10"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Tetris",
+          "tmdb": {
+            "id": 726759,
+            "media_type": "movie",
+            "release_date": "2023-03-15"
+          }
+        },
+        {
           "rank": 6,
-          "title": "The Last First: Winter K2",
-          "tmdb": {
-            "id": 1596303,
-            "media_type": "movie",
-            "release_date": "2026-10-02"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Mayday",
-          "tmdb": {
-            "id": 1137844,
-            "media_type": "movie",
-            "release_date": "2026-09-03"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Greyhound",
           "tmdb": {
             "id": 516486,
@@ -186,31 +164,49 @@
           }
         },
         {
+          "rank": 7,
+          "title": "Tenzing",
+          "tmdb": {
+            "id": 1288069,
+            "media_type": "movie",
+            "release_date": "2026-10-09"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Way of the Warrior Kid",
+          "tmdb": {
+            "id": 1280115,
+            "media_type": "movie",
+            "release_date": "2026-11-24"
+          }
+        },
+        {
           "rank": 9,
+          "title": "Fountain of Youth",
+          "tmdb": {
+            "id": 1098006,
+            "media_type": "movie",
+            "release_date": "2025-05-19"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Killers of the Flower Moon",
           "tmdb": {
             "id": 466420,
             "media_type": "movie",
             "release_date": "2023-10-18"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Tetris",
-          "tmdb": {
-            "id": 726759,
-            "media_type": "movie",
-            "release_date": "2023-03-15"
-          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Tajikistan on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Tajikistan on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -224,33 +220,6 @@
         },
         {
           "rank": 2,
-          "title": "Timberlake",
-          "tmdb": {
-            "id": 343253,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Nocturne",
-          "tmdb": {
-            "id": 292741,
-            "media_type": "tv",
-            "release_date": "2026-10-29"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Silo",
-          "tmdb": {
-            "id": 125988,
-            "media_type": "tv",
-            "release_date": "2023-05-04"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Ted Lasso",
           "tmdb": {
             "id": 97546,
@@ -259,7 +228,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 3,
           "title": "Stick",
           "tmdb": {
             "id": 248830,
@@ -268,25 +237,16 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Foundation",
+          "rank": 4,
+          "title": "Timberlake",
           "tmdb": {
-            "id": 93740,
+            "id": 343253,
             "media_type": "tv",
-            "release_date": "2021-09-23"
+            "release_date": "2026-12-10"
           }
         },
         {
-          "rank": 8,
-          "title": "Tehran",
-          "tmdb": {
-            "id": 103913,
-            "media_type": "tv",
-            "release_date": "2020-06-22"
-          }
-        },
-        {
-          "rank": 9,
+          "rank": 5,
           "title": "Bad Monkey",
           "tmdb": {
             "id": 130853,
@@ -295,35 +255,80 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 6,
+          "title": "Tehran",
+          "tmdb": {
+            "id": 103913,
+            "media_type": "tv",
+            "release_date": "2020-06-22"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Nocturne",
+          "tmdb": {
+            "id": 292741,
+            "media_type": "tv",
+            "release_date": "2026-10-29"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Slow Horses",
+          "tmdb": {
+            "id": 95480,
+            "media_type": "tv",
+            "release_date": "2022-04-01"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Invasion",
           "tmdb": {
             "id": 127235,
             "media_type": "tv",
             "release_date": "2021-10-21"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Silo",
+          "tmdb": {
+            "id": 125988,
+            "media_type": "tv",
+            "release_date": "2023-05-04"
+          }
         }
       ]
     },
     {
       "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in Tajikistan on December 29, 2026",
+      "heading": "TOP Movies on Google in Tajikistan on January 2, 2027",
       "category": "movies",
       "platform": "Google",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Home Alone",
+          "title": "The Hunger Games: Sunrise on the Reaping",
           "tmdb": {
-            "id": 771,
+            "id": 1300968,
             "media_type": "movie",
-            "release_date": "1990-11-16"
+            "release_date": "2026-11-18"
           }
         },
         {
           "rank": 2,
+          "title": "You Can See Everything",
+          "tmdb": {
+            "id": 1765072,
+            "media_type": "movie",
+            "release_date": "2026-10-16"
+          }
+        },
+        {
+          "rank": 3,
           "title": "The Odyssey",
           "tmdb": {
             "id": 1368337,
@@ -332,57 +337,48 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Home Alone 2: Lost in New York",
-          "tmdb": {
-            "id": 772,
-            "media_type": "movie",
-            "release_date": "1992-11-15"
-          }
-        },
-        {
           "rank": 4,
-          "title": "Dune: Part Two",
+          "title": "Spider-Man: Brand New Day",
           "tmdb": {
-            "id": 693134,
+            "id": 969681,
             "media_type": "movie",
-            "release_date": "2024-02-27"
+            "release_date": "2026-07-29"
           }
         },
         {
           "rank": 5,
-          "title": "Ghost Soldier",
+          "title": "Home Alone",
           "tmdb": {
-            "id": 1562642,
+            "id": 771,
             "media_type": "movie",
-            "release_date": "2026-11-04"
+            "release_date": "1990-11-16"
           }
         },
         {
           "rank": 6,
-          "title": "Dune",
+          "title": "Obsession",
           "tmdb": {
-            "id": 438631,
+            "id": 1339713,
             "media_type": "movie",
-            "release_date": "2021-09-15"
+            "release_date": "2026-05-13"
           }
         },
         {
           "rank": 7,
-          "title": "The Muppet Christmas Carol",
-          "tmdb": {
-            "id": 10437,
-            "media_type": "movie",
-            "release_date": "1992-12-11"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Resident Evil",
           "tmdb": {
             "id": 1423191,
             "media_type": "movie",
             "release_date": "2026-09-16"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Muppet Christmas Carol",
+          "tmdb": {
+            "id": 10437,
+            "media_type": "movie",
+            "release_date": "1992-12-11"
           }
         },
         {
@@ -396,11 +392,11 @@
         },
         {
           "rank": 10,
-          "title": "Street Fighter",
+          "title": "Ghosts: The Possession of Button House",
           "tmdb": {
-            "id": 1153576,
+            "id": 1643567,
             "media_type": "movie",
-            "release_date": "2026-10-13"
+            "release_date": "2026-10-23"
           }
         }
       ]

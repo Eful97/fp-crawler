@@ -1,38 +1,20 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/morocco/",
-  "page_title": "TOP 10 on Streaming in Morocco on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Morocco on January 2, 2027",
   "region": "morocco",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:02:37.143886+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:24:12.673966+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Morocco on December 29, 2026",
+      "heading": "TOP Movies on Netflix in Morocco on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Give Me Some Sugah",
-          "tmdb": {
-            "id": 1559982,
-            "media_type": "movie",
-            "release_date": "2026-12-16"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Black Bag",
-          "tmdb": {
-            "id": 1233575,
-            "media_type": "movie",
-            "release_date": "2025-03-12"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Proxies",
           "tmdb": {
             "id": 1623160,
@@ -41,7 +23,16 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 2,
+          "title": "Give Me Some Sugah",
+          "tmdb": {
+            "id": 1559982,
+            "media_type": "movie",
+            "release_date": "2026-12-16"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Mission: Cross 2",
           "tmdb": {
             "id": 1579433,
@@ -50,16 +41,16 @@
           }
         },
         {
-          "rank": 5,
-          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "rank": 4,
+          "title": "Black Bag",
           "tmdb": {
-            "id": 1457866,
+            "id": 1233575,
             "media_type": "movie",
-            "release_date": "2026-11-24"
+            "release_date": "2025-03-12"
           }
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "The Woman in the Yard",
           "tmdb": {
             "id": 1244944,
@@ -68,12 +59,21 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Bad Day",
+          "rank": 6,
+          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
           "tmdb": {
-            "id": 1515392,
+            "id": 1457866,
             "media_type": "movie",
-            "release_date": "2026-12-11"
+            "release_date": "2026-11-24"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Revenge",
+          "tmdb": {
+            "id": 1620334,
+            "media_type": "movie",
+            "release_date": "2026-12-23"
           }
         },
         {
@@ -87,30 +87,30 @@
         },
         {
           "rank": 9,
+          "title": "Bad Day",
+          "tmdb": {
+            "id": 1515392,
+            "media_type": "movie",
+            "release_date": "2026-12-11"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Mission: Impossible - The Final Reckoning",
           "tmdb": {
             "id": 575265,
             "media_type": "movie",
             "release_date": "2025-05-17"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Revenge",
-          "tmdb": {
-            "id": 1620334,
-            "media_type": "movie",
-            "release_date": "2026-12-23"
-          }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Morocco on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in Morocco on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -160,33 +160,15 @@
         },
         {
           "rank": 6,
-          "title": "Trinity",
+          "title": "The Åre Murders",
           "tmdb": {
-            "id": 294607,
+            "id": 224021,
             "media_type": "tv",
-            "release_date": "2026-12-01"
+            "release_date": "2025-02-06"
           }
         },
         {
           "rank": 7,
-          "title": "Lupin",
-          "tmdb": {
-            "id": 96677,
-            "media_type": "tv",
-            "release_date": "2021-01-08"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Hide and See!",
-          "tmdb": {
-            "id": 320759,
-            "media_type": "tv",
-            "release_date": "2026-12-17"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Between Lands",
           "tmdb": {
             "id": 233592,
@@ -195,32 +177,46 @@
           }
         },
         {
-          "rank": 10,
-          "title": "The Åre Murders",
+          "rank": 8,
+          "title": "Lupin",
           "tmdb": {
-            "id": 224021,
+            "id": 96677,
             "media_type": "tv",
-            "release_date": "2025-02-06"
+            "release_date": "2021-01-08"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Trinity",
+          "tmdb": {
+            "id": 294607,
+            "media_type": "tv",
+            "release_date": "2026-12-01"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Man Vs Baby",
+          "tmdb": {
+            "id": 279601,
+            "media_type": "tv",
+            "release_date": "2025-12-11"
           }
         }
       ]
     },
     {
       "catalog_id": "osn.movies",
-      "heading": "TOP Movies on OSN in Morocco on December 29, 2026",
+      "heading": "TOP Movies on OSN in Morocco on January 2, 2027",
       "category": "movies",
       "platform": "OSN",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 2,
@@ -233,20 +229,20 @@
         },
         {
           "rank": 3,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
             "id": 672,
             "media_type": "movie",
             "release_date": "2002-11-13"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Dune: Part Two",
+          "tmdb": {
+            "id": 693134,
+            "media_type": "movie",
+            "release_date": "2024-02-27"
           }
         },
         {
@@ -260,11 +256,11 @@
         },
         {
           "rank": 6,
-          "title": "Harry Potter and the Goblet of Fire",
+          "title": "Harry Potter and the Order of the Phoenix",
           "tmdb": {
-            "id": 674,
+            "id": 675,
             "media_type": "movie",
-            "release_date": "2005-11-16"
+            "release_date": "2007-07-08"
           }
         },
         {
@@ -278,20 +274,20 @@
         },
         {
           "rank": 8,
-          "title": "Harry Potter and the Order of the Phoenix",
+          "title": "Harry Potter and the Goblet of Fire",
           "tmdb": {
-            "id": 675,
+            "id": 674,
             "media_type": "movie",
-            "release_date": "2007-07-08"
+            "release_date": "2005-11-16"
           }
         },
         {
           "rank": 9,
-          "title": "Finding Harry: The Craft Behind the Magic",
+          "title": "Harry Potter and the Deathly Hallows: Part 2",
           "tmdb": {
-            "id": 1662432,
+            "id": 12445,
             "media_type": "movie",
-            "release_date": "2026-04-05"
+            "release_date": "2011-07-12"
           }
         },
         {
@@ -307,10 +303,10 @@
     },
     {
       "catalog_id": "osn.series",
-      "heading": "TOP TV Shows on OSN in Morocco on December 29, 2026",
+      "heading": "TOP TV Shows on OSN in Morocco on January 2, 2027",
       "category": "tv shows",
       "platform": "OSN",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -351,20 +347,20 @@
         },
         {
           "rank": 5,
-          "title": "The Mentalist",
-          "tmdb": {
-            "id": 5920,
-            "media_type": "tv",
-            "release_date": "2008-09-23"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Kızıl Goncalar",
           "tmdb": {
             "id": 241020,
             "media_type": "tv",
             "release_date": "2023-12-18"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "The Mentalist",
+          "tmdb": {
+            "id": 5920,
+            "media_type": "tv",
+            "release_date": "2008-09-23"
           }
         },
         {
@@ -378,15 +374,6 @@
         },
         {
           "rank": 8,
-          "title": "This Sea Will Overflow",
-          "tmdb": {
-            "id": 302063,
-            "media_type": "tv",
-            "release_date": "2025-10-10"
-          }
-        },
-        {
-          "rank": 9,
           "title": "The Big Bang Theory",
           "tmdb": {
             "id": 1418,
@@ -395,18 +382,27 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "Cranberry Sorbet",
           "tmdb": null
+        },
+        {
+          "rank": 10,
+          "title": "Dexter",
+          "tmdb": {
+            "id": 1405,
+            "media_type": "tv",
+            "release_date": "2006-10-01"
+          }
         }
       ]
     },
     {
       "catalog_id": "shahid.movies",
-      "heading": "TOP Movies on Shahid in Morocco on December 29, 2026",
+      "heading": "TOP Movies on Shahid in Morocco on January 2, 2027",
       "category": "movies",
       "platform": "Shahid",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -420,11 +416,24 @@
         },
         {
           "rank": 2,
-          "title": "Ma Waraa' Anbar El Mout",
-          "tmdb": null
+          "title": "Al Pasha",
+          "tmdb": {
+            "id": 1884456,
+            "media_type": "movie",
+            "release_date": "2026-12-31"
+          }
         },
         {
           "rank": 3,
+          "title": "Again, Again",
+          "tmdb": {
+            "id": 1135285,
+            "media_type": "movie",
+            "release_date": "2026-05-11"
+          }
+        },
+        {
+          "rank": 4,
           "title": "The Gang of El Max",
           "tmdb": {
             "id": 1250602,
@@ -433,7 +442,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "Another One",
           "tmdb": {
             "id": 961761,
@@ -442,7 +451,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "Shelter",
           "tmdb": {
             "id": 1290821,
@@ -451,7 +460,12 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
+          "title": "Ma Waraa' Anbar El Mout",
+          "tmdb": null
+        },
+        {
+          "rank": 8,
           "title": "The Humans & the Mongoose",
           "tmdb": {
             "id": 769271,
@@ -460,62 +474,35 @@
           }
         },
         {
-          "rank": 7,
-          "title": "What is the matter?",
-          "tmdb": {
-            "id": 1513183,
-            "media_type": "movie",
-            "release_date": "2026-05-13"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Diablo",
-          "tmdb": {
-            "id": 1127110,
-            "media_type": "movie",
-            "release_date": "2025-06-13"
-          }
-        },
-        {
           "rank": 9,
+          "title": "Masha and the Bear: Friends – At Yeti's",
+          "tmdb": {
+            "id": 1866426,
+            "media_type": "movie",
+            "release_date": "2026-12-01"
+          }
+        },
+        {
+          "rank": 10,
           "title": "El Hawa Sultan",
           "tmdb": {
             "id": 1282417,
             "media_type": "movie",
             "release_date": "2024-11-06"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Bahebek",
-          "tmdb": {
-            "id": 969880,
-            "media_type": "movie",
-            "release_date": "2022-07-07"
-          }
         }
       ]
     },
     {
       "catalog_id": "shahid.series",
-      "heading": "TOP TV Shows on Shahid in Morocco on December 29, 2026",
+      "heading": "TOP TV Shows on Shahid in Morocco on January 2, 2027",
       "category": "tv shows",
       "platform": "Shahid",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Sins and Roses",
-          "tmdb": {
-            "id": 300388,
-            "media_type": "tv",
-            "release_date": "2025-10-11"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Far Away",
           "tmdb": {
             "id": 274556,
@@ -524,16 +511,7 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Underground",
-          "tmdb": {
-            "id": 309328,
-            "media_type": "tv",
-            "release_date": "2026-01-28"
-          }
-        },
-        {
-          "rank": 4,
+          "rank": 2,
           "title": "Master Omur",
           "tmdb": {
             "id": 322280,
@@ -542,16 +520,25 @@
           }
         },
         {
-          "rank": 5,
-          "title": "You are the One I Love",
+          "rank": 3,
+          "title": "Sins and Roses",
           "tmdb": {
-            "id": 306215,
+            "id": 300388,
             "media_type": "tv",
-            "release_date": "2026-02-12"
+            "release_date": "2025-10-11"
           }
         },
         {
-          "rank": 6,
+          "rank": 4,
+          "title": "Underground",
+          "tmdb": {
+            "id": 309328,
+            "media_type": "tv",
+            "release_date": "2026-01-28"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Torn Apart",
           "tmdb": {
             "id": 317883,
@@ -560,7 +547,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "The Pit",
           "tmdb": {
             "id": 74823,
@@ -569,18 +556,27 @@
           }
         },
         {
-          "rank": 8,
-          "title": "The Best Match",
-          "tmdb": null
+          "rank": 7,
+          "title": "You are the One I Love",
+          "tmdb": {
+            "id": 306215,
+            "media_type": "tv",
+            "release_date": "2026-02-12"
+          }
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "Esref Ruya",
           "tmdb": {
             "id": 283123,
             "media_type": "tv",
             "release_date": "2025-03-19"
           }
+        },
+        {
+          "rank": 9,
+          "title": "The Best Match",
+          "tmdb": null
         },
         {
           "rank": 10,
@@ -595,10 +591,10 @@
     },
     {
       "catalog_id": "starz.movies",
-      "heading": "TOP Movies on Starz in Morocco on December 29, 2026",
+      "heading": "TOP Movies on Starz in Morocco on January 2, 2027",
       "category": "movies",
       "platform": "Starz",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -612,6 +608,15 @@
         },
         {
           "rank": 2,
+          "title": "Bambi: The Reckoning",
+          "tmdb": {
+            "id": 1049942,
+            "media_type": "movie",
+            "release_date": "2025-07-11"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Not Me",
           "tmdb": {
             "id": 882178,
@@ -620,7 +625,16 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
+          "title": "Wicker Park",
+          "tmdb": {
+            "id": 11208,
+            "media_type": "movie",
+            "release_date": "2004-09-03"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Fear Below",
           "tmdb": {
             "id": 1232933,
@@ -629,76 +643,58 @@
           }
         },
         {
-          "rank": 4,
-          "title": "The Lincoln Lawyer",
-          "tmdb": {
-            "id": 50348,
-            "media_type": "movie",
-            "release_date": "2011-03-17"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "1000 Mabrouk",
-          "tmdb": {
-            "id": 44090,
-            "media_type": "movie",
-            "release_date": "2009-06-26"
-          }
-        },
-        {
           "rank": 6,
-          "title": "Home Alone",
+          "title": "The Beekeeper",
           "tmdb": {
-            "id": 771,
+            "id": 866398,
             "media_type": "movie",
-            "release_date": "1990-11-16"
+            "release_date": "2024-01-08"
           }
         },
         {
           "rank": 7,
-          "title": "Tarek's Situation",
+          "title": "Gifted",
           "tmdb": {
-            "id": 42322,
+            "id": 400928,
             "media_type": "movie",
-            "release_date": "2006-01-03"
+            "release_date": "2017-04-07"
           }
         },
         {
           "rank": 8,
-          "title": "Home Alone 2: Lost in New York",
+          "title": "Jumanji: Welcome to the Jungle",
           "tmdb": {
-            "id": 772,
+            "id": 353486,
             "media_type": "movie",
-            "release_date": "1992-11-15"
+            "release_date": "2017-12-20"
           }
         },
         {
           "rank": 9,
-          "title": "Exhuma",
+          "title": "Jumanji: The Next Level",
           "tmdb": {
-            "id": 838209,
+            "id": 512200,
             "media_type": "movie",
-            "release_date": "2024-02-22"
+            "release_date": "2019-12-04"
           }
         },
         {
           "rank": 10,
-          "title": "5lbs of Pressure",
+          "title": "Light of My Eyes",
           "tmdb": {
-            "id": 1079346,
+            "id": 46098,
             "media_type": "movie",
-            "release_date": "2024-03-08"
+            "release_date": "2001-09-07"
           }
         }
       ]
     },
     {
       "catalog_id": "starz.series",
-      "heading": "TOP TV Shows on Starz in Morocco on December 29, 2026",
+      "heading": "TOP TV Shows on Starz in Morocco on January 2, 2027",
       "category": "tv shows",
       "platform": "Starz",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -712,20 +708,20 @@
         },
         {
           "rank": 2,
-          "title": "Resurrection: Ertugrul",
-          "tmdb": {
-            "id": 66017,
-            "media_type": "tv",
-            "release_date": "2014-12-11"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Kuruluş Osman",
           "tmdb": {
             "id": 95603,
             "media_type": "tv",
             "release_date": "2019-11-20"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Resurrection: Ertugrul",
+          "tmdb": {
+            "id": 66017,
+            "media_type": "tv",
+            "release_date": "2014-12-11"
           }
         },
         {
@@ -744,15 +740,6 @@
         },
         {
           "rank": 6,
-          "title": "Mehmed: Sultan of Conquests",
-          "tmdb": {
-            "id": 246621,
-            "media_type": "tv",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Ali Klay",
           "tmdb": {
             "id": 301329,
@@ -761,16 +748,7 @@
           }
         },
         {
-          "rank": 8,
-          "title": "The Great Seljuks",
-          "tmdb": {
-            "id": 110655,
-            "media_type": "tv",
-            "release_date": "2020-09-28"
-          }
-        },
-        {
-          "rank": 9,
+          "rank": 7,
           "title": "Saladın: The Conqueror of Jerusalem",
           "tmdb": {
             "id": 232132,
@@ -779,12 +757,30 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 8,
           "title": "Creatures",
           "tmdb": {
             "id": 283142,
             "media_type": "tv",
             "release_date": "2025-01-27"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Mehmed: Sultan of Conquests",
+          "tmdb": {
+            "id": 246621,
+            "media_type": "tv",
+            "release_date": "2024-02-27"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "The Great Seljuks",
+          "tmdb": {
+            "id": 110655,
+            "media_type": "tv",
+            "release_date": "2020-09-28"
           }
         }
       ]

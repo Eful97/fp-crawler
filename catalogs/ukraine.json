@@ -1,47 +1,20 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/ukraine/",
-  "page_title": "TOP 10 on Streaming in Ukraine on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Ukraine on January 2, 2027",
   "region": "ukraine",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:06:40.798238+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:25:34.726942+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Ukraine on December 29, 2026",
+      "heading": "TOP Movies on Netflix in Ukraine on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-          "tmdb": {
-            "id": 1457866,
-            "media_type": "movie",
-            "release_date": "2026-11-24"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Revenge",
-          "tmdb": {
-            "id": 1620334,
-            "media_type": "movie",
-            "release_date": "2026-12-23"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Proxies",
-          "tmdb": {
-            "id": 1623160,
-            "media_type": "movie",
-            "release_date": "2026-12-11"
-          }
-        },
-        {
-          "rank": 4,
           "title": "The Grinch",
           "tmdb": {
             "id": 360920,
@@ -50,25 +23,39 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Give Me Some Sugah",
+          "rank": 2,
+          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
           "tmdb": {
-            "id": 1559982,
+            "id": 1457866,
             "media_type": "movie",
-            "release_date": "2026-12-16"
+            "release_date": "2026-11-24"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Dances with Weights",
+          "tmdb": null
+        },
+        {
+          "rank": 4,
+          "title": "Revenge",
+          "tmdb": {
+            "id": 1620334,
+            "media_type": "movie",
+            "release_date": "2026-12-23"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Proxies",
+          "tmdb": {
+            "id": 1623160,
+            "media_type": "movie",
+            "release_date": "2026-12-11"
           }
         },
         {
           "rank": 6,
-          "title": "Ray Gunn",
-          "tmdb": {
-            "id": 940009,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Bad Day",
           "tmdb": {
             "id": 1515392,
@@ -77,36 +64,45 @@
           }
         },
         {
+          "rank": 7,
+          "title": "Train to Christmas",
+          "tmdb": null
+        },
+        {
           "rank": 8,
+          "title": "Ray Gunn",
+          "tmdb": {
+            "id": 940009,
+            "media_type": "movie",
+            "release_date": "2026-12-02"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Give Me Some Sugah",
+          "tmdb": {
+            "id": 1559982,
+            "media_type": "movie",
+            "release_date": "2026-12-16"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Guarding Stars",
           "tmdb": {
             "id": 1551025,
             "media_type": "movie",
             "release_date": "2026-11-18"
           }
-        },
-        {
-          "rank": 9,
-          "title": "Spider-Man: Brand New Day",
-          "tmdb": {
-            "id": 969681,
-            "media_type": "movie",
-            "release_date": "2026-07-29"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Dances with Weights",
-          "tmdb": null
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Ukraine on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in Ukraine on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -147,15 +143,24 @@
         },
         {
           "rank": 5,
-          "title": "The Voice of the Country",
+          "title": "Man Vs Baby",
           "tmdb": {
-            "id": 40122,
+            "id": 279601,
             "media_type": "tv",
-            "release_date": "2011-05-22"
+            "release_date": "2025-12-11"
           }
         },
         {
           "rank": 6,
+          "title": "The Boss Baby: Christmas Bonus",
+          "tmdb": {
+            "id": 1045944,
+            "media_type": "movie",
+            "release_date": "2022-12-06"
+          }
+        },
+        {
+          "rank": 7,
           "title": "ChiaroScuro",
           "tmdb": {
             "id": 336243,
@@ -164,7 +169,16 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 8,
+          "title": "The Gentlemen",
+          "tmdb": {
+            "id": 236235,
+            "media_type": "tv",
+            "release_date": "2024-03-07"
+          }
+        },
+        {
+          "rank": 9,
           "title": "The Åre Murders",
           "tmdb": {
             "id": 224021,
@@ -173,40 +187,22 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 10,
           "title": "The Body",
           "tmdb": {
             "id": 291507,
             "media_type": "tv",
             "release_date": "2026-11-11"
           }
-        },
-        {
-          "rank": 9,
-          "title": "Unaccustomed Earth",
-          "tmdb": {
-            "id": 289729,
-            "media_type": "tv",
-            "release_date": "2026-12-17"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "The Gentlemen",
-          "tmdb": {
-            "id": 236235,
-            "media_type": "tv",
-            "release_date": "2024-03-07"
-          }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.overall",
-      "heading": "TOP Overall on HBO Max in Ukraine on December 29, 2026",
+      "heading": "TOP Overall on HBO Max in Ukraine on January 2, 2027",
       "category": "overall",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -220,15 +216,6 @@
         },
         {
           "rank": 2,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
             "id": 672,
@@ -237,13 +224,18 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
             "id": 673,
             "media_type": "movie",
             "release_date": "2004-05-31"
           }
+        },
+        {
+          "rank": 4,
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 5,
@@ -256,20 +248,20 @@
         },
         {
           "rank": 6,
-          "title": "Harry Potter and the Order of the Phoenix",
-          "tmdb": {
-            "id": 675,
-            "media_type": "movie",
-            "release_date": "2007-07-08"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Harry Potter and the Half-Blood Prince",
           "tmdb": {
             "id": 767,
             "media_type": "movie",
             "release_date": "2009-07-15"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Harry Potter and the Order of the Phoenix",
+          "tmdb": {
+            "id": 675,
+            "media_type": "movie",
+            "release_date": "2007-07-08"
           }
         },
         {
@@ -283,48 +275,48 @@
         },
         {
           "rank": 9,
-          "title": "Practical Magic 2",
+          "title": "Making Magic",
           "tmdb": {
-            "id": 1302904,
-            "media_type": "movie",
-            "release_date": "2026-09-09"
+            "id": 346891,
+            "media_type": "tv",
+            "release_date": "2026-12-28"
           }
         },
         {
           "rank": 10,
-          "title": "Dune: Part Two",
+          "title": "Harry Potter and the Deathly Hallows: Part 2",
           "tmdb": {
-            "id": 693134,
+            "id": 12445,
             "media_type": "movie",
-            "release_date": "2024-02-27"
+            "release_date": "2011-07-12"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Ukraine on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Ukraine on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Catch Me If You Can",
+          "tmdb": {
+            "id": 640,
+            "media_type": "movie",
+            "release_date": "2002-12-16"
+          }
+        },
+        {
+          "rank": 2,
           "title": "F1",
           "tmdb": {
             "id": 911430,
             "media_type": "movie",
             "release_date": "2025-06-25"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Men in Black",
-          "tmdb": {
-            "id": 607,
-            "media_type": "movie",
-            "release_date": "1997-07-02"
           }
         },
         {
@@ -338,20 +330,20 @@
         },
         {
           "rank": 4,
-          "title": "The Gorge",
+          "title": "Men in Black",
           "tmdb": {
-            "id": 950396,
+            "id": 607,
             "media_type": "movie",
-            "release_date": "2025-02-13"
+            "release_date": "1997-07-02"
           }
         },
         {
           "rank": 5,
-          "title": "Spider-Man: Far from Home",
+          "title": "The Proposal",
           "tmdb": {
-            "id": 429617,
+            "id": 18240,
             "media_type": "movie",
-            "release_date": "2019-06-28"
+            "release_date": "2009-06-02"
           }
         },
         {
@@ -365,6 +357,15 @@
         },
         {
           "rank": 7,
+          "title": "The Gorge",
+          "tmdb": {
+            "id": 950396,
+            "media_type": "movie",
+            "release_date": "2025-02-13"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Sherlock Holmes",
           "tmdb": {
             "id": 10528,
@@ -373,40 +374,31 @@
           }
         },
         {
-          "rank": 8,
-          "title": "The Proposal",
+          "rank": 9,
+          "title": "Wolfs",
           "tmdb": {
-            "id": 18240,
+            "id": 877817,
             "media_type": "movie",
-            "release_date": "2009-06-02"
+            "release_date": "2024-09-20"
           }
         },
         {
-          "rank": 9,
+          "rank": 10,
           "title": "Luck",
           "tmdb": {
             "id": 585511,
             "media_type": "movie",
             "release_date": "2022-08-05"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Way of the Warrior Kid",
-          "tmdb": {
-            "id": 1280115,
-            "media_type": "movie",
-            "release_date": "2026-11-24"
-          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Ukraine on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Ukraine on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -420,20 +412,20 @@
         },
         {
           "rank": 2,
-          "title": "12 12 12",
-          "tmdb": {
-            "id": 254630,
-            "media_type": "tv",
-            "release_date": "2026-11-12"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Ted Lasso",
           "tmdb": {
             "id": 97546,
             "media_type": "tv",
             "release_date": "2020-08-14"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "12 12 12",
+          "tmdb": {
+            "id": 254630,
+            "media_type": "tv",
+            "release_date": "2026-11-12"
           }
         },
         {
@@ -447,15 +439,6 @@
         },
         {
           "rank": 5,
-          "title": "Timberlake",
-          "tmdb": {
-            "id": 343253,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Silo",
           "tmdb": {
             "id": 125988,
@@ -464,7 +447,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "Bad Monkey",
           "tmdb": {
             "id": 130853,
@@ -473,16 +456,16 @@
           }
         },
         {
-          "rank": 8,
-          "title": "See",
+          "rank": 7,
+          "title": "Timberlake",
           "tmdb": {
-            "id": 80752,
+            "id": 343253,
             "media_type": "tv",
-            "release_date": "2019-11-01"
+            "release_date": "2026-12-10"
           }
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "Foundation",
           "tmdb": {
             "id": 93740,
@@ -491,22 +474,31 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Dark Matter",
+          "rank": 9,
+          "title": "See",
           "tmdb": {
-            "id": 62425,
+            "id": 80752,
             "media_type": "tv",
-            "release_date": "2015-06-12"
+            "release_date": "2019-11-01"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Stick",
+          "tmdb": {
+            "id": 248830,
+            "media_type": "tv",
+            "release_date": "2025-06-03"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Ukraine on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Ukraine on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -520,15 +512,6 @@
         },
         {
           "rank": 2,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Home Alone",
           "tmdb": {
             "id": 771,
@@ -537,7 +520,30 @@
           }
         },
         {
+          "rank": 3,
+          "title": "Home Alone 2: Lost in New York",
+          "tmdb": {
+            "id": 772,
+            "media_type": "movie",
+            "release_date": "1992-11-15"
+          }
+        },
+        {
           "rank": 4,
+          "title": "The Odyssey",
+          "tmdb": {
+            "id": 1368337,
+            "media_type": "movie",
+            "release_date": "2026-07-15"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
+        },
+        {
+          "rank": 6,
           "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
             "id": 672,
@@ -546,67 +552,49 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Home Alone 2: Lost in New York",
-          "tmdb": {
-            "id": 772,
-            "media_type": "movie",
-            "release_date": "1992-11-15"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Odyssey",
-          "tmdb": {
-            "id": 1368337,
-            "media_type": "movie",
-            "release_date": "2026-07-15"
-          }
-        },
-        {
           "rank": 7,
+          "title": "Digger",
+          "tmdb": {
+            "id": 1248832,
+            "media_type": "movie",
+            "release_date": "2026-09-28"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Harry Potter and the Goblet of Fire",
+          "tmdb": {
+            "id": 674,
+            "media_type": "movie",
+            "release_date": "2005-11-16"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Harry Potter and the Order of the Phoenix",
+          "tmdb": {
+            "id": 675,
+            "media_type": "movie",
+            "release_date": "2007-07-08"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Harry Potter and the Half-Blood Prince",
           "tmdb": {
             "id": 767,
             "media_type": "movie",
             "release_date": "2009-07-15"
           }
-        },
-        {
-          "rank": 8,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Harry Potter and the Prisoner of Azkaban",
-          "tmdb": {
-            "id": 673,
-            "media_type": "movie",
-            "release_date": "2004-05-31"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
         }
       ]
     },
     {
       "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in Ukraine on December 29, 2026",
+      "heading": "TOP Movies on Google in Ukraine on January 2, 2027",
       "category": "movies",
       "platform": "Google",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -629,15 +617,6 @@
         },
         {
           "rank": 3,
-          "title": "Home Alone 2: Lost in New York",
-          "tmdb": {
-            "id": 772,
-            "media_type": "movie",
-            "release_date": "1992-11-15"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Dune: Part Two",
           "tmdb": {
             "id": 693134,
@@ -646,34 +625,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Grinch",
-          "tmdb": {
-            "id": 360920,
-            "media_type": "movie",
-            "release_date": "2018-11-08"
-          }
-        },
-        {
-          "rank": 8,
+          "rank": 4,
           "title": "Resident Evil",
           "tmdb": {
             "id": 1423191,
@@ -682,7 +634,21 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 5,
+          "title": "Home Alone 2: Lost in New York",
+          "tmdb": {
+            "id": 772,
+            "media_type": "movie",
+            "release_date": "1992-11-15"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
+        },
+        {
+          "rank": 7,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
@@ -691,22 +657,40 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Mission: Impossible - The Final Reckoning",
+          "rank": 8,
+          "title": "Dune",
           "tmdb": {
-            "id": 575265,
+            "id": 438631,
             "media_type": "movie",
-            "release_date": "2025-05-17"
+            "release_date": "2021-09-15"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Grinch",
+          "tmdb": {
+            "id": 360920,
+            "media_type": "movie",
+            "release_date": "2018-11-08"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Forrest Gump",
+          "tmdb": {
+            "id": 13,
+            "media_type": "movie",
+            "release_date": "1994-06-23"
           }
         }
       ]
     },
     {
       "catalog_id": "rakuten-tv.movies",
-      "heading": "TOP Movies on Rakuten TV in Ukraine on December 29, 2026",
+      "heading": "TOP Movies on Rakuten TV in Ukraine on January 2, 2027",
       "category": "movies",
       "platform": "Rakuten TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -720,6 +704,15 @@
         },
         {
           "rank": 2,
+          "title": "Ebenezer",
+          "tmdb": {
+            "id": 1567605,
+            "media_type": "movie",
+            "release_date": "2026-11-11"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Clayface",
           "tmdb": {
             "id": 1400940,
@@ -728,43 +721,7 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Heart of the Beast",
-          "tmdb": {
-            "id": 1263337,
-            "media_type": "movie",
-            "release_date": "2026-09-23"
-          }
-        },
-        {
           "rank": 4,
-          "title": "Other Mommy",
-          "tmdb": {
-            "id": 1400837,
-            "media_type": "movie",
-            "release_date": "2026-10-07"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Whalefall",
-          "tmdb": {
-            "id": 1255833,
-            "media_type": "movie",
-            "release_date": "2026-10-14"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Evil Dead Burn",
-          "tmdb": {
-            "id": 1212763,
-            "media_type": "movie",
-            "release_date": "2026-07-07"
-          }
-        },
-        {
-          "rank": 7,
           "title": "The Cat in the Hat",
           "tmdb": {
             "id": 1117898,
@@ -773,21 +730,48 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Insidious: Out of the Further",
+          "rank": 5,
+          "title": "Heart of the Beast",
           "tmdb": {
-            "id": 1291595,
+            "id": 1263337,
             "media_type": "movie",
-            "release_date": "2026-08-19"
+            "release_date": "2026-09-23"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Ghost Soldier",
+          "tmdb": {
+            "id": 1562642,
+            "media_type": "movie",
+            "release_date": "2026-11-04"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Evil Dead Burn",
+          "tmdb": {
+            "id": 1212763,
+            "media_type": "movie",
+            "release_date": "2026-07-07"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Digger",
+          "tmdb": {
+            "id": 1248832,
+            "media_type": "movie",
+            "release_date": "2026-09-28"
           }
         },
         {
           "rank": 9,
-          "title": "Street Fighter",
+          "title": "Other Mommy",
           "tmdb": {
-            "id": 1153576,
+            "id": 1400837,
             "media_type": "movie",
-            "release_date": "2026-10-13"
+            "release_date": "2026-10-07"
           }
         },
         {

@@ -1,20 +1,29 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/portugal/",
-  "page_title": "TOP 10 on Streaming in Portugal on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Portugal on January 2, 2027",
   "region": "portugal",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:04:23.615056+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:24:52.848957+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Portugal on December 29, 2026",
+      "heading": "TOP Movies on Netflix in Portugal on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "One Last Shot",
+          "tmdb": {
+            "id": 1607127,
+            "media_type": "movie",
+            "release_date": "2026-09-22"
+          }
+        },
+        {
+          "rank": 2,
           "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
           "tmdb": {
             "id": 1457866,
@@ -23,7 +32,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "The Killer",
           "tmdb": {
             "id": 800158,
@@ -32,25 +41,7 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Give Me Some Sugah",
-          "tmdb": {
-            "id": 1559982,
-            "media_type": "movie",
-            "release_date": "2026-12-16"
-          }
-        },
-        {
           "rank": 4,
-          "title": "Proxies",
-          "tmdb": {
-            "id": 1623160,
-            "media_type": "movie",
-            "release_date": "2026-12-11"
-          }
-        },
-        {
-          "rank": 5,
           "title": "The Grinch",
           "tmdb": {
             "id": 360920,
@@ -59,16 +50,34 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Mission: Cross 2",
+          "rank": 5,
+          "title": "Sonic the Hedgehog 2",
           "tmdb": {
-            "id": 1579433,
+            "id": 675353,
             "media_type": "movie",
-            "release_date": "2026-12-25"
+            "release_date": "2022-03-30"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Give Me Some Sugah",
+          "tmdb": {
+            "id": 1559982,
+            "media_type": "movie",
+            "release_date": "2026-12-16"
           }
         },
         {
           "rank": 7,
+          "title": "Proxies",
+          "tmdb": {
+            "id": 1623160,
+            "media_type": "movie",
+            "release_date": "2026-12-11"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Bad Day",
           "tmdb": {
             "id": 1515392,
@@ -77,21 +86,12 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Ray Gunn",
-          "tmdb": {
-            "id": 940009,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
           "rank": 9,
-          "title": "Mission: Impossible - The Final Reckoning",
+          "title": "Repentance",
           "tmdb": {
-            "id": 575265,
+            "id": 80920,
             "media_type": "movie",
-            "release_date": "2025-05-17"
+            "release_date": "2014-02-28"
           }
         },
         {
@@ -107,10 +107,10 @@
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Portugal on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in Portugal on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -124,20 +124,20 @@
         },
         {
           "rank": 2,
-          "title": "Grifters",
-          "tmdb": {
-            "id": 336108,
-            "media_type": "tv",
-            "release_date": "2026-12-09"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Portugal Criminal",
           "tmdb": {
             "id": 330139,
             "media_type": "tv",
             "release_date": "2026-08-02"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Grifters",
+          "tmdb": {
+            "id": 336108,
+            "media_type": "tv",
+            "release_date": "2026-12-09"
           }
         },
         {
@@ -160,24 +160,15 @@
         },
         {
           "rank": 6,
-          "title": "The Cage",
+          "title": "Rick and Morty",
           "tmdb": {
-            "id": 230003,
+            "id": 60625,
             "media_type": "tv",
-            "release_date": "2024-11-08"
+            "release_date": "2013-12-02"
           }
         },
         {
           "rank": 7,
-          "title": "Purple Dahlia",
-          "tmdb": {
-            "id": 297430,
-            "media_type": "tv",
-            "release_date": "2026-12-24"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Between Lands",
           "tmdb": {
             "id": 233592,
@@ -186,241 +177,46 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Murder of JonBenét Ramsey",
+          "rank": 8,
+          "title": "The Cage",
           "tmdb": {
-            "id": 270596,
+            "id": 230003,
             "media_type": "tv",
-            "release_date": "2026-12-10"
+            "release_date": "2024-11-08"
           }
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "Trinity",
           "tmdb": {
             "id": 294607,
             "media_type": "tv",
             "release_date": "2026-12-01"
           }
-        }
-      ]
-    },
-    {
-      "catalog_id": "netflix.kids-movies",
-      "heading": "TOP Kids Movies on Netflix in Portugal on December 29, 2026",
-      "category": "kids movies",
-      "platform": "Netflix",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "The Grinch",
-          "tmdb": {
-            "id": 360920,
-            "media_type": "movie",
-            "release_date": "2018-11-08"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Ray Gunn",
-          "tmdb": {
-            "id": 940009,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "PAW Patrol: The Movie",
-          "tmdb": {
-            "id": 675445,
-            "media_type": "movie",
-            "release_date": "2021-08-09"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Smurfs",
-          "tmdb": {
-            "id": 936108,
-            "media_type": "movie",
-            "release_date": "2025-06-30"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Steps",
-          "tmdb": {
-            "id": 1595124,
-            "media_type": "movie",
-            "release_date": "2026-11-20"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "How the Grinch Stole Christmas",
-          "tmdb": {
-            "id": 8871,
-            "media_type": "movie",
-            "release_date": "2000-11-17"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Despicable Me 4",
-          "tmdb": {
-            "id": 519182,
-            "media_type": "movie",
-            "release_date": "2024-06-20"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Dolphins: My Close Encounters",
-          "tmdb": {
-            "id": 1766439,
-            "media_type": "movie",
-            "release_date": "2026-09-28"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Another Disaster Holiday",
-          "tmdb": {
-            "id": 1780021,
-            "media_type": "movie",
-            "release_date": "2026-12-11"
-          }
         },
         {
           "rank": 10,
-          "title": "That Christmas",
+          "title": "Purple Dahlia",
           "tmdb": {
-            "id": 645757,
-            "media_type": "movie",
-            "release_date": "2024-11-27"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "netflix.kids-tv-shows",
-      "heading": "TOP Kids TV Shows on Netflix in Portugal on December 29, 2026",
-      "category": "kids tv shows",
-      "platform": "Netflix",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "Salish's 12 Games of Christmas",
-          "tmdb": {
-            "id": 341600,
+            "id": 297430,
             "media_type": "tv",
-            "release_date": "2026-11-28"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Miraculous World: London, At the Edge of Time",
-          "tmdb": {
-            "id": 1147416,
-            "media_type": "movie",
-            "release_date": "2024-11-14"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Salish & Jordan Matter",
-          "tmdb": {
-            "id": 318906,
-            "media_type": "tv",
-            "release_date": "2026-04-11"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
-          "tmdb": {
-            "id": 336605,
-            "media_type": "tv",
-            "release_date": "2026-12-09"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Doozie's Doghouse",
-          "tmdb": {
-            "id": 336478,
-            "media_type": "tv",
-            "release_date": "2026-11-09"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Peppa Pig",
-          "tmdb": {
-            "id": 12225,
-            "media_type": "tv",
-            "release_date": "2004-05-31"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Boss Baby: Christmas Bonus",
-          "tmdb": {
-            "id": 1045944,
-            "media_type": "movie",
-            "release_date": "2022-12-06"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Man Vs Baby",
-          "tmdb": {
-            "id": 279601,
-            "media_type": "tv",
-            "release_date": "2025-12-11"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Hot Wheels Let's Race: Attack of the T-Rex",
-          "tmdb": {
-            "id": 1802674,
-            "media_type": "movie",
-            "release_date": "2026-10-20"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Mermaid Magic",
-          "tmdb": {
-            "id": 231725,
-            "media_type": "tv",
-            "release_date": "2024-08-22"
+            "release_date": "2026-12-24"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in Portugal on December 29, 2026",
+      "heading": "TOP Movies on HBO Max in Portugal on January 2, 2027",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 2,
@@ -433,20 +229,20 @@
         },
         {
           "rank": 3,
-          "title": "Practical Magic 2",
-          "tmdb": {
-            "id": 1302904,
-            "media_type": "movie",
-            "release_date": "2026-09-09"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
             "id": 673,
             "media_type": "movie",
             "release_date": "2004-05-31"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Practical Magic 2",
+          "tmdb": {
+            "id": 1302904,
+            "media_type": "movie",
+            "release_date": "2026-09-09"
           }
         },
         {
@@ -478,15 +274,6 @@
         },
         {
           "rank": 8,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "tmdb": {
             "id": 12444,
@@ -495,22 +282,31 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "tmdb": {
             "id": 12445,
             "media_type": "movie",
             "release_date": "2011-07-12"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Dune: Part Two",
+          "tmdb": {
+            "id": 693134,
+            "media_type": "movie",
+            "release_date": "2024-02-27"
+          }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in Portugal on December 29, 2026",
+      "heading": "TOP TV Shows on HBO Max in Portugal on January 2, 2027",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -533,24 +329,15 @@
         },
         {
           "rank": 3,
-          "title": "The Gilded Age",
+          "title": "Making Magic",
           "tmdb": {
-            "id": 81723,
+            "id": 346891,
             "media_type": "tv",
-            "release_date": "2022-01-24"
+            "release_date": "2026-12-28"
           }
         },
         {
           "rank": 4,
-          "title": "Yellowjackets",
-          "tmdb": {
-            "id": 117488,
-            "media_type": "tv",
-            "release_date": "2021-11-14"
-          }
-        },
-        {
-          "rank": 5,
           "title": "The Pitt",
           "tmdb": {
             "id": 250307,
@@ -559,25 +346,16 @@
           }
         },
         {
+          "rank": 5,
+          "title": "The Gilded Age",
+          "tmdb": {
+            "id": 81723,
+            "media_type": "tv",
+            "release_date": "2022-01-24"
+          }
+        },
+        {
           "rank": 6,
-          "title": "Strike",
-          "tmdb": {
-            "id": 72748,
-            "media_type": "tv",
-            "release_date": "2017-08-27"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Institute",
-          "tmdb": {
-            "id": 253372,
-            "media_type": "tv",
-            "release_date": "2025-07-13"
-          }
-        },
-        {
-          "rank": 8,
           "title": "The Last of Us",
           "tmdb": {
             "id": 100088,
@@ -586,7 +364,7 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 7,
           "title": "A Knight of the Seven Kingdoms",
           "tmdb": {
             "id": 224372,
@@ -595,35 +373,44 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Dune: Prophecy",
+          "rank": 8,
+          "title": "Yellowjackets",
           "tmdb": {
-            "id": 90228,
+            "id": 117488,
             "media_type": "tv",
-            "release_date": "2024-11-17"
+            "release_date": "2021-11-14"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Institute",
+          "tmdb": {
+            "id": 253372,
+            "media_type": "tv",
+            "release_date": "2025-07-13"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Strike",
+          "tmdb": {
+            "id": 72748,
+            "media_type": "tv",
+            "release_date": "2017-08-27"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in Portugal on December 29, 2026",
+      "heading": "TOP Movies on Disney+ in Portugal on January 2, 2027",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Home Alone 2: Lost in New York",
-          "tmdb": {
-            "id": 772,
-            "media_type": "movie",
-            "release_date": "1992-11-15"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Home Alone",
           "tmdb": {
             "id": 771,
@@ -632,52 +419,25 @@
           }
         },
         {
-          "rank": 3,
-          "title": "The Dog Stars",
+          "rank": 2,
+          "title": "Top Gun: Maverick",
           "tmdb": {
-            "id": 1384216,
+            "id": 361743,
             "media_type": "movie",
-            "release_date": "2026-08-26"
+            "release_date": "2022-05-21"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Home Alone 2: Lost in New York",
+          "tmdb": {
+            "id": 772,
+            "media_type": "movie",
+            "release_date": "1992-11-15"
           }
         },
         {
           "rank": 4,
-          "title": "Santo António - Lisbon Love",
-          "tmdb": {
-            "id": 1610820,
-            "media_type": "movie",
-            "release_date": "2026-09-10"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Avengers: Endgame",
-          "tmdb": {
-            "id": 299534,
-            "media_type": "movie",
-            "release_date": "2019-04-24"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Moana",
-          "tmdb": {
-            "id": 1108427,
-            "media_type": "movie",
-            "release_date": "2026-07-08"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Avengers",
-          "tmdb": {
-            "id": 24428,
-            "media_type": "movie",
-            "release_date": "2012-04-25"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Frozen",
           "tmdb": {
             "id": 109445,
@@ -686,44 +446,71 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Grinch",
+          "rank": 5,
+          "title": "Santo António - Lisbon Love",
           "tmdb": {
-            "id": 360920,
+            "id": 1610820,
             "media_type": "movie",
-            "release_date": "2018-11-08"
+            "release_date": "2026-09-10"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Ratatouille",
+          "tmdb": {
+            "id": 2062,
+            "media_type": "movie",
+            "release_date": "2007-06-28"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Moana",
+          "tmdb": {
+            "id": 1108427,
+            "media_type": "movie",
+            "release_date": "2026-07-08"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Zootopia 2",
+          "tmdb": {
+            "id": 1084242,
+            "media_type": "movie",
+            "release_date": "2025-11-26"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Encanto",
+          "tmdb": {
+            "id": 568124,
+            "media_type": "movie",
+            "release_date": "2021-11-24"
           }
         },
         {
           "rank": 10,
-          "title": "Avengers: Infinity War",
+          "title": "Cars",
           "tmdb": {
-            "id": 299536,
+            "id": 920,
             "media_type": "movie",
-            "release_date": "2018-04-25"
+            "release_date": "2006-06-08"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in Portugal on December 29, 2026",
+      "heading": "TOP TV Shows on Disney+ in Portugal on January 2, 2027",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Destino Maior",
-          "tmdb": {
-            "id": 334077,
-            "media_type": "tv",
-            "release_date": "2026-09-14"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Only Murders in the Building",
           "tmdb": {
             "id": 107113,
@@ -732,16 +519,16 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Percy Jackson and the Olympians",
+          "rank": 2,
+          "title": "Destino Maior",
           "tmdb": {
-            "id": 103540,
+            "id": 334077,
             "media_type": "tv",
-            "release_date": "2023-12-19"
+            "release_date": "2026-09-14"
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Bluey Compilations",
           "tmdb": {
             "id": 328337,
@@ -750,12 +537,21 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Loki",
+          "rank": 4,
+          "title": "Animal Oddballs",
           "tmdb": {
-            "id": 84958,
+            "id": 343816,
             "media_type": "tv",
-            "release_date": "2021-06-09"
+            "release_date": "2026-12-26"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Percy Jackson and the Olympians",
+          "tmdb": {
+            "id": 103540,
+            "media_type": "tv",
+            "release_date": "2023-12-19"
           }
         },
         {
@@ -769,11 +565,11 @@
         },
         {
           "rank": 7,
-          "title": "Animal Oddballs",
+          "title": "Your Friendly Neighborhood Spider-Man",
           "tmdb": {
-            "id": 343816,
+            "id": 138503,
             "media_type": "tv",
-            "release_date": "2026-12-26"
+            "release_date": "2025-01-29"
           }
         },
         {
@@ -787,39 +583,39 @@
         },
         {
           "rank": 9,
-          "title": "The Lowdown",
+          "title": "Olaf Presents",
           "tmdb": {
-            "id": 273247,
+            "id": 134297,
             "media_type": "tv",
-            "release_date": "2025-09-23"
+            "release_date": "2021-11-12"
           }
         },
         {
           "rank": 10,
-          "title": "Coven Academy",
+          "title": "Spidey and His Amazing Friends",
           "tmdb": {
-            "id": 298505,
+            "id": 127635,
             "media_type": "tv",
-            "release_date": "2026-10-01"
+            "release_date": "2021-08-06"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.overall",
-      "heading": "TOP Overall on Amazon Prime in Portugal on December 29, 2026",
+      "heading": "TOP Overall on Amazon Prime in Portugal on January 2, 2027",
       "category": "overall",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Verity",
+          "title": "Coração de Mãe",
           "tmdb": {
-            "id": 1283515,
-            "media_type": "movie",
-            "release_date": "2026-09-30"
+            "id": 334105,
+            "media_type": "tv",
+            "release_date": "2026-09-07"
           }
         },
         {
@@ -833,6 +629,24 @@
         },
         {
           "rank": 3,
+          "title": "Verity",
+          "tmdb": {
+            "id": 1283515,
+            "media_type": "movie",
+            "release_date": "2026-09-30"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Beast Games",
+          "tmdb": {
+            "id": 249522,
+            "media_type": "tv",
+            "release_date": "2024-12-19"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Maxton Hall - The World Between Us",
           "tmdb": {
             "id": 250670,
@@ -841,7 +655,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 6,
           "title": "Normal",
           "tmdb": {
             "id": 1242332,
@@ -850,30 +664,12 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Coração de Mãe",
-          "tmdb": {
-            "id": 334105,
-            "media_type": "tv",
-            "release_date": "2026-09-07"
-          }
-        },
-        {
-          "rank": 6,
+          "rank": 7,
           "title": "The Man with the Bag",
           "tmdb": {
             "id": 1137888,
             "media_type": "movie",
             "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Lisbon Noir",
-          "tmdb": {
-            "id": 293940,
-            "media_type": "tv",
-            "release_date": "2026-05-04"
           }
         },
         {
@@ -887,30 +683,26 @@
         },
         {
           "rank": 9,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 10,
-          "title": "Dune: Part Two",
+          "title": "The Silent Hour",
           "tmdb": {
-            "id": 693134,
+            "id": 1047373,
             "media_type": "movie",
-            "release_date": "2024-02-27"
+            "release_date": "2024-10-03"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in Portugal on December 29, 2026",
+      "heading": "TOP Movies on Amazon Prime in Portugal on January 2, 2027",
       "category": "movies",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -942,20 +734,16 @@
         },
         {
           "rank": 4,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 5,
-          "title": "Dune: Part Two",
+          "title": "The Silent Hour",
           "tmdb": {
-            "id": 693134,
+            "id": 1047373,
             "media_type": "movie",
-            "release_date": "2024-02-27"
+            "release_date": "2024-10-03"
           }
         },
         {
@@ -969,24 +757,6 @@
         },
         {
           "rank": 7,
-          "title": "Nuremberg",
-          "tmdb": {
-            "id": 1214931,
-            "media_type": "movie",
-            "release_date": "2025-11-06"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "The Silent Hour",
-          "tmdb": {
-            "id": 1047373,
-            "media_type": "movie",
-            "release_date": "2024-10-03"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
             "id": 673,
@@ -995,44 +765,44 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Dune",
+          "rank": 8,
+          "title": "Dune: Part Two",
           "tmdb": {
-            "id": 438631,
+            "id": 693134,
             "media_type": "movie",
-            "release_date": "2021-09-15"
+            "release_date": "2024-02-27"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Clashing Through the Snow",
+          "tmdb": {
+            "id": 1611767,
+            "media_type": "movie",
+            "release_date": "2026-11-11"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Harry Potter and the Goblet of Fire",
+          "tmdb": {
+            "id": 674,
+            "media_type": "movie",
+            "release_date": "2005-11-16"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in Portugal on December 29, 2026",
+      "heading": "TOP TV Shows on Amazon Prime in Portugal on January 2, 2027",
       "category": "tv shows",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Páginas da Vida",
-          "tmdb": {
-            "id": 42789,
-            "media_type": "tv",
-            "release_date": "2006-07-10"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Maxton Hall - The World Between Us",
-          "tmdb": {
-            "id": 250670,
-            "media_type": "tv",
-            "release_date": "2024-05-09"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Coração de Mãe",
           "tmdb": {
             "id": 334105,
@@ -1041,12 +811,30 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Lisbon Noir",
+          "rank": 2,
+          "title": "Páginas da Vida",
           "tmdb": {
-            "id": 293940,
+            "id": 42789,
             "media_type": "tv",
-            "release_date": "2026-05-04"
+            "release_date": "2006-07-10"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Maxton Hall - The World Between Us",
+          "tmdb": {
+            "id": 250670,
+            "media_type": "tv",
+            "release_date": "2024-05-09"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Beast Games",
+          "tmdb": {
+            "id": 249522,
+            "media_type": "tv",
+            "release_date": "2024-12-19"
           }
         },
         {
@@ -1060,11 +848,11 @@
         },
         {
           "rank": 6,
-          "title": "Beast Games",
+          "title": "Lisbon Noir",
           "tmdb": {
-            "id": 249522,
+            "id": 293940,
             "media_type": "tv",
-            "release_date": "2024-12-19"
+            "release_date": "2026-05-04"
           }
         },
         {
@@ -1087,11 +875,11 @@
         },
         {
           "rank": 9,
-          "title": "Sacred Jewel",
+          "title": "The Chosen",
           "tmdb": {
-            "id": 258862,
+            "id": 85077,
             "media_type": "tv",
-            "release_date": "2026-12-05"
+            "release_date": "2019-04-21"
           }
         },
         {
@@ -1107,23 +895,14 @@
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Portugal on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Portugal on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Way of the Warrior Kid",
-          "tmdb": {
-            "id": 1280115,
-            "media_type": "movie",
-            "release_date": "2026-11-24"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Mayday",
           "tmdb": {
             "id": 1137844,
@@ -1132,16 +911,16 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Outcome",
+          "rank": 2,
+          "title": "Way of the Warrior Kid",
           "tmdb": {
-            "id": 1049471,
+            "id": 1280115,
             "media_type": "movie",
-            "release_date": "2026-04-06"
+            "release_date": "2026-11-24"
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "F1",
           "tmdb": {
             "id": 911430,
@@ -1150,16 +929,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Matchbox the Movie",
-          "tmdb": {
-            "id": 1148365,
-            "media_type": "movie",
-            "release_date": "2026-10-05"
-          }
-        },
-        {
-          "rank": 6,
+          "rank": 4,
           "title": "Fountain of Youth",
           "tmdb": {
             "id": 1098006,
@@ -1168,25 +938,16 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Gorge",
+          "rank": 5,
+          "title": "Outcome",
           "tmdb": {
-            "id": 950396,
+            "id": 1049471,
             "media_type": "movie",
-            "release_date": "2025-02-13"
+            "release_date": "2026-04-06"
           }
         },
         {
-          "rank": 8,
-          "title": "Tenzing",
-          "tmdb": {
-            "id": 1288069,
-            "media_type": "movie",
-            "release_date": "2026-10-09"
-          }
-        },
-        {
-          "rank": 9,
+          "rank": 6,
           "title": "Wolfs",
           "tmdb": {
             "id": 877817,
@@ -1195,22 +956,49 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Snoopy Presents: 12 Days of Snoopy",
+          "rank": 7,
+          "title": "Matchbox the Movie",
           "tmdb": {
-            "id": 1780407,
+            "id": 1148365,
             "media_type": "movie",
-            "release_date": "2026-11-12"
+            "release_date": "2026-10-05"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Gorge",
+          "tmdb": {
+            "id": 950396,
+            "media_type": "movie",
+            "release_date": "2025-02-13"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Tenzing",
+          "tmdb": {
+            "id": 1288069,
+            "media_type": "movie",
+            "release_date": "2026-10-09"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "The Family Plan 2",
+          "tmdb": {
+            "id": 1363123,
+            "media_type": "movie",
+            "release_date": "2025-11-11"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Portugal on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Portugal on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1224,60 +1012,6 @@
         },
         {
           "rank": 2,
-          "title": "12 12 12",
-          "tmdb": {
-            "id": 254630,
-            "media_type": "tv",
-            "release_date": "2026-11-12"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Ted Lasso",
-          "tmdb": {
-            "id": 97546,
-            "media_type": "tv",
-            "release_date": "2020-08-14"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Silo",
-          "tmdb": {
-            "id": 125988,
-            "media_type": "tv",
-            "release_date": "2023-05-04"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Slow Horses",
-          "tmdb": {
-            "id": 95480,
-            "media_type": "tv",
-            "release_date": "2022-04-01"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Timberlake",
-          "tmdb": {
-            "id": 343253,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Bad Monkey",
-          "tmdb": {
-            "id": 130853,
-            "media_type": "tv",
-            "release_date": "2024-08-13"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Stick",
           "tmdb": {
             "id": 248830,
@@ -1286,31 +1020,85 @@
           }
         },
         {
+          "rank": 3,
+          "title": "12 12 12",
+          "tmdb": {
+            "id": 254630,
+            "media_type": "tv",
+            "release_date": "2026-11-12"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Bad Monkey",
+          "tmdb": {
+            "id": 130853,
+            "media_type": "tv",
+            "release_date": "2024-08-13"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Ted Lasso",
+          "tmdb": {
+            "id": 97546,
+            "media_type": "tv",
+            "release_date": "2020-08-14"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Silo",
+          "tmdb": {
+            "id": 125988,
+            "media_type": "tv",
+            "release_date": "2023-05-04"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Slow Horses",
+          "tmdb": {
+            "id": 95480,
+            "media_type": "tv",
+            "release_date": "2022-04-01"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Timberlake",
+          "tmdb": {
+            "id": 343253,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
+          }
+        },
+        {
           "rank": 9,
+          "title": "Widow's Bay",
+          "tmdb": {
+            "id": 270476,
+            "media_type": "tv",
+            "release_date": "2026-04-28"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Shrinking",
           "tmdb": {
             "id": 136311,
             "media_type": "tv",
             "release_date": "2023-01-26"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Dark Matter",
-          "tmdb": {
-            "id": 62425,
-            "media_type": "tv",
-            "release_date": "2015-06-12"
-          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Portugal on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Portugal on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1333,51 +1121,15 @@
         },
         {
           "rank": 3,
-          "title": "Dune: Part Two",
+          "title": "Digger",
           "tmdb": {
-            "id": 693134,
+            "id": 1248832,
             "media_type": "movie",
-            "release_date": "2024-02-27"
+            "release_date": "2026-09-28"
           }
         },
         {
           "rank": 4,
-          "title": "Resident Evil",
-          "tmdb": {
-            "id": 1423191,
-            "media_type": "movie",
-            "release_date": "2026-09-16"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
-          "tmdb": {
-            "id": 695721,
-            "media_type": "movie",
-            "release_date": "2023-11-15"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Street Fighter",
-          "tmdb": {
-            "id": 1153576,
-            "media_type": "movie",
-            "release_date": "2026-10-13"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Jumanji: The Next Level",
-          "tmdb": {
-            "id": 512200,
-            "media_type": "movie",
-            "release_date": "2019-12-04"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Dune: Part Three",
           "tmdb": {
             "id": 1170608,
@@ -1386,31 +1138,67 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Spider-Man: Brand New Day",
+          "rank": 5,
+          "title": "Obsession",
           "tmdb": {
-            "id": 969681,
+            "id": 1339713,
             "media_type": "movie",
-            "release_date": "2026-07-29"
+            "release_date": "2026-05-13"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Jumanji: The Next Level",
+          "tmdb": {
+            "id": 512200,
+            "media_type": "movie",
+            "release_date": "2019-12-04"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Nosferatu",
+          "tmdb": {
+            "id": 426063,
+            "media_type": "movie",
+            "release_date": "2024-12-25"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Resident Evil",
+          "tmdb": {
+            "id": 1423191,
+            "media_type": "movie",
+            "release_date": "2026-09-16"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Lord of the Rings: The Fellowship of the Ring",
+          "tmdb": {
+            "id": 120,
+            "media_type": "movie",
+            "release_date": "2001-12-18"
           }
         },
         {
           "rank": 10,
-          "title": "Home Alone 2: Lost in New York",
+          "title": "PAW Patrol: The Dino Movie",
           "tmdb": {
-            "id": 772,
+            "id": 1185806,
             "media_type": "movie",
-            "release_date": "1992-11-15"
+            "release_date": "2026-07-23"
           }
         }
       ]
     },
     {
       "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in Portugal on December 29, 2026",
+      "heading": "TOP Movies on Google in Portugal on January 2, 2027",
       "category": "movies",
       "platform": "Google",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1424,24 +1212,6 @@
         },
         {
           "rank": 2,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Home Alone",
-          "tmdb": {
-            "id": 771,
-            "media_type": "movie",
-            "release_date": "1990-11-16"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Heart of the Beast",
           "tmdb": {
             "id": 1263337,
@@ -1450,12 +1220,30 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Mission: Impossible - The Final Reckoning",
+          "rank": 3,
+          "title": "Dune: Part Two",
           "tmdb": {
-            "id": 575265,
+            "id": 693134,
             "media_type": "movie",
-            "release_date": "2025-05-17"
+            "release_date": "2024-02-27"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Obsession",
+          "tmdb": {
+            "id": 1339713,
+            "media_type": "movie",
+            "release_date": "2026-05-13"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Home Alone",
+          "tmdb": {
+            "id": 771,
+            "media_type": "movie",
+            "release_date": "1990-11-16"
           }
         },
         {
@@ -1469,48 +1257,48 @@
         },
         {
           "rank": 7,
-          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+          "title": "Clayface",
           "tmdb": {
-            "id": 695721,
+            "id": 1400940,
             "media_type": "movie",
-            "release_date": "2023-11-15"
+            "release_date": "2026-10-19"
           }
         },
         {
           "rank": 8,
-          "title": "Avatar: Fire and Ash",
+          "title": "Disclosure Day",
           "tmdb": {
-            "id": 83533,
+            "id": 1275779,
             "media_type": "movie",
-            "release_date": "2025-12-17"
+            "release_date": "2026-06-10"
           }
         },
         {
           "rank": 9,
-          "title": "Project Hail Mary",
+          "title": "Digger",
           "tmdb": {
-            "id": 687163,
+            "id": 1248832,
             "media_type": "movie",
-            "release_date": "2026-03-15"
+            "release_date": "2026-09-28"
           }
         },
         {
           "rank": 10,
-          "title": "Harry Potter and the Philosopher's Stone",
+          "title": "Incredibles 2",
           "tmdb": {
-            "id": 671,
+            "id": 260513,
             "media_type": "movie",
-            "release_date": "2001-11-16"
+            "release_date": "2018-06-14"
           }
         }
       ]
     },
     {
       "catalog_id": "rakuten-tv.movies",
-      "heading": "TOP Movies on Rakuten TV in Portugal on December 29, 2026",
+      "heading": "TOP Movies on Rakuten TV in Portugal on January 2, 2027",
       "category": "movies",
       "platform": "Rakuten TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1542,42 +1330,6 @@
         },
         {
           "rank": 4,
-          "title": "Cocorico 2",
-          "tmdb": {
-            "id": 1437939,
-            "media_type": "movie",
-            "release_date": "2026-04-08"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Fall 2: Deadpoint",
-          "tmdb": {
-            "id": 1101412,
-            "media_type": "movie",
-            "release_date": "2026-09-01"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Heart of the Beast",
-          "tmdb": {
-            "id": 1263337,
-            "media_type": "movie",
-            "release_date": "2026-09-23"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Street Fighter",
-          "tmdb": {
-            "id": 1153576,
-            "media_type": "movie",
-            "release_date": "2026-10-13"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Primetime",
           "tmdb": {
             "id": 1375441,
@@ -1586,40 +1338,76 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Normal",
+          "rank": 5,
+          "title": "Forgotten Island",
           "tmdb": {
-            "id": 1242332,
+            "id": 1465063,
             "media_type": "movie",
-            "release_date": "2026-04-16"
+            "release_date": "2026-09-10"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Digger",
+          "tmdb": {
+            "id": 1248832,
+            "media_type": "movie",
+            "release_date": "2026-09-28"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Heart of the Beast",
+          "tmdb": {
+            "id": 1263337,
+            "media_type": "movie",
+            "release_date": "2026-09-23"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Fall 2: Deadpoint",
+          "tmdb": {
+            "id": 1101412,
+            "media_type": "movie",
+            "release_date": "2026-09-01"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "De Gaulle: Résistance",
+          "tmdb": {
+            "id": 1165366,
+            "media_type": "movie",
+            "release_date": "2026-06-03"
           }
         },
         {
           "rank": 10,
-          "title": "Mutiny",
+          "title": "Sin Lives Upstairs",
           "tmdb": {
-            "id": 1288445,
+            "id": 1750078,
             "media_type": "movie",
-            "release_date": "2026-08-19"
+            "release_date": "2026-10-15"
           }
         }
       ]
     },
     {
       "catalog_id": "skyshowtime.movies",
-      "heading": "TOP Movies on SkyShowtime in Portugal on December 29, 2026",
+      "heading": "TOP Movies on SkyShowtime in Portugal on January 2, 2027",
       "category": "movies",
       "platform": "SkyShowtime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Jackass: Best and Last",
+          "title": "Obsession",
           "tmdb": {
-            "id": 1612018,
+            "id": 1339713,
             "media_type": "movie",
-            "release_date": "2026-06-25"
+            "release_date": "2026-05-13"
           }
         },
         {
@@ -1642,6 +1430,15 @@
         },
         {
           "rank": 4,
+          "title": "Jackass: Best and Last",
+          "tmdb": {
+            "id": 1612018,
+            "media_type": "movie",
+            "release_date": "2026-06-25"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Confinement",
           "tmdb": {
             "id": 1742458,
@@ -1650,21 +1447,12 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "The Infernal Machine",
           "tmdb": {
             "id": 916605,
             "media_type": "movie",
             "release_date": "2022-09-23"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Significant Other",
-          "tmdb": {
-            "id": 901385,
-            "media_type": "movie",
-            "release_date": "2022-10-06"
           }
         },
         {
@@ -1687,43 +1475,34 @@
         },
         {
           "rank": 9,
-          "title": "Session 9",
+          "title": "Old",
           "tmdb": {
-            "id": 10972,
+            "id": 631843,
             "media_type": "movie",
-            "release_date": "2001-08-10"
+            "release_date": "2021-07-21"
           }
         },
         {
           "rank": 10,
-          "title": "Passenger",
+          "title": "Significant Other",
           "tmdb": {
-            "id": 1368314,
+            "id": 901385,
             "media_type": "movie",
-            "release_date": "2026-05-20"
+            "release_date": "2022-10-06"
           }
         }
       ]
     },
     {
       "catalog_id": "skyshowtime.series",
-      "heading": "TOP TV Shows on SkyShowtime in Portugal on December 29, 2026",
+      "heading": "TOP TV Shows on SkyShowtime in Portugal on January 2, 2027",
       "category": "tv shows",
       "platform": "SkyShowtime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Frisco King",
-          "tmdb": {
-            "id": 296244,
-            "media_type": "tv",
-            "release_date": "2026-12-18"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Tulsa King",
           "tmdb": {
             "id": 153312,
@@ -1732,25 +1511,25 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Dexter: Resurrection",
+          "rank": 2,
+          "title": "Frisco King",
           "tmdb": {
-            "id": 259909,
+            "id": 296244,
             "media_type": "tv",
-            "release_date": "2025-07-13"
+            "release_date": "2026-12-18"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "About a Boy",
+          "tmdb": {
+            "id": 51388,
+            "media_type": "tv",
+            "release_date": "2014-02-22"
           }
         },
         {
           "rank": 4,
-          "title": "Sweetpea",
-          "tmdb": {
-            "id": 218347,
-            "media_type": "tv",
-            "release_date": "2024-10-10"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Miami Vice",
           "tmdb": {
             "id": 1908,
@@ -1759,25 +1538,25 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Marshals",
+          "rank": 5,
+          "title": "Dexter: Resurrection",
           "tmdb": {
-            "id": 290856,
+            "id": 259909,
             "media_type": "tv",
-            "release_date": "2026-03-01"
+            "release_date": "2025-07-13"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Groomed: The Truth Behind the Lie",
+          "tmdb": {
+            "id": 330599,
+            "media_type": "tv",
+            "release_date": "2026-08-02"
           }
         },
         {
           "rank": 7,
-          "title": "Piedone - A Cop in Naples",
-          "tmdb": {
-            "id": 276021,
-            "media_type": "tv",
-            "release_date": "2024-12-02"
-          }
-        },
-        {
-          "rank": 8,
           "title": "MobLand",
           "tmdb": {
             "id": 247718,
@@ -1786,21 +1565,30 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The F Ward",
+          "rank": 8,
+          "title": "FBI",
           "tmdb": {
-            "id": 325549,
+            "id": 80748,
             "media_type": "tv",
-            "release_date": "2026-07-17"
+            "release_date": "2018-09-25"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Day of the Jackal",
+          "tmdb": {
+            "id": 222766,
+            "media_type": "tv",
+            "release_date": "2024-11-07"
           }
         },
         {
           "rank": 10,
-          "title": "The Irrational",
+          "title": "One of Us Is Lying",
           "tmdb": {
-            "id": 217211,
+            "id": 118958,
             "media_type": "tv",
-            "release_date": "2023-09-25"
+            "release_date": "2021-10-07"
           }
         }
       ]

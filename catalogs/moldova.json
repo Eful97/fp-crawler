@@ -1,44 +1,40 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/moldova/",
-  "page_title": "TOP 10 on Streaming in Moldova on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Moldova on January 2, 2027",
   "region": "moldova",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:02:18.489530+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:24:08.485499+00:00",
   "charts": [
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in Moldova on December 29, 2026",
+      "heading": "TOP Movies on HBO Max in Moldova on January 2, 2027",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Dune: Part Two",
+          "title": "Undertone",
           "tmdb": {
-            "id": 693134,
+            "id": 1480387,
             "media_type": "movie",
-            "release_date": "2024-02-27"
+            "release_date": "2026-03-12"
           }
         },
         {
           "rank": 2,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Practical Magic 2",
           "tmdb": {
             "id": 1302904,
             "media_type": "movie",
             "release_date": "2026-09-09"
           }
+        },
+        {
+          "rank": 3,
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 4,
@@ -69,24 +65,6 @@
         },
         {
           "rank": 7,
-          "title": "Anora",
-          "tmdb": {
-            "id": 1064213,
-            "media_type": "movie",
-            "release_date": "2024-10-14"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "The Killer",
-          "tmdb": {
-            "id": 800158,
-            "media_type": "movie",
-            "release_date": "2023-10-25"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Harry Potter and the Order of the Phoenix",
           "tmdb": {
             "id": 675,
@@ -95,22 +73,40 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 8,
           "title": "Harry Potter and the Half-Blood Prince",
           "tmdb": {
             "id": 767,
             "media_type": "movie",
             "release_date": "2009-07-15"
           }
+        },
+        {
+          "rank": 9,
+          "title": "Harry Potter and the Deathly Hallows: Part 1",
+          "tmdb": {
+            "id": 12444,
+            "media_type": "movie",
+            "release_date": "2010-11-17"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Anora",
+          "tmdb": {
+            "id": 1064213,
+            "media_type": "movie",
+            "release_date": "2024-10-14"
+          }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in Moldova on December 29, 2026",
+      "heading": "TOP TV Shows on HBO Max in Moldova on January 2, 2027",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -124,15 +120,24 @@
         },
         {
           "rank": 2,
-          "title": "South Park",
+          "title": "Silent Night",
           "tmdb": {
-            "id": 2190,
+            "id": 305245,
             "media_type": "tv",
-            "release_date": "1997-08-13"
+            "release_date": "2026-11-13"
           }
         },
         {
           "rank": 3,
+          "title": "Making Magic",
+          "tmdb": {
+            "id": 346891,
+            "media_type": "tv",
+            "release_date": "2026-12-28"
+          }
+        },
+        {
+          "rank": 4,
           "title": "The Gilded Age",
           "tmdb": {
             "id": 81723,
@@ -141,21 +146,12 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "Strike",
           "tmdb": {
             "id": 72748,
             "media_type": "tv",
             "release_date": "2017-08-27"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Dune: Prophecy",
-          "tmdb": {
-            "id": 90228,
-            "media_type": "tv",
-            "release_date": "2024-11-17"
           }
         },
         {
@@ -169,15 +165,6 @@
         },
         {
           "rank": 7,
-          "title": "Georgie & Mandy's First Marriage",
-          "tmdb": {
-            "id": 243875,
-            "media_type": "tv",
-            "release_date": "2024-10-17"
-          }
-        },
-        {
-          "rank": 8,
           "title": "The Pitt",
           "tmdb": {
             "id": 250307,
@@ -186,12 +173,21 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Last of Us",
+          "rank": 8,
+          "title": "Georgie & Mandy's First Marriage",
           "tmdb": {
-            "id": 100088,
+            "id": 243875,
             "media_type": "tv",
-            "release_date": "2023-01-15"
+            "release_date": "2024-10-17"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Lanterns",
+          "tmdb": {
+            "id": 95350,
+            "media_type": "tv",
+            "release_date": "2026-08-16"
           }
         },
         {
@@ -207,10 +203,10 @@
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Moldova on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Moldova on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -224,60 +220,6 @@
         },
         {
           "rank": 2,
-          "title": "Luck",
-          "tmdb": {
-            "id": 585511,
-            "media_type": "movie",
-            "release_date": "2022-08-05"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Sherlock Holmes",
-          "tmdb": {
-            "id": 10528,
-            "media_type": "movie",
-            "release_date": "2009-12-23"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Spider-Man: Far from Home",
-          "tmdb": {
-            "id": 429617,
-            "media_type": "movie",
-            "release_date": "2019-06-28"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "The Gorge",
-          "tmdb": {
-            "id": 950396,
-            "media_type": "movie",
-            "release_date": "2025-02-13"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Mayday",
-          "tmdb": {
-            "id": 1137844,
-            "media_type": "movie",
-            "release_date": "2026-09-03"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Proposal",
-          "tmdb": {
-            "id": 18240,
-            "media_type": "movie",
-            "release_date": "2009-06-02"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Men in Black",
           "tmdb": {
             "id": 607,
@@ -286,31 +228,85 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Mad Max: Fury Road",
+          "rank": 3,
+          "title": "Mayday",
           "tmdb": {
-            "id": 76341,
+            "id": 1137844,
             "media_type": "movie",
-            "release_date": "2015-05-13"
+            "release_date": "2026-09-03"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "The Proposal",
+          "tmdb": {
+            "id": 18240,
+            "media_type": "movie",
+            "release_date": "2009-06-02"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Sherlock Holmes",
+          "tmdb": {
+            "id": 10528,
+            "media_type": "movie",
+            "release_date": "2009-12-23"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "The Gorge",
+          "tmdb": {
+            "id": 950396,
+            "media_type": "movie",
+            "release_date": "2025-02-13"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Outcome",
+          "tmdb": {
+            "id": 1049471,
+            "media_type": "movie",
+            "release_date": "2026-04-06"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Luck",
+          "tmdb": {
+            "id": 585511,
+            "media_type": "movie",
+            "release_date": "2022-08-05"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Accountant",
+          "tmdb": {
+            "id": 302946,
+            "media_type": "movie",
+            "release_date": "2016-10-13"
           }
         },
         {
           "rank": 10,
-          "title": "The Instigators",
+          "title": "Napoleon",
           "tmdb": {
-            "id": 1059064,
+            "id": 753342,
             "media_type": "movie",
-            "release_date": "2024-08-02"
+            "release_date": "2023-11-22"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Moldova on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Moldova on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -342,15 +338,6 @@
         },
         {
           "rank": 4,
-          "title": "Silo",
-          "tmdb": {
-            "id": 125988,
-            "media_type": "tv",
-            "release_date": "2023-05-04"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Ted Lasso",
           "tmdb": {
             "id": 97546,
@@ -359,7 +346,25 @@
           }
         },
         {
+          "rank": 5,
+          "title": "Silo",
+          "tmdb": {
+            "id": 125988,
+            "media_type": "tv",
+            "release_date": "2023-05-04"
+          }
+        },
+        {
           "rank": 6,
+          "title": "Dark Matter",
+          "tmdb": {
+            "id": 62425,
+            "media_type": "tv",
+            "release_date": "2015-06-12"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Slow Horses",
           "tmdb": {
             "id": 95480,
@@ -368,21 +373,12 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Invasion",
-          "tmdb": {
-            "id": 127235,
-            "media_type": "tv",
-            "release_date": "2021-10-21"
-          }
-        },
-        {
           "rank": 8,
-          "title": "Foundation",
+          "title": "Stick",
           "tmdb": {
-            "id": 93740,
+            "id": 248830,
             "media_type": "tv",
-            "release_date": "2021-09-23"
+            "release_date": "2025-06-03"
           }
         },
         {
@@ -396,61 +392,25 @@
         },
         {
           "rank": 10,
-          "title": "Stick",
+          "title": "Foundation",
           "tmdb": {
-            "id": 248830,
+            "id": 93740,
             "media_type": "tv",
-            "release_date": "2025-06-03"
+            "release_date": "2021-09-23"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Moldova on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Moldova on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Home Alone",
-          "tmdb": {
-            "id": 771,
-            "media_type": "movie",
-            "release_date": "1990-11-16"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Harry Potter and the Goblet of Fire",
-          "tmdb": {
-            "id": 674,
-            "media_type": "movie",
-            "release_date": "2005-11-16"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Home Alone 2: Lost in New York",
-          "tmdb": {
-            "id": 772,
-            "media_type": "movie",
-            "release_date": "1992-11-15"
-          }
-        },
-        {
-          "rank": 5,
           "title": "The Odyssey",
           "tmdb": {
             "id": 1368337,
@@ -459,34 +419,25 @@
           }
         },
         {
-          "rank": 6,
-          "title": "The Grinch",
+          "rank": 2,
+          "title": "Home Alone 2: Lost in New York",
           "tmdb": {
-            "id": 360920,
+            "id": 772,
             "media_type": "movie",
-            "release_date": "2018-11-08"
+            "release_date": "1992-11-15"
           }
         },
         {
-          "rank": 7,
-          "title": "The Fantastic 4: First Steps",
+          "rank": 3,
+          "title": "Home Alone",
           "tmdb": {
-            "id": 617126,
+            "id": 771,
             "media_type": "movie",
-            "release_date": "2025-07-23"
+            "release_date": "1990-11-16"
           }
         },
         {
-          "rank": 8,
-          "title": "Die Hard: With a Vengeance",
-          "tmdb": {
-            "id": 1572,
-            "media_type": "movie",
-            "release_date": "1995-05-19"
-          }
-        },
-        {
-          "rank": 9,
+          "rank": 4,
           "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
             "id": 672,
@@ -495,12 +446,57 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Harry Potter and the Deathly Hallows: Part 1",
+          "rank": 5,
+          "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
-            "id": 12444,
+            "id": 673,
             "media_type": "movie",
-            "release_date": "2010-11-17"
+            "release_date": "2004-05-31"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Harry Potter and the Goblet of Fire",
+          "tmdb": {
+            "id": 674,
+            "media_type": "movie",
+            "release_date": "2005-11-16"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Monsters, Inc.",
+          "tmdb": {
+            "id": 585,
+            "media_type": "movie",
+            "release_date": "2001-11-01"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Dune: Part Two",
+          "tmdb": {
+            "id": 693134,
+            "media_type": "movie",
+            "release_date": "2024-02-27"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Avengers: Infinity War",
+          "tmdb": {
+            "id": 299536,
+            "media_type": "movie",
+            "release_date": "2018-04-25"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Groundhog Day",
+          "tmdb": {
+            "id": 137,
+            "media_type": "movie",
+            "release_date": "1993-02-11"
           }
         }
       ]

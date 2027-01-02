@@ -1,16 +1,16 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/bangladesh/",
-  "page_title": "TOP 10 on Streaming in Bangladesh on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Bangladesh on January 2, 2027",
   "region": "bangladesh",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T21:56:21.467695+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:22:12.747017+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Bangladesh on December 29, 2026",
+      "heading": "TOP Movies on Netflix in Bangladesh on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -42,24 +42,15 @@
         },
         {
           "rank": 4,
-          "title": "Udta Teer",
+          "title": "One Last Shot",
           "tmdb": {
-            "id": 1375156,
+            "id": 1607127,
             "media_type": "movie",
-            "release_date": "2026-10-23"
+            "release_date": "2026-09-22"
           }
         },
         {
           "rank": 5,
-          "title": "Chor Nikal Ke Bhaga 2",
-          "tmdb": {
-            "id": 1417487,
-            "media_type": "movie",
-            "release_date": "2026-12-16"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Nakhrewaalii",
           "tmdb": {
             "id": 1202167,
@@ -68,21 +59,30 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Cosmic Samson",
+          "rank": 6,
+          "title": "Alias Rukmini",
           "tmdb": {
-            "id": 1179380,
+            "id": 1713050,
             "media_type": "movie",
-            "release_date": "2026-11-27"
+            "release_date": "2026-12-03"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Udta Teer",
+          "tmdb": {
+            "id": 1375156,
+            "media_type": "movie",
+            "release_date": "2026-10-23"
           }
         },
         {
           "rank": 8,
-          "title": "O.M: Operation Mole",
+          "title": "Chor Nikal Ke Bhaga 2",
           "tmdb": {
-            "id": 1384528,
+            "id": 1417487,
             "media_type": "movie",
-            "release_date": "2026-11-19"
+            "release_date": "2026-12-16"
           }
         },
         {
@@ -96,21 +96,21 @@
         },
         {
           "rank": 10,
-          "title": "Pehla Pyaar Doosri Baar",
+          "title": "O.M: Operation Mole",
           "tmdb": {
-            "id": 1772549,
+            "id": 1384528,
             "media_type": "movie",
-            "release_date": "2026-10-23"
+            "release_date": "2026-11-19"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Bangladesh on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in Bangladesh on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -160,15 +160,6 @@
         },
         {
           "rank": 6,
-          "title": "MTV Roadies",
-          "tmdb": {
-            "id": 8426,
-            "media_type": "tv",
-            "release_date": "2003-11-03"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Ishk Dum aur Idli Rasam",
           "tmdb": {
             "id": 323297,
@@ -177,7 +168,25 @@
           }
         },
         {
+          "rank": 7,
+          "title": "The Åre Murders",
+          "tmdb": {
+            "id": 224021,
+            "media_type": "tv",
+            "release_date": "2025-02-06"
+          }
+        },
+        {
           "rank": 8,
+          "title": "Akka",
+          "tmdb": {
+            "id": 243555,
+            "media_type": "tv",
+            "release_date": "2026-10-30"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Chaalchitro: The Ekchala Murders",
           "tmdb": {
             "id": 328925,
@@ -186,21 +195,12 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Great Indian Kapil Show",
-          "tmdb": {
-            "id": 247769,
-            "media_type": "tv",
-            "release_date": "2024-03-30"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Akka",
+          "title": "Rick and Morty",
           "tmdb": {
-            "id": 243555,
+            "id": 60625,
             "media_type": "tv",
-            "release_date": "2026-10-30"
+            "release_date": "2013-12-02"
           }
         }
       ]

@@ -1,26 +1,22 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/tunisia/",
-  "page_title": "TOP 10 on Streaming in Tunisia on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Tunisia on January 2, 2027",
   "region": "tunisia",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:06:21.806824+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:25:27.137098+00:00",
   "charts": [
     {
       "catalog_id": "osn.movies",
-      "heading": "TOP Movies on OSN in Tunisia on December 29, 2026",
+      "heading": "TOP Movies on OSN in Tunisia on January 2, 2027",
       "category": "movies",
       "platform": "OSN",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 2,
@@ -33,51 +29,15 @@
         },
         {
           "rank": 3,
-          "title": "Harry Potter and the Order of the Phoenix",
+          "title": "Harry Potter and the Deathly Hallows: Part 2",
           "tmdb": {
-            "id": 675,
+            "id": 12445,
             "media_type": "movie",
-            "release_date": "2007-07-08"
+            "release_date": "2011-07-12"
           }
         },
         {
           "rank": 4,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Harry Potter and the Half-Blood Prince",
-          "tmdb": {
-            "id": 767,
-            "media_type": "movie",
-            "release_date": "2009-07-15"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Restart",
-          "tmdb": {
-            "id": 1282404,
-            "media_type": "movie",
-            "release_date": "2025-05-29"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Harry Potter and the Goblet of Fire",
           "tmdb": {
             "id": 674,
@@ -86,31 +46,67 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Harry Potter and the Deathly Hallows: Part 1",
+          "rank": 5,
+          "title": "Roald Dahl's The Witches",
           "tmdb": {
-            "id": 12444,
+            "id": 531219,
             "media_type": "movie",
-            "release_date": "2010-11-17"
+            "release_date": "2020-10-26"
           }
         },
         {
-          "rank": 10,
+          "rank": 6,
+          "title": "Harry Potter and the Half-Blood Prince",
+          "tmdb": {
+            "id": 767,
+            "media_type": "movie",
+            "release_date": "2009-07-15"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Dune",
+          "tmdb": {
+            "id": 438631,
+            "media_type": "movie",
+            "release_date": "2021-09-15"
+          }
+        },
+        {
+          "rank": 8,
           "title": "The Lord of the Rings: The Fellowship of the Ring",
           "tmdb": {
             "id": 120,
             "media_type": "movie",
             "release_date": "2001-12-18"
           }
+        },
+        {
+          "rank": 9,
+          "title": "Harry Potter and the Prisoner of Azkaban",
+          "tmdb": {
+            "id": 673,
+            "media_type": "movie",
+            "release_date": "2004-05-31"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Dune: Part Two",
+          "tmdb": {
+            "id": 693134,
+            "media_type": "movie",
+            "release_date": "2024-02-27"
+          }
         }
       ]
     },
     {
       "catalog_id": "osn.series",
-      "heading": "TOP TV Shows on OSN in Tunisia on December 29, 2026",
+      "heading": "TOP TV Shows on OSN in Tunisia on January 2, 2027",
       "category": "tv shows",
       "platform": "OSN",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -124,11 +120,11 @@
         },
         {
           "rank": 2,
-          "title": "The Big Bang Theory",
+          "title": "From",
           "tmdb": {
-            "id": 1418,
+            "id": 124364,
             "media_type": "tv",
-            "release_date": "2007-09-24"
+            "release_date": "2022-02-20"
           }
         },
         {
@@ -142,20 +138,16 @@
         },
         {
           "rank": 4,
-          "title": "From",
-          "tmdb": {
-            "id": 124364,
-            "media_type": "tv",
-            "release_date": "2022-02-20"
-          }
+          "title": "Cranberry Sorbet",
+          "tmdb": null
         },
         {
           "rank": 5,
-          "title": "Harry Potter and the Philosopher's Stone: Inside the Episode",
+          "title": "The Big Bang Theory",
           "tmdb": {
-            "id": 224377,
+            "id": 1418,
             "media_type": "tv",
-            "release_date": "2026-12-25"
+            "release_date": "2007-09-24"
           }
         },
         {
@@ -169,8 +161,12 @@
         },
         {
           "rank": 7,
-          "title": "Cranberry Sorbet",
-          "tmdb": null
+          "title": "The Mentalist",
+          "tmdb": {
+            "id": 5920,
+            "media_type": "tv",
+            "release_date": "2008-09-23"
+          }
         },
         {
           "rank": 8,
@@ -183,26 +179,30 @@
         },
         {
           "rank": 9,
-          "title": "The Mentalist",
+          "title": "Recap",
           "tmdb": {
-            "id": 5920,
+            "id": 306567,
             "media_type": "tv",
-            "release_date": "2008-09-23"
+            "release_date": null
           }
         },
         {
           "rank": 10,
-          "title": "Al Tufah Al Haram",
-          "tmdb": null
+          "title": "The Office",
+          "tmdb": {
+            "id": 2316,
+            "media_type": "tv",
+            "release_date": "2005-03-24"
+          }
         }
       ]
     },
     {
       "catalog_id": "shahid.movies",
-      "heading": "TOP Movies on Shahid in Tunisia on December 29, 2026",
+      "heading": "TOP Movies on Shahid in Tunisia on January 2, 2027",
       "category": "movies",
       "platform": "Shahid",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -216,17 +216,17 @@
         },
         {
           "rank": 2,
-          "title": "Ma Waraa' Anbar El Mout",
-          "tmdb": null
+          "title": "Al Pasha",
+          "tmdb": {
+            "id": 1884456,
+            "media_type": "movie",
+            "release_date": "2026-12-31"
+          }
         },
         {
           "rank": 3,
-          "title": "The Gang of El Max",
-          "tmdb": {
-            "id": 1250602,
-            "media_type": "movie",
-            "release_date": "2024-06-14"
-          }
+          "title": "Ma Waraa' Anbar El Mout",
+          "tmdb": null
         },
         {
           "rank": 4,
@@ -239,11 +239,11 @@
         },
         {
           "rank": 5,
-          "title": "The Humans & the Mongoose",
+          "title": "The Gang of El Max",
           "tmdb": {
-            "id": 769271,
+            "id": 1250602,
             "media_type": "movie",
-            "release_date": "2021-08-04"
+            "release_date": "2024-06-14"
           }
         },
         {
@@ -266,52 +266,43 @@
         },
         {
           "rank": 8,
-          "title": "Ahmed & Ahmed",
+          "title": "Masha and the Bear: Friends – At Yeti's",
           "tmdb": {
-            "id": 1316404,
+            "id": 1866426,
             "media_type": "movie",
-            "release_date": "2025-07-02"
+            "release_date": "2026-12-01"
           }
         },
         {
           "rank": 9,
-          "title": "What's the Big Deal?!",
+          "title": "The Humans & the Mongoose",
           "tmdb": {
-            "id": 1324315,
+            "id": 769271,
             "media_type": "movie",
-            "release_date": "2025-10-01"
+            "release_date": "2021-08-04"
           }
         },
         {
           "rank": 10,
-          "title": "Mr. Ex",
+          "title": "Again, Again",
           "tmdb": {
-            "id": 968448,
+            "id": 1135285,
             "media_type": "movie",
-            "release_date": "2023-06-28"
+            "release_date": "2026-05-11"
           }
         }
       ]
     },
     {
       "catalog_id": "shahid.series",
-      "heading": "TOP TV Shows on Shahid in Tunisia on December 29, 2026",
+      "heading": "TOP TV Shows on Shahid in Tunisia on January 2, 2027",
       "category": "tv shows",
       "platform": "Shahid",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Sins and Roses",
-          "tmdb": {
-            "id": 300388,
-            "media_type": "tv",
-            "release_date": "2025-10-11"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Far Away",
           "tmdb": {
             "id": 274556,
@@ -320,16 +311,16 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Underground",
+          "rank": 2,
+          "title": "Sins and Roses",
           "tmdb": {
-            "id": 309328,
+            "id": 300388,
             "media_type": "tv",
-            "release_date": "2026-01-28"
+            "release_date": "2025-10-11"
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Master Omur",
           "tmdb": {
             "id": 322280,
@@ -338,7 +329,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Torn Apart",
           "tmdb": {
             "id": 317883,
@@ -347,16 +338,16 @@
           }
         },
         {
-          "rank": 6,
-          "title": "You are the One I Love",
+          "rank": 5,
+          "title": "Underground",
           "tmdb": {
-            "id": 306215,
+            "id": 309328,
             "media_type": "tv",
-            "release_date": "2026-02-12"
+            "release_date": "2026-01-28"
           }
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "Esref Ruya",
           "tmdb": {
             "id": 283123,
@@ -365,12 +356,16 @@
           }
         },
         {
-          "rank": 8,
-          "title": "The Best Match",
-          "tmdb": null
+          "rank": 7,
+          "title": "You are the One I Love",
+          "tmdb": {
+            "id": 306215,
+            "media_type": "tv",
+            "release_date": "2026-02-12"
+          }
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "Yali Çapkini",
           "tmdb": {
             "id": 210865,
@@ -379,22 +374,27 @@
           }
         },
         {
+          "rank": 9,
+          "title": "The Best Match",
+          "tmdb": null
+        },
+        {
           "rank": 10,
-          "title": "Possible Love",
+          "title": "Dad's house",
           "tmdb": {
-            "id": 322499,
+            "id": 309165,
             "media_type": "tv",
-            "release_date": "2026-06-18"
+            "release_date": "2026-01-11"
           }
         }
       ]
     },
     {
       "catalog_id": "starz.movies",
-      "heading": "TOP Movies on Starz in Tunisia on December 29, 2026",
+      "heading": "TOP Movies on Starz in Tunisia on January 2, 2027",
       "category": "movies",
       "platform": "Starz",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -408,69 +408,56 @@
         },
         {
           "rank": 2,
-          "title": "Tatah",
+          "title": "Harley",
           "tmdb": {
-            "id": 1887470,
+            "id": 1095178,
             "media_type": "movie",
-            "release_date": "1992-01-01"
+            "release_date": "2023-04-21"
           }
         },
         {
           "rank": 3,
-          "title": "The Beekeeper",
-          "tmdb": {
-            "id": 866398,
-            "media_type": "movie",
-            "release_date": "2024-01-08"
-          }
+          "title": "To Go Out",
+          "tmdb": null
         },
         {
           "rank": 4,
-          "title": "Tarek's Situation",
+          "title": "Jumanji: The Next Level",
           "tmdb": {
-            "id": 42322,
+            "id": 512200,
             "media_type": "movie",
-            "release_date": "2006-01-03"
+            "release_date": "2019-12-04"
           }
         },
         {
           "rank": 5,
-          "title": "Bittersweet",
+          "title": "Bambi: The Reckoning",
           "tmdb": {
-            "id": 84250,
+            "id": 1049942,
             "media_type": "movie",
-            "release_date": "2010-05-25"
+            "release_date": "2025-07-11"
           }
         },
         {
           "rank": 6,
-          "title": "Home Alone",
+          "title": "The Knower: Younis's Return",
           "tmdb": {
-            "id": 771,
+            "id": 823353,
             "media_type": "movie",
-            "release_date": "1990-11-16"
+            "release_date": "2021-07-12"
           }
         },
         {
           "rank": 7,
-          "title": "Kira We El Gin",
+          "title": "Fear Below",
           "tmdb": {
-            "id": 632702,
+            "id": 1232933,
             "media_type": "movie",
-            "release_date": "2022-06-30"
+            "release_date": "2025-05-02"
           }
         },
         {
           "rank": 8,
-          "title": "Wannabe Courageous",
-          "tmdb": {
-            "id": 620631,
-            "media_type": "movie",
-            "release_date": "2019-06-04"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Crank: High Voltage",
           "tmdb": {
             "id": 15092,
@@ -479,22 +466,31 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Kraven the Hunter",
+          "rank": 9,
+          "title": "Love the Coopers",
           "tmdb": {
-            "id": 539972,
+            "id": 333348,
             "media_type": "movie",
-            "release_date": "2024-12-11"
+            "release_date": "2015-11-12"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Sameer & Shaheer & Baheer",
+          "tmdb": {
+            "id": 72098,
+            "media_type": "movie",
+            "release_date": "2010-09-09"
           }
         }
       ]
     },
     {
       "catalog_id": "starz.series",
-      "heading": "TOP TV Shows on Starz in Tunisia on December 29, 2026",
+      "heading": "TOP TV Shows on Starz in Tunisia on January 2, 2027",
       "category": "tv shows",
       "platform": "Starz",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -508,15 +504,6 @@
         },
         {
           "rank": 2,
-          "title": "The Shadow Team",
-          "tmdb": {
-            "id": 119806,
-            "media_type": "tv",
-            "release_date": "2021-03-07"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Kuruluş Osman",
           "tmdb": {
             "id": 95603,
@@ -525,18 +512,31 @@
           }
         },
         {
+          "rank": 3,
+          "title": "The Shadow Team",
+          "tmdb": {
+            "id": 119806,
+            "media_type": "tv",
+            "release_date": "2021-03-07"
+          }
+        },
+        {
           "rank": 4,
+          "title": "Creatures",
+          "tmdb": {
+            "id": 283142,
+            "media_type": "tv",
+            "release_date": "2025-01-27"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Ali Klay",
           "tmdb": {
             "id": 301329,
             "media_type": "tv",
             "release_date": "2026-02-18"
           }
-        },
-        {
-          "rank": 5,
-          "title": "Fahd The Hero",
-          "tmdb": null
         },
         {
           "rank": 6,
@@ -554,25 +554,25 @@
         },
         {
           "rank": 8,
-          "title": "Saladın: The Conqueror of Jerusalem",
+          "title": "The Great Seljuks",
           "tmdb": {
-            "id": 232132,
+            "id": 110655,
             "media_type": "tv",
-            "release_date": "2023-11-13"
+            "release_date": "2020-09-28"
           }
         },
         {
           "rank": 9,
-          "title": "The Princess: Shadow of A Wall",
+          "title": "Fahd The Hero",
           "tmdb": null
         },
         {
           "rank": 10,
-          "title": "Creatures",
+          "title": "My Heart And its Key",
           "tmdb": {
-            "id": 283142,
+            "id": 274662,
             "media_type": "tv",
-            "release_date": "2025-01-27"
+            "release_date": "2025-03-01"
           }
         }
       ]

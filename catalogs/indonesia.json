@@ -1,20 +1,29 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/indonesia/",
-  "page_title": "TOP 10 on Streaming in Indonesia on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Indonesia on January 2, 2027",
   "region": "indonesia",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:00:03.931068+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:23:27.338115+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Indonesia on December 29, 2026",
+      "heading": "TOP Movies on Netflix in Indonesia on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Paket Santet",
+          "tmdb": {
+            "id": 1716222,
+            "media_type": "movie",
+            "release_date": "2026-08-27"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Dad, I Want to Talk...",
           "tmdb": {
             "id": 1699756,
@@ -23,7 +32,25 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
+          "title": "One Last Shot",
+          "tmdb": {
+            "id": 1607127,
+            "media_type": "movie",
+            "release_date": "2026-09-22"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "The Rope Curse 4: Kuntilanak",
+          "tmdb": {
+            "id": 1433568,
+            "media_type": "movie",
+            "release_date": "2026-08-27"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Harusnya Horror",
           "tmdb": {
             "id": 1474861,
@@ -32,7 +59,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 6,
           "title": "Mission: Cross 2",
           "tmdb": {
             "id": 1579433,
@@ -41,7 +68,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 7,
           "title": "Yang Lain Boleh Hilang Asal Kau Jangan",
           "tmdb": {
             "id": 1589663,
@@ -50,7 +77,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 8,
           "title": "Insidious: Out of the Further",
           "tmdb": {
             "id": 1291595,
@@ -59,39 +86,12 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Chelot",
-          "tmdb": {
-            "id": 1601174,
-            "media_type": "movie",
-            "release_date": "2026-08-27"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Perumahan Laddaland",
-          "tmdb": {
-            "id": 1450470,
-            "media_type": "movie",
-            "release_date": "2026-08-13"
-          }
-        },
-        {
-          "rank": 8,
+          "rank": 9,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
             "media_type": "movie",
             "release_date": "2026-07-29"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
           }
         },
         {
@@ -107,23 +107,14 @@
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Indonesia on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in Indonesia on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Gift",
-          "tmdb": {
-            "id": 314647,
-            "media_type": "tv",
-            "release_date": "2026-04-12"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Agaskar",
           "tmdb": {
             "id": 344407,
@@ -132,12 +123,21 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 2,
           "title": "Emily in Paris",
           "tmdb": {
             "id": 82596,
             "media_type": "tv",
             "release_date": "2020-10-02"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Gift",
+          "tmdb": {
+            "id": 302987,
+            "media_type": "tv",
+            "release_date": "2026-12-05"
           }
         },
         {
@@ -151,15 +151,6 @@
         },
         {
           "rank": 5,
-          "title": "Purple Dahlia",
-          "tmdb": {
-            "id": 297430,
-            "media_type": "tv",
-            "release_date": "2026-12-24"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Sugar Baby",
           "tmdb": {
             "id": 306917,
@@ -168,21 +159,30 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Doctor X: Mafia in White",
+          "rank": 6,
+          "title": "Purple Dahlia",
           "tmdb": {
-            "id": 293610,
+            "id": 297430,
             "media_type": "tv",
-            "release_date": "2026-10-09"
+            "release_date": "2026-12-24"
           }
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "Dendam Terindah",
           "tmdb": {
             "id": 246026,
             "media_type": "movie",
             "release_date": "2013-07-25"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Doctor X: Mafia in White",
+          "tmdb": {
+            "id": 293610,
+            "media_type": "tv",
+            "release_date": "2026-10-09"
           }
         },
         {
@@ -196,25 +196,34 @@
         },
         {
           "rank": 10,
-          "title": "Si Doel Anak Sekolahan",
+          "title": "Love Your Enemy",
           "tmdb": {
-            "id": 50259,
+            "id": 244463,
             "media_type": "tv",
-            "release_date": "1994-01-16"
+            "release_date": "2024-11-23"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in Indonesia on December 29, 2026",
+      "heading": "TOP Movies on HBO Max in Indonesia on January 2, 2027",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Obsession",
+          "tmdb": {
+            "id": 1339713,
+            "media_type": "movie",
+            "release_date": "2026-05-13"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Harry Potter and the Philosopher's Stone",
           "tmdb": {
             "id": 671,
@@ -223,21 +232,12 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
             "id": 672,
             "media_type": "movie",
             "release_date": "2002-11-13"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
           }
         },
         {
@@ -260,15 +260,6 @@
         },
         {
           "rank": 6,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Harry Potter and the Order of the Phoenix",
           "tmdb": {
             "id": 675,
@@ -277,7 +268,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "Harry Potter and the Half-Blood Prince",
           "tmdb": {
             "id": 767,
@@ -286,31 +277,40 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Disclosure Day",
+          "rank": 8,
+          "title": "Dune: Part Two",
           "tmdb": {
-            "id": 1275779,
+            "id": 693134,
             "media_type": "movie",
-            "release_date": "2026-06-10"
+            "release_date": "2024-02-27"
           }
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "tmdb": {
             "id": 12444,
             "media_type": "movie",
             "release_date": "2010-11-17"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Harry Potter and the Deathly Hallows: Part 2",
+          "tmdb": {
+            "id": 12445,
+            "media_type": "movie",
+            "release_date": "2011-07-12"
+          }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in Indonesia on December 29, 2026",
+      "heading": "TOP TV Shows on HBO Max in Indonesia on January 2, 2027",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -333,6 +333,24 @@
         },
         {
           "rank": 3,
+          "title": "Making Magic",
+          "tmdb": {
+            "id": 346891,
+            "media_type": "tv",
+            "release_date": "2026-12-28"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "The Pitt",
+          "tmdb": {
+            "id": 250307,
+            "media_type": "tv",
+            "release_date": "2025-01-09"
+          }
+        },
+        {
+          "rank": 5,
           "title": "On Your Ground",
           "tmdb": {
             "id": 302986,
@@ -341,30 +359,12 @@
           }
         },
         {
-          "rank": 4,
-          "title": "The Substitute",
-          "tmdb": {
-            "id": 303552,
-            "media_type": "tv",
-            "release_date": "2026-11-23"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Dune: Prophecy",
-          "tmdb": {
-            "id": 90228,
-            "media_type": "tv",
-            "release_date": "2024-11-17"
-          }
-        },
-        {
           "rank": 6,
-          "title": "House of the Dragon",
+          "title": "The Gilded Age",
           "tmdb": {
-            "id": 94997,
+            "id": 81723,
             "media_type": "tv",
-            "release_date": "2022-08-21"
+            "release_date": "2022-01-24"
           }
         },
         {
@@ -378,52 +378,43 @@
         },
         {
           "rank": 8,
-          "title": "The Legend of Kitchen Soldier",
+          "title": "Dune: Prophecy",
           "tmdb": {
-            "id": 295509,
+            "id": 90228,
             "media_type": "tv",
-            "release_date": "2026-05-11"
+            "release_date": "2024-11-17"
           }
         },
         {
           "rank": 9,
-          "title": "Euphoria",
+          "title": "Duty After School",
           "tmdb": {
-            "id": 85552,
+            "id": 158258,
             "media_type": "tv",
-            "release_date": "2019-06-16"
+            "release_date": "2023-03-31"
           }
         },
         {
           "rank": 10,
-          "title": "The Last of Us",
+          "title": "Study Group",
           "tmdb": {
-            "id": 100088,
+            "id": 233347,
             "media_type": "tv",
-            "release_date": "2023-01-15"
+            "release_date": "2025-01-23"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.overall",
-      "heading": "TOP Overall on Amazon Prime in Indonesia on December 29, 2026",
+      "heading": "TOP Overall on Amazon Prime in Indonesia on January 2, 2027",
       "category": "overall",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Nine to Six",
-          "tmdb": {
-            "id": 310209,
-            "media_type": "tv",
-            "release_date": "2026-11-25"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Verity",
           "tmdb": {
             "id": 1283515,
@@ -432,16 +423,16 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Sacred Jewel",
+          "rank": 2,
+          "title": "Nine to Six",
           "tmdb": {
-            "id": 258862,
+            "id": 310209,
             "media_type": "tv",
-            "release_date": "2026-12-05"
+            "release_date": "2026-11-25"
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Harry Potter and the Philosopher's Stone",
           "tmdb": {
             "id": 671,
@@ -450,25 +441,16 @@
           }
         },
         {
+          "rank": 4,
+          "title": "Sacred Jewel",
+          "tmdb": {
+            "id": 258862,
+            "media_type": "tv",
+            "release_date": "2026-12-05"
+          }
+        },
+        {
           "rank": 5,
-          "title": "Love in Disguise",
-          "tmdb": {
-            "id": 303745,
-            "media_type": "tv",
-            "release_date": "2026-10-19"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "From",
-          "tmdb": {
-            "id": 124364,
-            "media_type": "tv",
-            "release_date": "2022-02-20"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
             "id": 672,
@@ -477,16 +459,7 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Maxton Hall - The World Between Us",
-          "tmdb": {
-            "id": 250670,
-            "media_type": "tv",
-            "release_date": "2024-05-09"
-          }
-        },
-        {
-          "rank": 9,
+          "rank": 6,
           "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
             "id": 673,
@@ -495,22 +468,49 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Final Table",
+          "rank": 7,
+          "title": "Love in Disguise",
           "tmdb": {
-            "id": 316702,
+            "id": 303745,
             "media_type": "tv",
-            "release_date": "2026-10-24"
+            "release_date": "2026-10-19"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Harry Potter and the Goblet of Fire",
+          "tmdb": {
+            "id": 674,
+            "media_type": "movie",
+            "release_date": "2005-11-16"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "From",
+          "tmdb": {
+            "id": 124364,
+            "media_type": "tv",
+            "release_date": "2022-02-20"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Your Mother Your Mother Your Mother",
+          "tmdb": {
+            "id": 1437396,
+            "media_type": "movie",
+            "release_date": "2026-09-25"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in Indonesia on December 29, 2026",
+      "heading": "TOP Movies on Amazon Prime in Indonesia on January 2, 2027",
       "category": "movies",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -560,20 +560,20 @@
         },
         {
           "rank": 6,
+          "title": "Your Mother Your Mother Your Mother",
+          "tmdb": {
+            "id": 1437396,
+            "media_type": "movie",
+            "release_date": "2026-09-25"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Harry Potter and the Half-Blood Prince",
           "tmdb": {
             "id": 767,
             "media_type": "movie",
             "release_date": "2009-07-15"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Voyeurs",
-          "tmdb": {
-            "id": 645710,
-            "media_type": "movie",
-            "release_date": "2021-08-25"
           }
         },
         {
@@ -596,21 +596,21 @@
         },
         {
           "rank": 10,
-          "title": "The Man with the Bag",
+          "title": "Project Hail Mary",
           "tmdb": {
-            "id": 1137888,
+            "id": 687163,
             "media_type": "movie",
-            "release_date": "2026-12-02"
+            "release_date": "2026-03-15"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in Indonesia on December 29, 2026",
+      "heading": "TOP TV Shows on Amazon Prime in Indonesia on January 2, 2027",
       "category": "tv shows",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -651,15 +651,6 @@
         },
         {
           "rank": 5,
-          "title": "Maxton Hall - The World Between Us",
-          "tmdb": {
-            "id": 250670,
-            "media_type": "tv",
-            "release_date": "2024-05-09"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Final Table",
           "tmdb": {
             "id": 316702,
@@ -668,7 +659,25 @@
           }
         },
         {
+          "rank": 6,
+          "title": "Maxton Hall - The World Between Us",
+          "tmdb": {
+            "id": 250670,
+            "media_type": "tv",
+            "release_date": "2024-05-09"
+          }
+        },
+        {
           "rank": 7,
+          "title": "Beast Games",
+          "tmdb": {
+            "id": 249522,
+            "media_type": "tv",
+            "release_date": "2024-12-19"
+          }
+        },
+        {
+          "rank": 8,
           "title": "The Lord of the Rings: The Rings of Power",
           "tmdb": {
             "id": 84773,
@@ -677,7 +686,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "Off Campus",
           "tmdb": {
             "id": 273240,
@@ -686,31 +695,22 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 10,
           "title": "Friends Sex and Games",
           "tmdb": {
             "id": 298550,
             "media_type": "tv",
             "release_date": "2026-10-16"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Campus Drivers",
-          "tmdb": {
-            "id": 303044,
-            "media_type": "tv",
-            "release_date": "2026-11-06"
-          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Indonesia on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Indonesia on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -733,15 +733,6 @@
         },
         {
           "rank": 3,
-          "title": "The Family Plan",
-          "tmdb": {
-            "id": 1029575,
-            "media_type": "movie",
-            "release_date": "2023-12-14"
-          }
-        },
-        {
-          "rank": 4,
           "title": "The Gorge",
           "tmdb": {
             "id": 950396,
@@ -750,12 +741,21 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Mayday",
+          "rank": 4,
+          "title": "The Family Plan",
           "tmdb": {
-            "id": 1137844,
+            "id": 1029575,
             "media_type": "movie",
-            "release_date": "2026-09-03"
+            "release_date": "2023-12-14"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Matchbox the Movie",
+          "tmdb": {
+            "id": 1148365,
+            "media_type": "movie",
+            "release_date": "2026-10-05"
           }
         },
         {
@@ -769,24 +769,6 @@
         },
         {
           "rank": 7,
-          "title": "Matchbox the Movie",
-          "tmdb": {
-            "id": 1148365,
-            "media_type": "movie",
-            "release_date": "2026-10-05"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Snoopy Presents: 12 Days of Snoopy",
-          "tmdb": {
-            "id": 1780407,
-            "media_type": "movie",
-            "release_date": "2026-11-12"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Greyhound",
           "tmdb": {
             "id": 516486,
@@ -795,22 +777,40 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Way of the Warrior Kid",
+          "rank": 8,
+          "title": "Mayday",
           "tmdb": {
-            "id": 1280115,
+            "id": 1137844,
             "media_type": "movie",
-            "release_date": "2026-11-24"
+            "release_date": "2026-09-03"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Snoopy Presents: 12 Days of Snoopy",
+          "tmdb": {
+            "id": 1780407,
+            "media_type": "movie",
+            "release_date": "2026-11-12"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Eternity",
+          "tmdb": {
+            "id": 1259102,
+            "media_type": "movie",
+            "release_date": "2025-11-10"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Indonesia on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Indonesia on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -851,15 +851,6 @@
         },
         {
           "rank": 5,
-          "title": "Slow Horses",
-          "tmdb": {
-            "id": 95480,
-            "media_type": "tv",
-            "release_date": "2022-04-01"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Stick",
           "tmdb": {
             "id": 248830,
@@ -868,25 +859,16 @@
           }
         },
         {
+          "rank": 6,
+          "title": "Slow Horses",
+          "tmdb": {
+            "id": 95480,
+            "media_type": "tv",
+            "release_date": "2022-04-01"
+          }
+        },
+        {
           "rank": 7,
-          "title": "Severance",
-          "tmdb": {
-            "id": 95396,
-            "media_type": "tv",
-            "release_date": "2022-02-17"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Nocturne",
-          "tmdb": {
-            "id": 292741,
-            "media_type": "tv",
-            "release_date": "2026-10-29"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Timberlake",
           "tmdb": {
             "id": 343253,
@@ -895,22 +877,40 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Pachinko",
+          "rank": 8,
+          "title": "Severance",
           "tmdb": {
-            "id": 110382,
+            "id": 95396,
             "media_type": "tv",
-            "release_date": "2022-03-24"
+            "release_date": "2022-02-17"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Bad Monkey",
+          "tmdb": {
+            "id": 130853,
+            "media_type": "tv",
+            "release_date": "2024-08-13"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Nocturne",
+          "tmdb": {
+            "id": 292741,
+            "media_type": "tv",
+            "release_date": "2026-10-29"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Indonesia on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Indonesia on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -942,133 +942,6 @@
         },
         {
           "rank": 4,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Obsession",
-          "tmdb": {
-            "id": 1339713,
-            "media_type": "movie",
-            "release_date": "2026-05-13"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Tropic Thunder",
-          "tmdb": {
-            "id": 7446,
-            "media_type": "movie",
-            "release_date": "2008-08-09"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Project Hail Mary",
-          "tmdb": {
-            "id": 687163,
-            "media_type": "movie",
-            "release_date": "2026-03-15"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Clayface",
-          "tmdb": {
-            "id": 1400940,
-            "media_type": "movie",
-            "release_date": "2026-10-19"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Drishyam",
-          "tmdb": {
-            "id": 352173,
-            "media_type": "movie",
-            "release_date": "2015-07-30"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in Indonesia on December 29, 2026",
-      "category": "movies",
-      "platform": "Google",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "The Odyssey",
-          "tmdb": {
-            "id": 1368337,
-            "media_type": "movie",
-            "release_date": "2026-07-15"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Heart of the Beast",
-          "tmdb": {
-            "id": 1263337,
-            "media_type": "movie",
-            "release_date": "2026-09-23"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Resident Evil",
-          "tmdb": {
-            "id": 1423191,
-            "media_type": "movie",
-            "release_date": "2026-09-16"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Spider-Man: Brand New Day",
-          "tmdb": {
-            "id": 969681,
-            "media_type": "movie",
-            "release_date": "2026-07-29"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Street Fighter",
           "tmdb": {
             "id": 1153576,
@@ -1077,16 +950,25 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Other Mommy",
+          "rank": 5,
+          "title": "Dune",
           "tmdb": {
-            "id": 1400837,
+            "id": 438631,
             "media_type": "movie",
-            "release_date": "2026-10-07"
+            "release_date": "2021-09-15"
           }
         },
         {
-          "rank": 9,
+          "rank": 6,
+          "title": "Verity",
+          "tmdb": {
+            "id": 1283515,
+            "media_type": "movie",
+            "release_date": "2026-09-30"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Project Hail Mary",
           "tmdb": {
             "id": 687163,
@@ -1095,22 +977,40 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 8,
           "title": "Obsession",
           "tmdb": {
             "id": 1339713,
             "media_type": "movie",
             "release_date": "2026-05-13"
           }
+        },
+        {
+          "rank": 9,
+          "title": "Jumanji: The Next Level",
+          "tmdb": {
+            "id": 512200,
+            "media_type": "movie",
+            "release_date": "2019-12-04"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Harry Potter and the Philosopher's Stone",
+          "tmdb": {
+            "id": 671,
+            "media_type": "movie",
+            "release_date": "2001-11-16"
+          }
         }
       ]
     },
     {
-      "catalog_id": "catchplay.overall",
-      "heading": "TOP Overall on Catchplay in Indonesia on December 29, 2026",
-      "category": "overall",
-      "platform": "Catchplay",
-      "date": "December 29, 2026",
+      "catalog_id": "google.movies",
+      "heading": "TOP Movies on Google in Indonesia on January 2, 2027",
+      "category": "movies",
+      "platform": "Google",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1124,15 +1024,6 @@
         },
         {
           "rank": 2,
-          "title": "From",
-          "tmdb": {
-            "id": 124364,
-            "media_type": "tv",
-            "release_date": "2022-02-20"
-          }
-        },
-        {
-          "rank": 3,
           "title": "The Odyssey",
           "tmdb": {
             "id": 1368337,
@@ -1141,34 +1032,7 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Dexter: Resurrection",
-          "tmdb": {
-            "id": 259909,
-            "media_type": "tv",
-            "release_date": "2025-07-13"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Tulsa King",
-          "tmdb": {
-            "id": 153312,
-            "media_type": "tv",
-            "release_date": "2022-11-13"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Ghost Train",
-          "tmdb": {
-            "id": 1241624,
-            "media_type": "movie",
-            "release_date": "2025-07-09"
-          }
-        },
-        {
-          "rank": 7,
+          "rank": 3,
           "title": "Resident Evil",
           "tmdb": {
             "id": 1423191,
@@ -1177,44 +1041,125 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Greenland 2: Migration",
+          "rank": 4,
+          "title": "Street Fighter",
           "tmdb": {
-            "id": 840464,
+            "id": 1153576,
             "media_type": "movie",
-            "release_date": "2026-01-07"
+            "release_date": "2026-10-13"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Spider-Man: Brand New Day",
+          "tmdb": {
+            "id": 969681,
+            "media_type": "movie",
+            "release_date": "2026-07-29"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Dune",
+          "tmdb": {
+            "id": 438631,
+            "media_type": "movie",
+            "release_date": "2021-09-15"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Heart of the Beast",
+          "tmdb": {
+            "id": 1263337,
+            "media_type": "movie",
+            "release_date": "2026-09-23"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Verity",
+          "tmdb": {
+            "id": 1283515,
+            "media_type": "movie",
+            "release_date": "2026-09-30"
           }
         },
         {
           "rank": 9,
-          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+          "title": "Other Mommy",
           "tmdb": {
-            "id": 695721,
+            "id": 1400837,
             "media_type": "movie",
-            "release_date": "2023-11-15"
+            "release_date": "2026-10-07"
           }
         },
         {
           "rank": 10,
-          "title": "Other",
+          "title": "Project Hail Mary",
           "tmdb": {
-            "id": 1314452,
+            "id": 687163,
             "media_type": "movie",
-            "release_date": "2025-07-09"
+            "release_date": "2026-03-15"
           }
         }
       ]
     },
     {
-      "catalog_id": "catchplay.movies",
-      "heading": "TOP Movies on Catchplay in Indonesia on December 29, 2026",
-      "category": "movies",
+      "catalog_id": "catchplay.overall",
+      "heading": "TOP Overall on Catchplay in Indonesia on January 2, 2027",
+      "category": "overall",
       "platform": "Catchplay",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Dune: Part Two",
+          "tmdb": {
+            "id": 693134,
+            "media_type": "movie",
+            "release_date": "2024-02-27"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Ip Man: Kung Fu Legend",
+          "tmdb": {
+            "id": 1628071,
+            "media_type": "movie",
+            "release_date": "2026-07-22"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "From",
+          "tmdb": {
+            "id": 124364,
+            "media_type": "tv",
+            "release_date": "2022-02-20"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "The Odyssey",
+          "tmdb": {
+            "id": 1368337,
+            "media_type": "movie",
+            "release_date": "2026-07-15"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Dexter: Resurrection",
+          "tmdb": {
+            "id": 259909,
+            "media_type": "tv",
+            "release_date": "2025-07-13"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Ghost Train",
           "tmdb": {
             "id": 1241624,
@@ -1223,7 +1168,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 7,
           "title": "Greenland 2: Migration",
           "tmdb": {
             "id": 840464,
@@ -1232,7 +1177,16 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 8,
+          "title": "Resident Evil",
+          "tmdb": {
+            "id": 1423191,
+            "media_type": "movie",
+            "release_date": "2026-09-16"
+          }
+        },
+        {
+          "rank": 9,
           "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
           "tmdb": {
             "id": 695721,
@@ -1241,25 +1195,62 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Other",
+          "rank": 10,
+          "title": "Hope",
           "tmdb": {
-            "id": 1314452,
+            "id": 1058424,
+            "media_type": "movie",
+            "release_date": "2026-07-15"
+          }
+        }
+      ]
+    },
+    {
+      "catalog_id": "catchplay.movies",
+      "heading": "TOP Movies on Catchplay in Indonesia on January 2, 2027",
+      "category": "movies",
+      "platform": "Catchplay",
+      "date": "January 2, 2027",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
+          "title": "Ip Man: Kung Fu Legend",
+          "tmdb": {
+            "id": 1628071,
+            "media_type": "movie",
+            "release_date": "2026-07-22"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Ghost Train",
+          "tmdb": {
+            "id": 1241624,
             "media_type": "movie",
             "release_date": "2025-07-09"
           }
         },
         {
-          "rank": 5,
-          "title": "Warfare",
+          "rank": 3,
+          "title": "Greenland 2: Migration",
           "tmdb": {
-            "id": 1241436,
+            "id": 840464,
             "media_type": "movie",
-            "release_date": "2025-04-09"
+            "release_date": "2026-01-07"
           }
         },
         {
-          "rank": 6,
+          "rank": 4,
+          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+          "tmdb": {
+            "id": 695721,
+            "media_type": "movie",
+            "release_date": "2023-11-15"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Shelter",
           "tmdb": {
             "id": 1290821,
@@ -1268,49 +1259,58 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Turbulence",
+          "rank": 6,
+          "title": "Warfare",
           "tmdb": {
-            "id": 1401778,
+            "id": 1241436,
             "media_type": "movie",
-            "release_date": "2025-11-26"
+            "release_date": "2025-04-09"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Other",
+          "tmdb": {
+            "id": 1314452,
+            "media_type": "movie",
+            "release_date": "2025-07-09"
           }
         },
         {
           "rank": 8,
-          "title": "The Eyes",
+          "title": "Colony",
           "tmdb": {
-            "id": 1383154,
+            "id": 1375646,
             "media_type": "movie",
-            "release_date": "2026-06-24"
+            "release_date": "2026-05-21"
           }
         },
         {
           "rank": 9,
-          "title": "Hidden Face",
-          "tmdb": {
-            "id": 936245,
-            "media_type": "movie",
-            "release_date": "2024-11-20"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Whistle",
           "tmdb": {
             "id": 1193501,
             "media_type": "movie",
             "release_date": "2026-01-20"
           }
+        },
+        {
+          "rank": 10,
+          "title": "The Eyes",
+          "tmdb": {
+            "id": 1383154,
+            "media_type": "movie",
+            "release_date": "2026-06-24"
+          }
         }
       ]
     },
     {
       "catalog_id": "catchplay.series",
-      "heading": "TOP TV Shows on Catchplay in Indonesia on December 29, 2026",
+      "heading": "TOP TV Shows on Catchplay in Indonesia on January 2, 2027",
       "category": "tv shows",
       "platform": "Catchplay",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1342,17 +1342,17 @@
         },
         {
           "rank": 4,
+          "title": "Ain't Letting Go!",
+          "tmdb": null
+        },
+        {
+          "rank": 5,
           "title": "Frisco King",
           "tmdb": {
             "id": 296244,
             "media_type": "tv",
             "release_date": "2026-12-18"
           }
-        },
-        {
-          "rank": 5,
-          "title": "Ain't Letting Go!",
-          "tmdb": null
         },
         {
           "rank": 6,
@@ -1365,11 +1365,11 @@
         },
         {
           "rank": 7,
-          "title": "Tabloid",
+          "title": "Paris Has Fallen",
           "tmdb": {
-            "id": 221819,
+            "id": 232018,
             "media_type": "tv",
-            "release_date": "2025-02-08"
+            "release_date": "2024-09-23"
           }
         },
         {
@@ -1383,30 +1383,30 @@
         },
         {
           "rank": 9,
-          "title": "Paris Has Fallen",
+          "title": "Spartacus",
           "tmdb": {
-            "id": 232018,
+            "id": 46296,
             "media_type": "tv",
-            "release_date": "2024-09-23"
+            "release_date": "2010-01-22"
           }
         },
         {
           "rank": 10,
-          "title": "Dexter: New Blood",
+          "title": "Doraemon",
           "tmdb": {
-            "id": 131927,
+            "id": 65733,
             "media_type": "tv",
-            "release_date": "2021-11-07"
+            "release_date": "2005-04-22"
           }
         }
       ]
     },
     {
       "catalog_id": "catchplay.rental-movies",
-      "heading": "TOP Rental Movies on Catchplay in Indonesia on December 29, 2026",
+      "heading": "TOP Rental Movies on Catchplay in Indonesia on January 2, 2027",
       "category": "rental movies",
       "platform": "Catchplay",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1438,11 +1438,11 @@
         },
         {
           "rank": 4,
-          "title": "Dune",
+          "title": "Hope",
           "tmdb": {
-            "id": 438631,
+            "id": 1058424,
             "media_type": "movie",
-            "release_date": "2021-09-15"
+            "release_date": "2026-07-15"
           }
         },
         {
@@ -1456,29 +1456,29 @@
         },
         {
           "rank": 6,
+          "title": "Dune",
+          "tmdb": {
+            "id": 438631,
+            "media_type": "movie",
+            "release_date": "2021-09-15"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Street Fighter",
+          "tmdb": {
+            "id": 1153576,
+            "media_type": "movie",
+            "release_date": "2026-10-13"
+          }
+        },
+        {
+          "rank": 8,
           "title": "The Death of Robin Hood",
           "tmdb": {
             "id": 1284465,
             "media_type": "movie",
             "release_date": "2026-06-18"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Clayface",
-          "tmdb": {
-            "id": 1400940,
-            "media_type": "movie",
-            "release_date": "2026-10-19"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "The End of Oak Street",
-          "tmdb": {
-            "id": 1101383,
-            "media_type": "movie",
-            "release_date": "2026-08-12"
           }
         },
         {
@@ -1503,19 +1503,19 @@
     },
     {
       "catalog_id": "vidio.overall",
-      "heading": "TOP Overall on Vidio in Indonesia on December 29, 2026",
+      "heading": "TOP Overall on Vidio in Indonesia on January 2, 2027",
       "category": "overall",
       "platform": "Vidio",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
           "title": "Bad Guys",
           "tmdb": {
-            "id": 61700,
+            "id": 279142,
             "media_type": "tv",
-            "release_date": "2014-10-04"
+            "release_date": "2025-02-21"
           }
         },
         {
@@ -1529,29 +1529,29 @@
         },
         {
           "rank": 3,
-          "title": "Dan Bandung",
+          "title": "Colony",
           "tmdb": {
-            "id": 1565598,
-            "media_type": "movie",
-            "release_date": "2026-08-20"
+            "id": 62858,
+            "media_type": "tv",
+            "release_date": "2016-01-14"
           }
         },
         {
           "rank": 4,
-          "title": "The Beekeeper",
-          "tmdb": {
-            "id": 866398,
-            "media_type": "movie",
-            "release_date": "2024-01-08"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Black Clover",
           "tmdb": {
             "id": 73223,
             "media_type": "tv",
             "release_date": "2017-10-03"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Dan Bandung",
+          "tmdb": {
+            "id": 1565598,
+            "media_type": "movie",
+            "release_date": "2026-08-20"
           }
         },
         {
@@ -1570,11 +1570,11 @@
         },
         {
           "rank": 8,
-          "title": "Gudang Merica",
+          "title": "Red Zone",
           "tmdb": {
-            "id": 1581587,
-            "media_type": "movie",
-            "release_date": "2026-05-21"
+            "id": 273966,
+            "media_type": "tv",
+            "release_date": "2024-11-08"
           }
         },
         {
@@ -1588,11 +1588,11 @@
         },
         {
           "rank": 10,
-          "title": "FOUFO",
+          "title": "The Beekeeper",
           "tmdb": {
-            "id": 1461701,
+            "id": 866398,
             "media_type": "movie",
-            "release_date": "2026-07-09"
+            "release_date": "2024-01-08"
           }
         }
       ]
@@ -1603,10 +1603,10 @@
         "id": "ja",
         "label": "Japanese"
       },
-      "heading": "TOP Overall (in Japanese) on Vidio in Indonesia on December 29, 2026",
+      "heading": "TOP Overall (in Japanese) on Vidio in Indonesia on January 2, 2027",
       "category": "overall",
       "platform": "Vidio",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1620,20 +1620,20 @@
         },
         {
           "rank": 2,
-          "title": "Aoashi",
-          "tmdb": {
-            "id": 126437,
-            "media_type": "tv",
-            "release_date": "2022-04-09"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Dragon Ball Super: Beerus",
           "tmdb": {
             "id": 312359,
             "media_type": "tv",
             "release_date": "2026-10-11"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Aoashi",
+          "tmdb": {
+            "id": 126437,
+            "media_type": "tv",
+            "release_date": "2022-04-09"
           }
         },
         {
@@ -1707,10 +1707,10 @@
         "id": "ko",
         "label": "Korean"
       },
-      "heading": "TOP Overall (in Korean) on Vidio in Indonesia on December 29, 2026",
+      "heading": "TOP Overall (in Korean) on Vidio in Indonesia on January 2, 2027",
       "category": "overall",
       "platform": "Vidio",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1733,6 +1733,15 @@
         },
         {
           "rank": 3,
+          "title": "Peninsula",
+          "tmdb": {
+            "id": 581392,
+            "media_type": "movie",
+            "release_date": "2020-07-15"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Bad Guys: Vile City",
           "tmdb": {
             "id": 75765,
@@ -1741,25 +1750,7 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Love on the Menu",
-          "tmdb": {
-            "id": 310326,
-            "media_type": "tv",
-            "release_date": "2026-07-25"
-          }
-        },
-        {
           "rank": 5,
-          "title": "Bad Guys",
-          "tmdb": {
-            "id": 61700,
-            "media_type": "tv",
-            "release_date": "2014-10-04"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Exhuma",
           "tmdb": {
             "id": 838209,
@@ -1768,16 +1759,16 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Descendants of the Sun",
+          "rank": 6,
+          "title": "Love on the Menu",
           "tmdb": {
-            "id": 65143,
+            "id": 310326,
             "media_type": "tv",
-            "release_date": "2016-02-24"
+            "release_date": "2026-07-25"
           }
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "The Eyes",
           "tmdb": {
             "id": 307325,
@@ -1786,7 +1777,7 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "Monthly Magazine Home",
           "tmdb": {
             "id": 120057,
@@ -1795,71 +1786,35 @@
           }
         },
         {
-          "rank": 10,
-          "title": "The King's Warden",
+          "rank": 9,
+          "title": "Bad Guys",
           "tmdb": {
-            "id": 1321179,
+            "id": 279142,
+            "media_type": "tv",
+            "release_date": "2025-02-21"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Holy Night: Demon Hunters",
+          "tmdb": {
+            "id": 793387,
             "media_type": "movie",
-            "release_date": "2026-02-04"
+            "release_date": "2025-04-30"
           }
         }
       ]
     },
     {
       "catalog_id": "vidio.movies",
-      "heading": "TOP Movies on Vidio in Indonesia on December 29, 2026",
+      "heading": "TOP Movies on Vidio in Indonesia on January 2, 2027",
       "category": "movies",
       "platform": "Vidio",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Dan Bandung",
-          "tmdb": {
-            "id": 1565598,
-            "media_type": "movie",
-            "release_date": "2026-08-20"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "The Beekeeper",
-          "tmdb": {
-            "id": 866398,
-            "media_type": "movie",
-            "release_date": "2024-01-08"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Gudang Merica",
-          "tmdb": {
-            "id": 1581587,
-            "media_type": "movie",
-            "release_date": "2026-05-21"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "FOUFO",
-          "tmdb": {
-            "id": 1461701,
-            "media_type": "movie",
-            "release_date": "2026-07-09"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Suddenly Satan",
-          "tmdb": {
-            "id": 1525059,
-            "media_type": "movie",
-            "release_date": "2026-04-16"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Colony",
           "tmdb": {
             "id": 1375646,
@@ -1868,12 +1823,57 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Last Flight",
+          "rank": 2,
+          "title": "Dan Bandung",
           "tmdb": {
-            "id": 99732,
+            "id": 1565598,
             "media_type": "movie",
-            "release_date": "1931-08-29"
+            "release_date": "2026-08-20"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "The Beekeeper",
+          "tmdb": {
+            "id": 866398,
+            "media_type": "movie",
+            "release_date": "2024-01-08"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Five Friends",
+          "tmdb": {
+            "id": 1279914,
+            "media_type": "movie",
+            "release_date": "2024-07-04"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Gudang Merica",
+          "tmdb": {
+            "id": 1581587,
+            "media_type": "movie",
+            "release_date": "2026-05-21"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Suddenly Satan",
+          "tmdb": {
+            "id": 1525059,
+            "media_type": "movie",
+            "release_date": "2026-04-16"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "FOUFO",
+          "tmdb": {
+            "id": 1461701,
+            "media_type": "movie",
+            "release_date": "2026-07-09"
           }
         },
         {
@@ -1887,20 +1887,20 @@
         },
         {
           "rank": 9,
+          "title": "The Last Flight",
+          "tmdb": {
+            "id": 99732,
+            "media_type": "movie",
+            "release_date": "1931-08-29"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Warcraft",
           "tmdb": {
             "id": 68735,
             "media_type": "movie",
             "release_date": "2016-05-25"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Ikatan Darah",
-          "tmdb": {
-            "id": 1421155,
-            "media_type": "movie",
-            "release_date": "2026-04-30"
           }
         }
       ]
@@ -1911,10 +1911,10 @@
         "id": "en",
         "label": "English"
       },
-      "heading": "TOP Movies (in English) on Vidio in Indonesia on December 29, 2026",
+      "heading": "TOP Movies (in English) on Vidio in Indonesia on January 2, 2027",
       "category": "movies",
       "platform": "Vidio",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1946,33 +1946,6 @@
         },
         {
           "rank": 4,
-          "title": "Spider-Man: No Way Home",
-          "tmdb": {
-            "id": 634649,
-            "media_type": "movie",
-            "release_date": "2021-12-15"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "SpongeBob SquarePants",
-          "tmdb": {
-            "id": 387,
-            "media_type": "tv",
-            "release_date": "1999-05-01"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Mechanic: Resurrection",
-          "tmdb": {
-            "id": 278924,
-            "media_type": "movie",
-            "release_date": "2016-08-25"
-          }
-        },
-        {
-          "rank": 7,
           "title": "The Lego Movie 2: The Second Part",
           "tmdb": {
             "id": 280217,
@@ -1981,7 +1954,43 @@
           }
         },
         {
+          "rank": 5,
+          "title": "Spider-Man: No Way Home",
+          "tmdb": {
+            "id": 634649,
+            "media_type": "movie",
+            "release_date": "2021-12-15"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "SpongeBob SquarePants",
+          "tmdb": {
+            "id": 387,
+            "media_type": "tv",
+            "release_date": "1999-05-01"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Mechanic: Resurrection",
+          "tmdb": {
+            "id": 278924,
+            "media_type": "movie",
+            "release_date": "2016-08-25"
+          }
+        },
+        {
           "rank": 8,
+          "title": "Robin Hood",
+          "tmdb": {
+            "id": 375588,
+            "media_type": "movie",
+            "release_date": "2018-11-03"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Wrath of Man",
           "tmdb": {
             "id": 637649,
@@ -1990,21 +1999,12 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Trolls",
-          "tmdb": {
-            "id": 136799,
-            "media_type": "movie",
-            "release_date": "2016-10-13"
-          }
-        },
-        {
           "rank": 10,
-          "title": "After We Collided",
+          "title": "Jumanji: The Next Level",
           "tmdb": {
-            "id": 613504,
+            "id": 512200,
             "media_type": "movie",
-            "release_date": "2020-09-02"
+            "release_date": "2019-12-04"
           }
         }
       ]
@@ -2015,10 +2015,10 @@
         "id": "id",
         "label": "Indonesian"
       },
-      "heading": "TOP Movies (in Indonesian) on Vidio in Indonesia on December 29, 2026",
+      "heading": "TOP Movies (in Indonesian) on Vidio in Indonesia on January 2, 2027",
       "category": "movies",
       "platform": "Vidio",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -2032,20 +2032,20 @@
         },
         {
           "rank": 2,
+          "title": "Five Friends",
+          "tmdb": {
+            "id": 1279914,
+            "media_type": "movie",
+            "release_date": "2024-07-04"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Gudang Merica",
           "tmdb": {
             "id": 1581587,
             "media_type": "movie",
             "release_date": "2026-05-21"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "FOUFO",
-          "tmdb": {
-            "id": 1461701,
-            "media_type": "movie",
-            "release_date": "2026-07-09"
           }
         },
         {
@@ -2059,11 +2059,11 @@
         },
         {
           "rank": 5,
-          "title": "The Last Flight",
+          "title": "FOUFO",
           "tmdb": {
-            "id": 99732,
+            "id": 1461701,
             "media_type": "movie",
-            "release_date": "1931-08-29"
+            "release_date": "2026-07-09"
           }
         },
         {
@@ -2077,6 +2077,15 @@
         },
         {
           "rank": 7,
+          "title": "The Last Flight",
+          "tmdb": {
+            "id": 99732,
+            "media_type": "movie",
+            "release_date": "1931-08-29"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Ikatan Darah",
           "tmdb": {
             "id": 1421155,
@@ -2085,40 +2094,31 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
+          "title": "Agak Laen",
+          "tmdb": {
+            "id": 1175161,
+            "media_type": "movie",
+            "release_date": "2024-02-01"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Landslide",
           "tmdb": {
             "id": 62849,
             "media_type": "movie",
             "release_date": "2005-02-12"
           }
-        },
-        {
-          "rank": 9,
-          "title": "Mertua vs. Menantu",
-          "tmdb": {
-            "id": 1018513,
-            "media_type": "movie",
-            "release_date": "2022-08-29"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "GJLS: Ibuku Ibu-Ibu",
-          "tmdb": {
-            "id": 1308412,
-            "media_type": "movie",
-            "release_date": "2025-06-12"
-          }
         }
       ]
     },
     {
       "catalog_id": "vidio.series",
-      "heading": "TOP TV Shows on Vidio in Indonesia on December 29, 2026",
+      "heading": "TOP TV Shows on Vidio in Indonesia on January 2, 2027",
       "category": "tv shows",
       "platform": "Vidio",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -2159,15 +2159,6 @@
         },
         {
           "rank": 5,
-          "title": "Jakarta Undercover: Members Only",
-          "tmdb": {
-            "id": 328662,
-            "media_type": "tv",
-            "release_date": "2026-08-07"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Red Zone",
           "tmdb": {
             "id": 273966,
@@ -2176,7 +2167,25 @@
           }
         },
         {
+          "rank": 6,
+          "title": "Jakarta Undercover: Members Only",
+          "tmdb": {
+            "id": 328662,
+            "media_type": "tv",
+            "release_date": "2026-08-07"
+          }
+        },
+        {
           "rank": 7,
+          "title": "The Queen Who Crowns",
+          "tmdb": {
+            "id": 226103,
+            "media_type": "tv",
+            "release_date": "2025-01-06"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Pertaruhan The Series",
           "tmdb": {
             "id": 203834,
@@ -2185,21 +2194,12 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "Sugar Baby",
           "tmdb": {
             "id": 306917,
             "media_type": "tv",
             "release_date": "2025-11-29"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "The Queen Who Crowns",
-          "tmdb": {
-            "id": 226103,
-            "media_type": "tv",
-            "release_date": "2025-01-06"
           }
         },
         {
@@ -2219,10 +2219,10 @@
         "id": "id",
         "label": "Indonesian"
       },
-      "heading": "TOP TV Shows (in Indonesian) on Vidio in Indonesia on December 29, 2026",
+      "heading": "TOP TV Shows (in Indonesian) on Vidio in Indonesia on January 2, 2027",
       "category": "tv shows",
       "platform": "Vidio",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -2246,30 +2246,30 @@
         },
         {
           "rank": 4,
-          "title": "Cahaya Bidadari",
-          "tmdb": null
-        },
-        {
-          "rank": 5,
           "title": "Cinta Seluas Samudra",
           "tmdb": null
         },
         {
-          "rank": 6,
-          "title": "Ganteng-Ganteng Serigala",
-          "tmdb": {
-            "id": 283421,
-            "media_type": "tv",
-            "release_date": "2014-04-21"
-          }
+          "rank": 5,
+          "title": "Cahaya Bidadari",
+          "tmdb": null
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "Para Pencari Tuhan",
           "tmdb": {
             "id": 283496,
             "media_type": "tv",
             "release_date": "2007-09-13"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Ganteng-Ganteng Serigala",
+          "tmdb": {
+            "id": 283421,
+            "media_type": "tv",
+            "release_date": "2014-04-21"
           }
         },
         {
@@ -2279,26 +2279,26 @@
         },
         {
           "rank": 9,
-          "title": "Putri Pewaris",
-          "tmdb": null
-        },
-        {
-          "rank": 10,
           "title": "Lara Ati",
           "tmdb": {
             "id": 802706,
             "media_type": "movie",
             "release_date": "2022-09-15"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Putri Pewaris",
+          "tmdb": null
         }
       ]
     },
     {
       "catalog_id": "vidio.rental-movies",
-      "heading": "TOP Rental Movies on Vidio in Indonesia on December 29, 2026",
+      "heading": "TOP Rental Movies on Vidio in Indonesia on January 2, 2027",
       "category": "rental movies",
       "platform": "Vidio",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -2339,20 +2339,20 @@
         },
         {
           "rank": 5,
-          "title": "Minions & Monsters",
-          "tmdb": {
-            "id": 1315772,
-            "media_type": "movie",
-            "release_date": "2026-06-24"
-          }
-        },
-        {
-          "rank": 6,
           "title": "The Super Mario Galaxy Movie",
           "tmdb": {
             "id": 1226863,
             "media_type": "movie",
             "release_date": "2026-04-01"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Minions & Monsters",
+          "tmdb": {
+            "id": 1315772,
+            "media_type": "movie",
+            "release_date": "2026-06-24"
           }
         },
         {
@@ -2366,20 +2366,20 @@
         },
         {
           "rank": 8,
-          "title": "Lagu Cinta Untuk Mama",
-          "tmdb": {
-            "id": 1398839,
-            "media_type": "movie",
-            "release_date": "2025-01-29"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Sisu: Road to Revenge",
           "tmdb": {
             "id": 1223601,
             "media_type": "movie",
             "release_date": "2025-10-21"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Venom: The Last Dance",
+          "tmdb": {
+            "id": 912649,
+            "media_type": "movie",
+            "release_date": "2024-10-22"
           }
         },
         {
@@ -2395,10 +2395,10 @@
     },
     {
       "catalog_id": "viu.series",
-      "heading": "TOP TV Shows on Viu in Indonesia on December 29, 2026",
+      "heading": "TOP TV Shows on Viu in Indonesia on January 2, 2027",
       "category": "tv shows",
       "platform": "Viu",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {

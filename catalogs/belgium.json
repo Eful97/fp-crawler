@@ -1,20 +1,29 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/belgium/",
-  "page_title": "TOP 10 on Streaming in Belgium on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Belgium on January 2, 2027",
   "region": "belgium",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T21:56:34.916894+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:28:42.032114+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Belgium on December 29, 2026",
+      "heading": "TOP Movies on Netflix in Belgium on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "One Last Shot",
+          "tmdb": {
+            "id": 1607127,
+            "media_type": "movie",
+            "release_date": "2026-09-22"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Obsession",
           "tmdb": {
             "id": 1339713,
@@ -23,30 +32,21 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
+          "title": "Sonic the Hedgehog 2",
+          "tmdb": {
+            "id": 675353,
+            "media_type": "movie",
+            "release_date": "2022-03-30"
+          }
+        },
+        {
+          "rank": 4,
           "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
           "tmdb": {
             "id": 1457866,
             "media_type": "movie",
             "release_date": "2026-11-24"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Proxies",
-          "tmdb": {
-            "id": 1623160,
-            "media_type": "movie",
-            "release_date": "2026-12-11"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Give Me Some Sugah",
-          "tmdb": {
-            "id": 1559982,
-            "media_type": "movie",
-            "release_date": "2026-12-16"
           }
         },
         {
@@ -60,29 +60,29 @@
         },
         {
           "rank": 6,
-          "title": "Bad Day",
+          "title": "Proxies",
           "tmdb": {
-            "id": 1515392,
+            "id": 1623160,
             "media_type": "movie",
             "release_date": "2026-12-11"
           }
         },
         {
           "rank": 7,
-          "title": "Ray Gunn",
+          "title": "Give Me Some Sugah",
           "tmdb": {
-            "id": 940009,
+            "id": 1559982,
             "media_type": "movie",
-            "release_date": "2026-12-02"
+            "release_date": "2026-12-16"
           }
         },
         {
           "rank": 8,
-          "title": "Top Gun: Maverick",
+          "title": "Bad Day",
           "tmdb": {
-            "id": 361743,
+            "id": 1515392,
             "media_type": "movie",
-            "release_date": "2022-05-21"
+            "release_date": "2026-12-11"
           }
         },
         {
@@ -96,21 +96,21 @@
         },
         {
           "rank": 10,
-          "title": "Mission: Cross 2",
+          "title": "Ray Gunn",
           "tmdb": {
-            "id": 1579433,
+            "id": 940009,
             "media_type": "movie",
-            "release_date": "2026-12-25"
+            "release_date": "2026-12-02"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Belgium on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in Belgium on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -142,6 +142,15 @@
         },
         {
           "rank": 4,
+          "title": "Les caméras cachées de François Damiens, le best of",
+          "tmdb": {
+            "id": 342320,
+            "media_type": "tv",
+            "release_date": "2026-12-18"
+          }
+        },
+        {
+          "rank": 5,
           "title": "The Cage",
           "tmdb": {
             "id": 230003,
@@ -150,7 +159,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "Toos: The Van der Valk Kidnapping",
           "tmdb": {
             "id": 302837,
@@ -159,21 +168,12 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "Lioness",
           "tmdb": {
             "id": 113962,
             "media_type": "tv",
             "release_date": "2023-07-23"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Murder of JonBenét Ramsey",
-          "tmdb": {
-            "id": 270596,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
           }
         },
         {
@@ -187,240 +187,36 @@
         },
         {
           "rank": 9,
-          "title": "From",
+          "title": "The Murder of JonBenét Ramsey",
           "tmdb": {
-            "id": 124364,
+            "id": 270596,
             "media_type": "tv",
-            "release_date": "2022-02-20"
+            "release_date": "2026-12-10"
           }
         },
         {
           "rank": 10,
-          "title": "The Hunting Wives",
+          "title": "Rick and Morty",
           "tmdb": {
-            "id": 244447,
+            "id": 60625,
             "media_type": "tv",
-            "release_date": "2025-07-21"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "netflix.kids-movies",
-      "heading": "TOP Kids Movies on Netflix in Belgium on December 29, 2026",
-      "category": "kids movies",
-      "platform": "Netflix",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "The Grinch",
-          "tmdb": {
-            "id": 360920,
-            "media_type": "movie",
-            "release_date": "2018-11-08"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Ray Gunn",
-          "tmdb": {
-            "id": 940009,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "How the Grinch Stole Christmas",
-          "tmdb": {
-            "id": 8871,
-            "media_type": "movie",
-            "release_date": "2000-11-17"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "The Super Mario Galaxy Movie",
-          "tmdb": {
-            "id": 1226863,
-            "media_type": "movie",
-            "release_date": "2026-04-01"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "PAW Patrol: The Movie",
-          "tmdb": {
-            "id": 675445,
-            "media_type": "movie",
-            "release_date": "2021-08-09"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Dolphins: My Close Encounters",
-          "tmdb": {
-            "id": 1766439,
-            "media_type": "movie",
-            "release_date": "2026-09-28"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Steps",
-          "tmdb": {
-            "id": 1595124,
-            "media_type": "movie",
-            "release_date": "2026-11-20"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "That Christmas",
-          "tmdb": {
-            "id": 645757,
-            "media_type": "movie",
-            "release_date": "2024-11-27"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "The Christmas Chronicles",
-          "tmdb": {
-            "id": 527435,
-            "media_type": "movie",
-            "release_date": "2018-11-22"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Charlie and the Chocolate Factory",
-          "tmdb": {
-            "id": 118,
-            "media_type": "movie",
-            "release_date": "2005-07-13"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "netflix.kids-tv-shows",
-      "heading": "TOP Kids TV Shows on Netflix in Belgium on December 29, 2026",
-      "category": "kids tv shows",
-      "platform": "Netflix",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "Salish's 12 Games of Christmas",
-          "tmdb": {
-            "id": 341600,
-            "media_type": "tv",
-            "release_date": "2026-11-28"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Peppa Pig",
-          "tmdb": {
-            "id": 12225,
-            "media_type": "tv",
-            "release_date": "2004-05-31"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Hot Wheels Let's Race: Attack of the T-Rex",
-          "tmdb": {
-            "id": 1802674,
-            "media_type": "movie",
-            "release_date": "2026-10-20"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Mermaid Magic",
-          "tmdb": {
-            "id": 231725,
-            "media_type": "tv",
-            "release_date": "2024-08-22"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Spike",
-          "tmdb": {
-            "id": 168708,
-            "media_type": "movie",
-            "release_date": "2009-10-07"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Man Vs Baby",
-          "tmdb": {
-            "id": 279601,
-            "media_type": "tv",
-            "release_date": "2025-12-11"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Boss Baby: Christmas Bonus",
-          "tmdb": {
-            "id": 1045944,
-            "media_type": "movie",
-            "release_date": "2022-12-06"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Miraculous World: London, At the Edge of Time",
-          "tmdb": {
-            "id": 1147416,
-            "media_type": "movie",
-            "release_date": "2024-11-14"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Salish & Jordan Matter",
-          "tmdb": {
-            "id": 318906,
-            "media_type": "tv",
-            "release_date": "2026-04-11"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "CoComelon Lane",
-          "tmdb": {
-            "id": 209710,
-            "media_type": "tv",
-            "release_date": "2023-11-17"
+            "release_date": "2013-12-02"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in Belgium on December 29, 2026",
+      "heading": "TOP Movies on HBO Max in Belgium on January 2, 2027",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 2,
@@ -442,33 +238,6 @@
         },
         {
           "rank": 4,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Practical Magic 2",
-          "tmdb": {
-            "id": 1302904,
-            "media_type": "movie",
-            "release_date": "2026-09-09"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Harry Potter and the Goblet of Fire",
           "tmdb": {
             "id": 674,
@@ -477,7 +246,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 5,
           "title": "Harry Potter and the Order of the Phoenix",
           "tmdb": {
             "id": 675,
@@ -486,7 +255,7 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 6,
           "title": "Harry Potter and the Half-Blood Prince",
           "tmdb": {
             "id": 767,
@@ -495,22 +264,49 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 7,
+          "title": "Practical Magic 2",
+          "tmdb": {
+            "id": 1302904,
+            "media_type": "movie",
+            "release_date": "2026-09-09"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "tmdb": {
             "id": 12444,
             "media_type": "movie",
             "release_date": "2010-11-17"
           }
+        },
+        {
+          "rank": 9,
+          "title": "Harry Potter and the Deathly Hallows: Part 2",
+          "tmdb": {
+            "id": 12445,
+            "media_type": "movie",
+            "release_date": "2011-07-12"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Dune: Part Two",
+          "tmdb": {
+            "id": 693134,
+            "media_type": "movie",
+            "release_date": "2024-02-27"
+          }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in Belgium on December 29, 2026",
+      "heading": "TOP TV Shows on HBO Max in Belgium on January 2, 2027",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -533,15 +329,24 @@
         },
         {
           "rank": 3,
-          "title": "The Gilded Age",
+          "title": "Making Magic",
           "tmdb": {
-            "id": 81723,
+            "id": 346891,
             "media_type": "tv",
-            "release_date": "2022-01-24"
+            "release_date": "2026-12-28"
           }
         },
         {
           "rank": 4,
+          "title": "House of the Dragon",
+          "tmdb": {
+            "id": 94997,
+            "media_type": "tv",
+            "release_date": "2022-08-21"
+          }
+        },
+        {
+          "rank": 5,
           "title": "The Pitt",
           "tmdb": {
             "id": 250307,
@@ -550,25 +355,34 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Strike",
-          "tmdb": {
-            "id": 72748,
-            "media_type": "tv",
-            "release_date": "2017-08-27"
-          }
-        },
-        {
           "rank": 6,
-          "title": "The Institute",
+          "title": "The Gilded Age",
           "tmdb": {
-            "id": 253372,
+            "id": 81723,
             "media_type": "tv",
-            "release_date": "2025-07-13"
+            "release_date": "2022-01-24"
           }
         },
         {
           "rank": 7,
+          "title": "The White Lotus",
+          "tmdb": {
+            "id": 111803,
+            "media_type": "tv",
+            "release_date": "2021-07-11"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Euphoria",
+          "tmdb": {
+            "id": 85552,
+            "media_type": "tv",
+            "release_date": "2019-06-16"
+          }
+        },
+        {
+          "rank": 9,
           "title": "A Knight of the Seven Kingdoms",
           "tmdb": {
             "id": 224372,
@@ -577,40 +391,22 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Dune: Prophecy",
-          "tmdb": {
-            "id": 90228,
-            "media_type": "tv",
-            "release_date": "2024-11-17"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Andrew Tate: Toxic Empire",
-          "tmdb": {
-            "id": 343245,
-            "media_type": "tv",
-            "release_date": "2026-11-25"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Silent Night",
+          "title": "The Last of Us",
           "tmdb": {
-            "id": 305245,
+            "id": 100088,
             "media_type": "tv",
-            "release_date": "2026-11-13"
+            "release_date": "2023-01-15"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in Belgium on December 29, 2026",
+      "heading": "TOP Movies on Disney+ in Belgium on January 2, 2027",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -642,24 +438,6 @@
         },
         {
           "rank": 4,
-          "title": "Avengers: Endgame",
-          "tmdb": {
-            "id": 299534,
-            "media_type": "movie",
-            "release_date": "2019-04-24"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "The Avengers",
-          "tmdb": {
-            "id": 24428,
-            "media_type": "movie",
-            "release_date": "2012-04-25"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Frozen II",
           "tmdb": {
             "id": 330457,
@@ -668,49 +446,67 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Avengers: Infinity War",
+          "rank": 5,
+          "title": "Ratatouille",
           "tmdb": {
-            "id": 299536,
+            "id": 2062,
             "media_type": "movie",
-            "release_date": "2018-04-25"
+            "release_date": "2007-06-28"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Top Gun: Maverick",
+          "tmdb": {
+            "id": 361743,
+            "media_type": "movie",
+            "release_date": "2022-05-21"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Zootopia 2",
+          "tmdb": {
+            "id": 1084242,
+            "media_type": "movie",
+            "release_date": "2025-11-26"
           }
         },
         {
           "rank": 8,
-          "title": "The Grinch",
+          "title": "The Avengers",
           "tmdb": {
-            "id": 360920,
+            "id": 24428,
             "media_type": "movie",
-            "release_date": "2018-11-08"
+            "release_date": "2012-04-25"
           }
         },
         {
           "rank": 9,
-          "title": "Avengers: Age of Ultron",
-          "tmdb": {
-            "id": 99861,
-            "media_type": "movie",
-            "release_date": "2015-04-22"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Moana",
           "tmdb": {
             "id": 1108427,
             "media_type": "movie",
             "release_date": "2026-07-08"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Avengers: Endgame",
+          "tmdb": {
+            "id": 299534,
+            "media_type": "movie",
+            "release_date": "2019-04-24"
+          }
         }
       ]
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in Belgium on December 29, 2026",
+      "heading": "TOP TV Shows on Disney+ in Belgium on January 2, 2027",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -733,15 +529,6 @@
         },
         {
           "rank": 3,
-          "title": "Percy Jackson and the Olympians",
-          "tmdb": {
-            "id": 103540,
-            "media_type": "tv",
-            "release_date": "2023-12-19"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Bluey Compilations",
           "tmdb": {
             "id": 328337,
@@ -750,43 +537,34 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Loki",
+          "rank": 4,
+          "title": "Animal Oddballs",
           "tmdb": {
-            "id": 84958,
+            "id": 343816,
             "media_type": "tv",
-            "release_date": "2021-06-09"
+            "release_date": "2026-12-26"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Percy Jackson and the Olympians",
+          "tmdb": {
+            "id": 103540,
+            "media_type": "tv",
+            "release_date": "2023-12-19"
           }
         },
         {
           "rank": 6,
-          "title": "VisionQuest",
+          "title": "9-1-1: Nashville",
           "tmdb": {
-            "id": 213375,
+            "id": 284838,
             "media_type": "tv",
-            "release_date": "2026-10-13"
+            "release_date": "2025-10-09"
           }
         },
         {
           "rank": 7,
-          "title": "Bluey",
-          "tmdb": {
-            "id": 82728,
-            "media_type": "tv",
-            "release_date": "2018-10-01"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "The Lowdown",
-          "tmdb": {
-            "id": 273247,
-            "media_type": "tv",
-            "release_date": "2025-09-23"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Charmed",
           "tmdb": {
             "id": 1981,
@@ -795,26 +573,80 @@
           }
         },
         {
-          "rank": 10,
-          "title": "9-1-1: Nashville",
+          "rank": 8,
+          "title": "Spidey and His Amazing Friends",
           "tmdb": {
-            "id": 284838,
+            "id": 127635,
             "media_type": "tv",
-            "release_date": "2025-10-09"
+            "release_date": "2021-08-06"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Dragon Ball Super: Beerus",
+          "tmdb": {
+            "id": 312359,
+            "media_type": "tv",
+            "release_date": "2026-10-11"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "VisionQuest",
+          "tmdb": {
+            "id": 213375,
+            "media_type": "tv",
+            "release_date": "2026-10-13"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.overall",
-      "heading": "TOP Overall on Amazon Prime in Belgium on December 29, 2026",
+      "heading": "TOP Overall on Amazon Prime in Belgium on January 2, 2027",
       "category": "overall",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Protector",
+          "tmdb": {
+            "id": 1383731,
+            "media_type": "movie",
+            "release_date": "2026-02-20"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Mutiny",
+          "tmdb": {
+            "id": 1288445,
+            "media_type": "movie",
+            "release_date": "2026-08-19"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Verity",
+          "tmdb": {
+            "id": 1283515,
+            "media_type": "movie",
+            "release_date": "2026-09-30"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Beast Games",
+          "tmdb": {
+            "id": 249522,
+            "media_type": "tv",
+            "release_date": "2024-12-19"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Maxton Hall - The World Between Us",
           "tmdb": {
             "id": 250670,
@@ -823,25 +655,12 @@
           }
         },
         {
-          "rank": 2,
-          "title": "Mutiny",
-          "tmdb": {
-            "id": 1288445,
-            "media_type": "movie",
-            "release_date": "2026-08-19"
-          }
+          "rank": 6,
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
-          "rank": 3,
-          "title": "Verity",
-          "tmdb": {
-            "id": 1283515,
-            "media_type": "movie",
-            "release_date": "2026-09-30"
-          }
-        },
-        {
-          "rank": 4,
+          "rank": 7,
           "title": "The Lord of the Rings: The Rings of Power",
           "tmdb": {
             "id": 84773,
@@ -850,43 +669,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Sidelined 3: End Game",
-          "tmdb": {
-            "id": 1690098,
-            "media_type": "movie",
-            "release_date": "2026-11-26"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Beast",
-          "tmdb": {
-            "id": 1185344,
-            "media_type": "movie",
-            "release_date": "2026-10-08"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
           "rank": 8,
-          "title": "The Man with the Bag",
-          "tmdb": {
-            "id": 1137888,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
             "id": 672,
@@ -895,26 +678,44 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Beast Games",
+          "rank": 9,
+          "title": "The Man with the Bag",
           "tmdb": {
-            "id": 249522,
-            "media_type": "tv",
-            "release_date": "2024-12-19"
+            "id": 1137888,
+            "media_type": "movie",
+            "release_date": "2026-12-02"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Harry Potter and the Prisoner of Azkaban",
+          "tmdb": {
+            "id": 673,
+            "media_type": "movie",
+            "release_date": "2004-05-31"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in Belgium on December 29, 2026",
+      "heading": "TOP Movies on Amazon Prime in Belgium on January 2, 2027",
       "category": "movies",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Protector",
+          "tmdb": {
+            "id": 1383731,
+            "media_type": "movie",
+            "release_date": "2026-02-20"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Mutiny",
           "tmdb": {
             "id": 1288445,
@@ -923,7 +724,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "Verity",
           "tmdb": {
             "id": 1283515,
@@ -932,43 +733,12 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Sidelined 3: End Game",
-          "tmdb": {
-            "id": 1690098,
-            "media_type": "movie",
-            "release_date": "2026-11-26"
-          }
-        },
-        {
           "rank": 4,
-          "title": "The Beast",
-          "tmdb": {
-            "id": 1185344,
-            "media_type": "movie",
-            "release_date": "2026-10-08"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 5,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Man with the Bag",
-          "tmdb": {
-            "id": 1137888,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
             "id": 672,
@@ -977,12 +747,30 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 6,
           "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
             "id": 673,
             "media_type": "movie",
             "release_date": "2004-05-31"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Beast",
+          "tmdb": {
+            "id": 1185344,
+            "media_type": "movie",
+            "release_date": "2026-10-08"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Man with the Bag",
+          "tmdb": {
+            "id": 1137888,
+            "media_type": "movie",
+            "release_date": "2026-12-02"
           }
         },
         {
@@ -1007,10 +795,10 @@
     },
     {
       "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in Belgium on December 29, 2026",
+      "heading": "TOP TV Shows on Amazon Prime in Belgium on January 2, 2027",
       "category": "tv shows",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1024,20 +812,20 @@
         },
         {
           "rank": 2,
-          "title": "The Lord of the Rings: The Rings of Power",
-          "tmdb": {
-            "id": 84773,
-            "media_type": "tv",
-            "release_date": "2022-09-01"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Beast Games",
           "tmdb": {
             "id": 249522,
             "media_type": "tv",
             "release_date": "2024-12-19"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "The Lord of the Rings: The Rings of Power",
+          "tmdb": {
+            "id": 84773,
+            "media_type": "tv",
+            "release_date": "2022-09-01"
           }
         },
         {
@@ -1051,11 +839,11 @@
         },
         {
           "rank": 5,
-          "title": "Beauty and the Geek",
+          "title": "Campus Drivers",
           "tmdb": {
-            "id": 743,
+            "id": 303044,
             "media_type": "tv",
-            "release_date": "2005-06-01"
+            "release_date": "2026-11-06"
           }
         },
         {
@@ -1069,24 +857,15 @@
         },
         {
           "rank": 7,
-          "title": "Campus Drivers",
+          "title": "Esref Tek",
           "tmdb": {
-            "id": 303044,
+            "id": 337372,
             "media_type": "tv",
-            "release_date": "2026-11-06"
+            "release_date": "2026-12-15"
           }
         },
         {
           "rank": 8,
-          "title": "Sacred Jewel",
-          "tmdb": {
-            "id": 258862,
-            "media_type": "tv",
-            "release_date": "2026-12-05"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Reacher",
           "tmdb": {
             "id": 108978,
@@ -1095,35 +874,35 @@
           }
         },
         {
-          "rank": 10,
-          "title": "The Summer I Turned Pretty",
+          "rank": 9,
+          "title": "Sterling Point",
           "tmdb": {
-            "id": 194766,
+            "id": 283297,
             "media_type": "tv",
-            "release_date": "2022-06-16"
+            "release_date": "2026-08-05"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Beauty and the Geek",
+          "tmdb": {
+            "id": 743,
+            "media_type": "tv",
+            "release_date": "2005-06-01"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Belgium on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Belgium on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Way of the Warrior Kid",
-          "tmdb": {
-            "id": 1280115,
-            "media_type": "movie",
-            "release_date": "2026-11-24"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Mayday",
           "tmdb": {
             "id": 1137844,
@@ -1132,7 +911,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 2,
           "title": "F1",
           "tmdb": {
             "id": 911430,
@@ -1141,7 +920,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Fountain of Youth",
           "tmdb": {
             "id": 1098006,
@@ -1150,25 +929,16 @@
           }
         },
         {
+          "rank": 4,
+          "title": "Way of the Warrior Kid",
+          "tmdb": {
+            "id": 1280115,
+            "media_type": "movie",
+            "release_date": "2026-11-24"
+          }
+        },
+        {
           "rank": 5,
-          "title": "The Gorge",
-          "tmdb": {
-            "id": 950396,
-            "media_type": "movie",
-            "release_date": "2025-02-13"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Spirited",
-          "tmdb": {
-            "id": 632856,
-            "media_type": "movie",
-            "release_date": "2022-11-10"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Tenzing",
           "tmdb": {
             "id": 1288069,
@@ -1177,16 +947,7 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Matchbox the Movie",
-          "tmdb": {
-            "id": 1148365,
-            "media_type": "movie",
-            "release_date": "2026-10-05"
-          }
-        },
-        {
-          "rank": 9,
+          "rank": 6,
           "title": "Wolfs",
           "tmdb": {
             "id": 877817,
@@ -1195,22 +956,49 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 7,
+          "title": "The Gorge",
+          "tmdb": {
+            "id": 950396,
+            "media_type": "movie",
+            "release_date": "2025-02-13"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Sunshine",
           "tmdb": {
             "id": 1272,
             "media_type": "movie",
             "release_date": "2007-04-05"
           }
+        },
+        {
+          "rank": 9,
+          "title": "Matchbox the Movie",
+          "tmdb": {
+            "id": 1148365,
+            "media_type": "movie",
+            "release_date": "2026-10-05"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Napoleon",
+          "tmdb": {
+            "id": 753342,
+            "media_type": "movie",
+            "release_date": "2023-11-22"
+          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Belgium on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Belgium on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1224,24 +1012,6 @@
         },
         {
           "rank": 2,
-          "title": "12 12 12",
-          "tmdb": {
-            "id": 254630,
-            "media_type": "tv",
-            "release_date": "2026-11-12"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Slow Horses",
-          "tmdb": {
-            "id": 95480,
-            "media_type": "tv",
-            "release_date": "2022-04-01"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Stick",
           "tmdb": {
             "id": 248830,
@@ -1250,21 +1020,39 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Timberlake",
-          "tmdb": {
-            "id": 343253,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 6,
+          "rank": 3,
           "title": "Bad Monkey",
           "tmdb": {
             "id": 130853,
             "media_type": "tv",
             "release_date": "2024-08-13"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "12 12 12",
+          "tmdb": {
+            "id": 254630,
+            "media_type": "tv",
+            "release_date": "2026-11-12"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Slow Horses",
+          "tmdb": {
+            "id": 95480,
+            "media_type": "tv",
+            "release_date": "2022-04-01"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Timberlake",
+          "tmdb": {
+            "id": 343253,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
           }
         },
         {
@@ -1307,23 +1095,14 @@
     },
     {
       "catalog_id": "amazon.movies",
-      "heading": "TOP Movies on Amazon in Belgium on December 29, 2026",
+      "heading": "TOP Movies on Amazon in Belgium on January 2, 2027",
       "category": "movies",
       "platform": "Amazon",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 2,
           "title": "The Odyssey",
           "tmdb": {
             "id": 1368337,
@@ -1332,7 +1111,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 2,
           "title": "Heart of the Beast",
           "tmdb": {
             "id": 1263337,
@@ -1341,34 +1120,7 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Ghost Soldier",
-          "tmdb": {
-            "id": 1562642,
-            "media_type": "movie",
-            "release_date": "2026-11-04"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Home Alone 2: Lost in New York",
-          "tmdb": {
-            "id": 772,
-            "media_type": "movie",
-            "release_date": "1992-11-15"
-          }
-        },
-        {
-          "rank": 7,
+          "rank": 3,
           "title": "Home Alone",
           "tmdb": {
             "id": 771,
@@ -1377,12 +1129,48 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Jumanji: The Next Level",
+          "rank": 4,
+          "title": "Ghost Soldier",
           "tmdb": {
-            "id": 512200,
+            "id": 1562642,
             "media_type": "movie",
-            "release_date": "2019-12-04"
+            "release_date": "2026-11-04"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Home Alone 2: Lost in New York",
+          "tmdb": {
+            "id": 772,
+            "media_type": "movie",
+            "release_date": "1992-11-15"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Ebenezer",
+          "tmdb": {
+            "id": 1567605,
+            "media_type": "movie",
+            "release_date": "2026-11-11"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Dune",
+          "tmdb": {
+            "id": 438631,
+            "media_type": "movie",
+            "release_date": "2021-09-15"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Dune: Part Two",
+          "tmdb": {
+            "id": 693134,
+            "media_type": "movie",
+            "release_date": "2024-02-27"
           }
         },
         {
@@ -1396,21 +1184,21 @@
         },
         {
           "rank": 10,
-          "title": "Backrooms",
+          "title": "PAW Patrol: The Dino Movie",
           "tmdb": {
-            "id": 1083381,
+            "id": 1185806,
             "media_type": "movie",
-            "release_date": "2026-05-27"
+            "release_date": "2026-07-23"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Belgium on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Belgium on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1424,20 +1212,20 @@
         },
         {
           "rank": 2,
-          "title": "Dune: Part Two",
+          "title": "The Invite",
           "tmdb": {
-            "id": 693134,
+            "id": 950028,
             "media_type": "movie",
-            "release_date": "2024-02-27"
+            "release_date": "2026-06-25"
           }
         },
         {
           "rank": 3,
-          "title": "Ghost Soldier",
+          "title": "Heart of the Beast",
           "tmdb": {
-            "id": 1562642,
+            "id": 1263337,
             "media_type": "movie",
-            "release_date": "2026-11-04"
+            "release_date": "2026-09-23"
           }
         },
         {
@@ -1451,20 +1239,20 @@
         },
         {
           "rank": 5,
-          "title": "Heart of the Beast",
+          "title": "Ghost Soldier",
           "tmdb": {
-            "id": 1263337,
+            "id": 1562642,
             "media_type": "movie",
-            "release_date": "2026-09-23"
+            "release_date": "2026-11-04"
           }
         },
         {
           "rank": 6,
-          "title": "Dune",
+          "title": "Dune: Part Two",
           "tmdb": {
-            "id": 438631,
+            "id": 693134,
             "media_type": "movie",
-            "release_date": "2021-09-15"
+            "release_date": "2024-02-27"
           }
         },
         {
@@ -1487,30 +1275,30 @@
         },
         {
           "rank": 9,
-          "title": "Dune: Part Two",
+          "title": "Juste une illusion",
           "tmdb": {
-            "id": 693134,
+            "id": 1404684,
             "media_type": "movie",
-            "release_date": "2024-02-27"
+            "release_date": "2026-04-15"
           }
         },
         {
           "rank": 10,
-          "title": "The Hunger Games: Sunrise on the Reaping",
+          "title": "Dune",
           "tmdb": {
-            "id": 1300968,
+            "id": 438631,
             "media_type": "movie",
-            "release_date": "2026-11-18"
+            "release_date": "2021-09-15"
           }
         }
       ]
     },
     {
       "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in Belgium on December 29, 2026",
+      "heading": "TOP Movies on Google in Belgium on January 2, 2027",
       "category": "movies",
       "platform": "Google",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1524,15 +1312,6 @@
         },
         {
           "rank": 2,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Home Alone",
           "tmdb": {
             "id": 771,
@@ -1541,16 +1320,34 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Dune",
+          "rank": 3,
+          "title": "Dune: Part Two",
           "tmdb": {
-            "id": 438631,
+            "id": 693134,
             "media_type": "movie",
-            "release_date": "2021-09-15"
+            "release_date": "2024-02-27"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Tombé du ciel",
+          "tmdb": {
+            "id": 1564831,
+            "media_type": "movie",
+            "release_date": "2026-08-12"
           }
         },
         {
           "rank": 5,
+          "title": "Heart of the Beast",
+          "tmdb": {
+            "id": 1263337,
+            "media_type": "movie",
+            "release_date": "2026-09-23"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Ghost Soldier",
           "tmdb": {
             "id": 1562642,
@@ -1559,16 +1356,16 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Heart of the Beast",
+          "rank": 7,
+          "title": "Ebenezer",
           "tmdb": {
-            "id": 1263337,
+            "id": 1567605,
             "media_type": "movie",
-            "release_date": "2026-09-23"
+            "release_date": "2026-11-11"
           }
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "Street Fighter",
           "tmdb": {
             "id": 1153576,
@@ -1577,44 +1374,44 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
+          "title": "Dune",
+          "tmdb": {
+            "id": 438631,
+            "media_type": "movie",
+            "release_date": "2021-09-15"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Home Alone 2: Lost in New York",
           "tmdb": {
             "id": 772,
             "media_type": "movie",
             "release_date": "1992-11-15"
           }
-        },
-        {
-          "rank": 9,
-          "title": "Resident Evil",
-          "tmdb": {
-            "id": 1423191,
-            "media_type": "movie",
-            "release_date": "2026-09-16"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
-          "tmdb": {
-            "id": 695721,
-            "media_type": "movie",
-            "release_date": "2023-11-15"
-          }
         }
       ]
     },
     {
       "catalog_id": "rakuten-tv.movies",
-      "heading": "TOP Movies on Rakuten TV in Belgium on December 29, 2026",
+      "heading": "TOP Movies on Rakuten TV in Belgium on January 2, 2027",
       "category": "movies",
       "platform": "Rakuten TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Shelter",
+          "tmdb": {
+            "id": 1290821,
+            "media_type": "movie",
+            "release_date": "2026-01-28"
+          }
+        },
+        {
+          "rank": 2,
           "title": "The Invite",
           "tmdb": {
             "id": 950028,
@@ -1623,7 +1420,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "The Odyssey",
           "tmdb": {
             "id": 1368337,
@@ -1632,21 +1429,12 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "Heart of the Beast",
           "tmdb": {
             "id": 1263337,
             "media_type": "movie",
             "release_date": "2026-09-23"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Verity",
-          "tmdb": {
-            "id": 1283515,
-            "media_type": "movie",
-            "release_date": "2026-09-30"
           }
         },
         {
@@ -1660,33 +1448,6 @@
         },
         {
           "rank": 6,
-          "title": "Resident Evil",
-          "tmdb": {
-            "id": 1423191,
-            "media_type": "movie",
-            "release_date": "2026-09-16"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Street Fighter",
-          "tmdb": {
-            "id": 1153576,
-            "media_type": "movie",
-            "release_date": "2026-10-13"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Avatar Aang: The Last Airbender",
-          "tmdb": {
-            "id": 980431,
-            "media_type": "movie",
-            "release_date": "2026-07-24"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Whistle",
           "tmdb": {
             "id": 1193501,
@@ -1695,35 +1456,53 @@
           }
         },
         {
-          "rank": 10,
-          "title": "The Dog Stars",
+          "rank": 7,
+          "title": "De Gaulle: Liberté",
           "tmdb": {
-            "id": 1384216,
+            "id": 1165369,
             "media_type": "movie",
-            "release_date": "2026-08-26"
+            "release_date": "2026-06-26"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Resident Evil",
+          "tmdb": {
+            "id": 1423191,
+            "media_type": "movie",
+            "release_date": "2026-09-16"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Clayface",
+          "tmdb": {
+            "id": 1400940,
+            "media_type": "movie",
+            "release_date": "2026-10-19"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Avatar Aang: The Last Airbender",
+          "tmdb": {
+            "id": 980431,
+            "media_type": "movie",
+            "release_date": "2026-07-24"
           }
         }
       ]
     },
     {
       "catalog_id": "streamz.movies",
-      "heading": "TOP Movies on Streamz in Belgium on December 29, 2026",
+      "heading": "TOP Movies on Streamz in Belgium on January 2, 2027",
       "category": "movies",
       "platform": "Streamz",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Jurassic World Rebirth",
-          "tmdb": {
-            "id": 1234821,
-            "media_type": "movie",
-            "release_date": "2025-06-23"
-          }
-        },
-        {
-          "rank": 2,
           "title": "How to Make a Killing",
           "tmdb": {
             "id": 467905,
@@ -1732,7 +1511,25 @@
           }
         },
         {
+          "rank": 2,
+          "title": "Jurassic World Rebirth",
+          "tmdb": {
+            "id": 1234821,
+            "media_type": "movie",
+            "release_date": "2025-06-23"
+          }
+        },
+        {
           "rank": 3,
+          "title": "The Housemaid",
+          "tmdb": {
+            "id": 1368166,
+            "media_type": "movie",
+            "release_date": "2025-12-18"
+          }
+        },
+        {
+          "rank": 4,
           "title": "The Big Trip 3: Race Around the World",
           "tmdb": {
             "id": 1239870,
@@ -1741,21 +1538,12 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "Clean",
           "tmdb": {
-            "id": 689700,
+            "id": 39851,
             "media_type": "movie",
-            "release_date": "2022-01-28"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "The Housemaid",
-          "tmdb": {
-            "id": 1368166,
-            "media_type": "movie",
-            "release_date": "2025-12-18"
+            "release_date": "2004-09-01"
           }
         },
         {
@@ -1787,43 +1575,34 @@
         },
         {
           "rank": 9,
-          "title": "Saving Private Ryan",
-          "tmdb": {
-            "id": 857,
-            "media_type": "movie",
-            "release_date": "1998-07-24"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Serena",
           "tmdb": {
             "id": 164251,
             "media_type": "movie",
             "release_date": "2014-10-12"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Saving Private Ryan",
+          "tmdb": {
+            "id": 857,
+            "media_type": "movie",
+            "release_date": "1998-07-24"
+          }
         }
       ]
     },
     {
       "catalog_id": "streamz.series",
-      "heading": "TOP TV Shows on Streamz in Belgium on December 29, 2026",
+      "heading": "TOP TV Shows on Streamz in Belgium on January 2, 2027",
       "category": "tv shows",
       "platform": "Streamz",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Omerta",
-          "tmdb": {
-            "id": 323031,
-            "media_type": "tv",
-            "release_date": "2026-11-12"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Kassa Kassa",
           "tmdb": {
             "id": 279278,
@@ -1832,16 +1611,30 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Zoon van een Moordenaar",
+          "rank": 2,
+          "title": "Omerta",
           "tmdb": {
-            "id": 286206,
+            "id": 323031,
             "media_type": "tv",
-            "release_date": "2026-12-15"
+            "release_date": "2026-11-12"
           }
         },
         {
+          "rank": 3,
+          "title": "Follow Running Scripted Onopgelost Campus Antwerpen",
+          "tmdb": null
+        },
+        {
           "rank": 4,
+          "title": "Dutchie Shore",
+          "tmdb": {
+            "id": 318221,
+            "media_type": "tv",
+            "release_date": "2026-12-27"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Missie Verhulst",
           "tmdb": {
             "id": 339596,
@@ -1850,7 +1643,16 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
+          "title": "Zoon van een Moordenaar",
+          "tmdb": {
+            "id": 286206,
+            "media_type": "tv",
+            "release_date": "2026-12-15"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Single Bells",
           "tmdb": {
             "id": 261931,
@@ -1859,34 +1661,7 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Frisco King",
-          "tmdb": {
-            "id": 296244,
-            "media_type": "tv",
-            "release_date": "2026-12-18"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Chasing Beauty",
-          "tmdb": {
-            "id": 206926,
-            "media_type": "tv",
-            "release_date": "2022-08-12"
-          }
-        },
-        {
           "rank": 8,
-          "title": "Unsolved",
-          "tmdb": {
-            "id": 273148,
-            "media_type": "tv",
-            "release_date": "2024-12-13"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Spuiten en Slikken",
           "tmdb": {
             "id": 8997,
@@ -1895,12 +1670,21 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Tulsa King",
+          "rank": 9,
+          "title": "Chasing Beauty",
           "tmdb": {
-            "id": 153312,
+            "id": 206926,
             "media_type": "tv",
-            "release_date": "2022-11-13"
+            "release_date": "2022-08-12"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Breendonk",
+          "tmdb": {
+            "id": 254969,
+            "media_type": "tv",
+            "release_date": "2026-10-22"
           }
         }
       ]

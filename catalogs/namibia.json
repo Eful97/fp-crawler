@@ -1,16 +1,16 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/namibia/",
-  "page_title": "TOP 10 on Streaming in Namibia on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Namibia on January 2, 2027",
   "region": "namibia",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:02:49.080378+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:24:18.586693+00:00",
   "charts": [
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Namibia on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Namibia on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -24,15 +24,24 @@
         },
         {
           "rank": 2,
-          "title": "Mayday",
+          "title": "Fountain of Youth",
           "tmdb": {
-            "id": 1137844,
+            "id": 1098006,
             "media_type": "movie",
-            "release_date": "2026-09-03"
+            "release_date": "2025-05-19"
           }
         },
         {
           "rank": 3,
+          "title": "Catch Me If You Can",
+          "tmdb": {
+            "id": 640,
+            "media_type": "movie",
+            "release_date": "2002-12-16"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Matchbox the Movie",
           "tmdb": {
             "id": 1148365,
@@ -41,16 +50,25 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Ghosted",
+          "rank": 5,
+          "title": "Highest 2 Lowest",
           "tmdb": {
-            "id": 868759,
+            "id": 1242434,
             "media_type": "movie",
-            "release_date": "2023-04-18"
+            "release_date": "2025-08-14"
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
+          "title": "The Family Plan 2",
+          "tmdb": {
+            "id": 1363123,
+            "media_type": "movie",
+            "release_date": "2025-11-11"
+          }
+        },
+        {
+          "rank": 7,
           "title": "The Instigators",
           "tmdb": {
             "id": 1059064,
@@ -59,30 +77,12 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 8,
           "title": "Luck",
           "tmdb": {
             "id": 585511,
             "media_type": "movie",
             "release_date": "2022-08-05"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "F1",
-          "tmdb": {
-            "id": 911430,
-            "media_type": "movie",
-            "release_date": "2025-06-25"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Fountain of Youth",
-          "tmdb": {
-            "id": 1098006,
-            "media_type": "movie",
-            "release_date": "2025-05-19"
           }
         },
         {
@@ -96,21 +96,21 @@
         },
         {
           "rank": 10,
-          "title": "The Family Plan",
+          "title": "F1",
           "tmdb": {
-            "id": 1029575,
+            "id": 911430,
             "media_type": "movie",
-            "release_date": "2023-12-14"
+            "release_date": "2025-06-25"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Namibia on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Namibia on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -124,15 +124,6 @@
         },
         {
           "rank": 2,
-          "title": "Nocturne",
-          "tmdb": {
-            "id": 292741,
-            "media_type": "tv",
-            "release_date": "2026-10-29"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Bad Monkey",
           "tmdb": {
             "id": 130853,
@@ -141,16 +132,16 @@
           }
         },
         {
-          "rank": 4,
-          "title": "See",
+          "rank": 3,
+          "title": "Nocturne",
           "tmdb": {
-            "id": 80752,
+            "id": 292741,
             "media_type": "tv",
-            "release_date": "2019-11-01"
+            "release_date": "2026-10-29"
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Stick",
           "tmdb": {
             "id": 248830,
@@ -159,25 +150,16 @@
           }
         },
         {
+          "rank": 5,
+          "title": "See",
+          "tmdb": {
+            "id": 80752,
+            "media_type": "tv",
+            "release_date": "2019-11-01"
+          }
+        },
+        {
           "rank": 6,
-          "title": "Timberlake",
-          "tmdb": {
-            "id": 343253,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Ted Lasso",
-          "tmdb": {
-            "id": 97546,
-            "media_type": "tv",
-            "release_date": "2020-08-14"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Silo",
           "tmdb": {
             "id": 125988,
@@ -186,35 +168,62 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Monarch: Legacy of Monsters",
+          "rank": 7,
+          "title": "Timberlake",
           "tmdb": {
-            "id": 202411,
+            "id": 343253,
             "media_type": "tv",
-            "release_date": "2023-11-16"
+            "release_date": "2026-12-10"
           }
         },
         {
-          "rank": 10,
+          "rank": 8,
           "title": "Slow Horses",
           "tmdb": {
             "id": 95480,
             "media_type": "tv",
             "release_date": "2022-04-01"
           }
+        },
+        {
+          "rank": 9,
+          "title": "Ted Lasso",
+          "tmdb": {
+            "id": 97546,
+            "media_type": "tv",
+            "release_date": "2020-08-14"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Your Friends & Neighbors",
+          "tmdb": {
+            "id": 241609,
+            "media_type": "tv",
+            "release_date": "2025-04-10"
+          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Namibia on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Namibia on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Runner",
+          "tmdb": {
+            "id": 1377237,
+            "media_type": "movie",
+            "release_date": "2026-09-07"
+          }
+        },
+        {
+          "rank": 2,
           "title": "The Odyssey",
           "tmdb": {
             "id": 1368337,
@@ -223,94 +232,85 @@
           }
         },
         {
-          "rank": 2,
-          "title": "The End of Oak Street",
-          "tmdb": {
-            "id": 1101383,
-            "media_type": "movie",
-            "release_date": "2026-08-12"
-          }
-        },
-        {
           "rank": 3,
-          "title": "Madagascar: Escape 2 Africa",
+          "title": "Street Fighter",
           "tmdb": {
-            "id": 10527,
+            "id": 1153576,
             "media_type": "movie",
-            "release_date": "2008-10-30"
+            "release_date": "2026-10-13"
           }
         },
         {
           "rank": 4,
-          "title": "Madagascar 3: Europe's Most Wanted",
+          "title": "Harry Potter and the Deathly Hallows: Part 1",
           "tmdb": {
-            "id": 80321,
+            "id": 12444,
             "media_type": "movie",
-            "release_date": "2012-06-06"
+            "release_date": "2010-11-17"
           }
         },
         {
           "rank": 5,
-          "title": "The Bourne Identity",
+          "title": "Heart of the Beast",
           "tmdb": {
-            "id": 2501,
+            "id": 1263337,
             "media_type": "movie",
-            "release_date": "2002-06-14"
+            "release_date": "2026-09-23"
           }
         },
         {
           "rank": 6,
-          "title": "Jumanji: The Next Level",
+          "title": "David",
           "tmdb": {
-            "id": 512200,
+            "id": 1167307,
             "media_type": "movie",
-            "release_date": "2019-12-04"
+            "release_date": "2025-12-14"
           }
         },
         {
           "rank": 7,
-          "title": "Resident Evil",
+          "title": "Superman",
           "tmdb": {
-            "id": 1423191,
+            "id": 1061474,
             "media_type": "movie",
-            "release_date": "2026-09-16"
+            "release_date": "2025-07-09"
           }
         },
         {
           "rank": 8,
-          "title": "Predator: Badlands",
+          "title": "Harry Potter and the Deathly Hallows: Part 2",
           "tmdb": {
-            "id": 1242898,
+            "id": 12445,
             "media_type": "movie",
-            "release_date": "2025-11-05"
+            "release_date": "2011-07-12"
           }
         },
         {
           "rank": 9,
-          "title": "Gone Girl",
+          "title": "Cast Away",
           "tmdb": {
-            "id": 210577,
+            "id": 8358,
             "media_type": "movie",
-            "release_date": "2014-10-01"
+            "release_date": "2000-12-22"
           }
         },
         {
           "rank": 10,
-          "title": "Overlord",
+          "title": "Pride & Prejudice",
           "tmdb": {
-            "id": 438799,
+            "id": 43818,
             "media_type": "movie",
-            "release_date": "2018-11-01"
+            "release_date": "1940-07-26"
           }
         }
       ]
     },
     {
       "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in Namibia on December 29, 2026",
+      "heading": "TOP Movies on Google in Namibia on January 2, 2027",
       "category": "movies",
       "platform": "Google",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -342,6 +342,15 @@
         },
         {
           "rank": 4,
+          "title": "Ebenezer",
+          "tmdb": {
+            "id": 1567605,
+            "media_type": "movie",
+            "release_date": "2026-11-11"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Heart of the Beast",
           "tmdb": {
             "id": 1263337,
@@ -350,7 +359,16 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
+          "title": "Resident Evil",
+          "tmdb": {
+            "id": 1423191,
+            "media_type": "movie",
+            "release_date": "2026-09-16"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Other Mommy",
           "tmdb": {
             "id": 1400837,
@@ -359,7 +377,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 8,
           "title": "Obsession",
           "tmdb": {
             "id": 1339713,
@@ -368,16 +386,7 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Mutiny",
-          "tmdb": {
-            "id": 1288445,
-            "media_type": "movie",
-            "release_date": "2026-08-19"
-          }
-        },
-        {
-          "rank": 8,
+          "rank": 9,
           "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
           "tmdb": {
             "id": 695721,
@@ -386,21 +395,12 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Runner",
-          "tmdb": {
-            "id": 1377237,
-            "media_type": "movie",
-            "release_date": "2026-09-07"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Backrooms",
+          "title": "Mutiny",
           "tmdb": {
-            "id": 1083381,
+            "id": 1288445,
             "media_type": "movie",
-            "release_date": "2026-05-27"
+            "release_date": "2026-08-19"
           }
         }
       ]

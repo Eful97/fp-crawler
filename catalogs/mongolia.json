@@ -1,20 +1,29 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/mongolia/",
-  "page_title": "TOP 10 on Streaming in Mongolia on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Mongolia on January 2, 2027",
   "region": "mongolia",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:02:24.687953+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:24:10.520923+00:00",
   "charts": [
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Mongolia on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Mongolia on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Catch Me If You Can",
+          "tmdb": {
+            "id": 640,
+            "media_type": "movie",
+            "release_date": "2002-12-16"
+          }
+        },
+        {
+          "rank": 2,
           "title": "F1",
           "tmdb": {
             "id": 911430,
@@ -23,48 +32,39 @@
           }
         },
         {
-          "rank": 2,
-          "title": "Spider-Man: Far from Home",
-          "tmdb": {
-            "id": 429617,
-            "media_type": "movie",
-            "release_date": "2019-06-28"
-          }
-        },
-        {
           "rank": 3,
-          "title": "A Charlie Brown Christmas",
-          "tmdb": {
-            "id": 13187,
-            "media_type": "movie",
-            "release_date": "1965-12-09"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Luck",
-          "tmdb": {
-            "id": 585511,
-            "media_type": "movie",
-            "release_date": "2022-08-05"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Snoopy Presents: 12 Days of Snoopy",
-          "tmdb": {
-            "id": 1780407,
-            "media_type": "movie",
-            "release_date": "2026-11-12"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Tenzing",
           "tmdb": {
             "id": 1288069,
             "media_type": "movie",
             "release_date": "2026-10-09"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Fountain of Youth",
+          "tmdb": {
+            "id": 1098006,
+            "media_type": "movie",
+            "release_date": "2025-05-19"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Ready Player One",
+          "tmdb": {
+            "id": 333339,
+            "media_type": "movie",
+            "release_date": "2018-03-28"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "A Charlie Brown Christmas",
+          "tmdb": {
+            "id": 13187,
+            "media_type": "movie",
+            "release_date": "1965-12-09"
           }
         },
         {
@@ -78,61 +78,43 @@
         },
         {
           "rank": 8,
+          "title": "Mamma Mia!",
+          "tmdb": {
+            "id": 11631,
+            "media_type": "movie",
+            "release_date": "2008-07-03"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Luck",
+          "tmdb": {
+            "id": 585511,
+            "media_type": "movie",
+            "release_date": "2022-08-05"
+          }
+        },
+        {
+          "rank": 10,
           "title": "The Gorge",
           "tmdb": {
             "id": 950396,
             "media_type": "movie",
             "release_date": "2025-02-13"
           }
-        },
-        {
-          "rank": 9,
-          "title": "Mayday",
-          "tmdb": {
-            "id": 1137844,
-            "media_type": "movie",
-            "release_date": "2026-09-03"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Men in Black",
-          "tmdb": {
-            "id": 607,
-            "media_type": "movie",
-            "release_date": "1997-07-02"
-          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Mongolia on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Mongolia on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "12 12 12",
-          "tmdb": {
-            "id": 254630,
-            "media_type": "tv",
-            "release_date": "2026-11-12"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Ted Lasso",
-          "tmdb": {
-            "id": 97546,
-            "media_type": "tv",
-            "release_date": "2020-08-14"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Silo",
           "tmdb": {
             "id": 125988,
@@ -141,7 +123,16 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 2,
+          "title": "12 12 12",
+          "tmdb": {
+            "id": 254630,
+            "media_type": "tv",
+            "release_date": "2026-11-12"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Timberlake",
           "tmdb": {
             "id": 343253,
@@ -150,12 +141,21 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Monarch: Legacy of Monsters",
+          "rank": 4,
+          "title": "Nocturne",
           "tmdb": {
-            "id": 202411,
+            "id": 292741,
             "media_type": "tv",
-            "release_date": "2023-11-16"
+            "release_date": "2026-10-29"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Pachinko",
+          "tmdb": {
+            "id": 110382,
+            "media_type": "tv",
+            "release_date": "2022-03-24"
           }
         },
         {
@@ -169,61 +169,70 @@
         },
         {
           "rank": 7,
-          "title": "Stick",
-          "tmdb": {
-            "id": 248830,
-            "media_type": "tv",
-            "release_date": "2025-06-03"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Pachinko",
-          "tmdb": {
-            "id": 110382,
-            "media_type": "tv",
-            "release_date": "2022-03-24"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Nocturne",
-          "tmdb": {
-            "id": 292741,
-            "media_type": "tv",
-            "release_date": "2026-10-29"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Severance",
           "tmdb": {
             "id": 95396,
             "media_type": "tv",
             "release_date": "2022-02-17"
           }
+        },
+        {
+          "rank": 8,
+          "title": "Ted Lasso",
+          "tmdb": {
+            "id": 97546,
+            "media_type": "tv",
+            "release_date": "2020-08-14"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Monarch: Legacy of Monsters",
+          "tmdb": {
+            "id": 202411,
+            "media_type": "tv",
+            "release_date": "2023-11-16"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Stick",
+          "tmdb": {
+            "id": 248830,
+            "media_type": "tv",
+            "release_date": "2025-06-03"
+          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Mongolia on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Mongolia on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Verity",
+          "title": "Project Hail Mary",
           "tmdb": {
-            "id": 1283515,
+            "id": 687163,
             "media_type": "movie",
-            "release_date": "2026-09-30"
+            "release_date": "2026-03-15"
           }
         },
         {
           "rank": 2,
+          "title": "Life Is Beautiful",
+          "tmdb": {
+            "id": 637,
+            "media_type": "movie",
+            "release_date": "1997-12-20"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Dune: Part Two",
           "tmdb": {
             "id": 693134,
@@ -232,16 +241,52 @@
           }
         },
         {
-          "rank": 3,
-          "title": "The Odyssey",
+          "rank": 4,
+          "title": "Home Alone",
           "tmdb": {
-            "id": 1368337,
+            "id": 771,
             "media_type": "movie",
-            "release_date": "2026-07-15"
+            "release_date": "1990-11-16"
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
+          "title": "The Mandalorian and Grogu",
+          "tmdb": {
+            "id": 1228710,
+            "media_type": "movie",
+            "release_date": "2026-05-20"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "47 Ronin",
+          "tmdb": {
+            "id": 64686,
+            "media_type": "movie",
+            "release_date": "2013-12-06"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Super Mario Galaxy Movie",
+          "tmdb": {
+            "id": 1226863,
+            "media_type": "movie",
+            "release_date": "2026-04-01"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Spider-Man: No Way Home",
+          "tmdb": {
+            "id": 634649,
+            "media_type": "movie",
+            "release_date": "2021-12-15"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Thunderbolts*",
           "tmdb": {
             "id": 986056,
@@ -250,58 +295,9 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Top Gun: Maverick",
-          "tmdb": {
-            "id": 361743,
-            "media_type": "movie",
-            "release_date": "2022-05-21"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Dark Knight",
-          "tmdb": {
-            "id": 155,
-            "media_type": "movie",
-            "release_date": "2008-07-16"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Big Hero 6",
-          "tmdb": {
-            "id": 177572,
-            "media_type": "movie",
-            "release_date": "2014-10-24"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Liar Liar",
-          "tmdb": {
-            "id": 1624,
-            "media_type": "movie",
-            "release_date": "1997-03-21"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Love Actually",
-          "tmdb": {
-            "id": 508,
-            "media_type": "movie",
-            "release_date": "2003-09-07"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Avengers: Endgame",
-          "tmdb": {
-            "id": 299534,
-            "media_type": "movie",
-            "release_date": "2019-04-24"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         }
       ]
     }

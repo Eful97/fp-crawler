@@ -1,16 +1,16 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/india/",
-  "page_title": "TOP 10 on Streaming in India on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in India on January 2, 2027",
   "region": "india",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T21:59:56.694132+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:23:22.009318+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in India on December 29, 2026",
+      "heading": "TOP Movies on Netflix in India on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -24,6 +24,15 @@
         },
         {
           "rank": 2,
+          "title": "Alias Rukmini",
+          "tmdb": {
+            "id": 1713050,
+            "media_type": "movie",
+            "release_date": "2026-12-03"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Hail Mary",
           "tmdb": {
             "id": 1704200,
@@ -32,43 +41,7 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Cosmic Samson",
-          "tmdb": {
-            "id": 1179380,
-            "media_type": "movie",
-            "release_date": "2026-11-27"
-          }
-        },
-        {
           "rank": 4,
-          "title": "Udta Teer",
-          "tmdb": {
-            "id": 1375156,
-            "media_type": "movie",
-            "release_date": "2026-10-23"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Adhure Hum Adhure Tum",
-          "tmdb": {
-            "id": 1395907,
-            "media_type": "movie",
-            "release_date": "2026-12-24"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "O.M: Operation Mole",
-          "tmdb": {
-            "id": 1384528,
-            "media_type": "movie",
-            "release_date": "2026-11-19"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Nakhrewaalii",
           "tmdb": {
             "id": 1202167,
@@ -77,12 +50,39 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Chor Nikal Ke Bhaga 2",
+          "rank": 5,
+          "title": "Udta Teer",
           "tmdb": {
-            "id": 1417487,
+            "id": 1375156,
             "media_type": "movie",
-            "release_date": "2026-12-16"
+            "release_date": "2026-10-23"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Cosmic Samson",
+          "tmdb": {
+            "id": 1179380,
+            "media_type": "movie",
+            "release_date": "2026-11-27"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "O.M: Operation Mole",
+          "tmdb": {
+            "id": 1384528,
+            "media_type": "movie",
+            "release_date": "2026-11-19"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "One Last Shot",
+          "tmdb": {
+            "id": 1607127,
+            "media_type": "movie",
+            "release_date": "2026-09-22"
           }
         },
         {
@@ -96,21 +96,21 @@
         },
         {
           "rank": 10,
-          "title": "Pehla Pyaar Doosri Baar",
+          "title": "Chor Nikal Ke Bhaga 2",
           "tmdb": {
-            "id": 1772549,
+            "id": 1417487,
             "media_type": "movie",
-            "release_date": "2026-10-23"
+            "release_date": "2026-12-16"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in India on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in India on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -142,20 +142,20 @@
         },
         {
           "rank": 4,
-          "title": "The Great Indian Kapil Show",
-          "tmdb": {
-            "id": 247769,
-            "media_type": "tv",
-            "release_date": "2024-03-30"
-          }
-        },
-        {
-          "rank": 5,
           "title": "O Saathi Re",
           "tmdb": {
             "id": 281722,
             "media_type": "tv",
             "release_date": "2026-12-04"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "The Great Indian Kapil Show",
+          "tmdb": {
+            "id": 247769,
+            "media_type": "tv",
+            "release_date": "2024-03-30"
           }
         },
         {
@@ -169,15 +169,6 @@
         },
         {
           "rank": 7,
-          "title": "From",
-          "tmdb": {
-            "id": 124364,
-            "media_type": "tv",
-            "release_date": "2022-02-20"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Ishk Dum aur Idli Rasam",
           "tmdb": {
             "id": 323297,
@@ -186,227 +177,40 @@
           }
         },
         {
-          "rank": 9,
-          "title": "MTV Roadies",
-          "tmdb": {
-            "id": 8426,
-            "media_type": "tv",
-            "release_date": "2003-11-03"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "WWE SmackDown",
-          "tmdb": null
-        }
-      ]
-    },
-    {
-      "catalog_id": "netflix.kids-movies",
-      "heading": "TOP Kids Movies on Netflix in India on December 29, 2026",
-      "category": "kids movies",
-      "platform": "Netflix",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "Ray Gunn",
-          "tmdb": {
-            "id": 940009,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Steps",
-          "tmdb": {
-            "id": 1595124,
-            "media_type": "movie",
-            "release_date": "2026-11-20"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Charlie and the Chocolate Factory",
-          "tmdb": {
-            "id": 118,
-            "media_type": "movie",
-            "release_date": "2005-07-13"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "The Grinch",
-          "tmdb": {
-            "id": 360920,
-            "media_type": "movie",
-            "release_date": "2018-11-08"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Swapped",
-          "tmdb": {
-            "id": 1007757,
-            "media_type": "movie",
-            "release_date": "2026-05-01"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "KPop Demon Hunters",
-          "tmdb": {
-            "id": 803796,
-            "media_type": "movie",
-            "release_date": "2025-06-20"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Croods: A New Age",
-          "tmdb": {
-            "id": 529203,
-            "media_type": "movie",
-            "release_date": "2020-11-25"
-          }
-        },
-        {
           "rank": 8,
-          "title": "Kung Fu Panda 3",
+          "title": "From",
           "tmdb": {
-            "id": 140300,
-            "media_type": "movie",
-            "release_date": "2016-01-23"
+            "id": 124364,
+            "media_type": "tv",
+            "release_date": "2022-02-20"
           }
         },
         {
           "rank": 9,
-          "title": "Sonic the Hedgehog",
+          "title": "Rick and Morty",
           "tmdb": {
-            "id": 454626,
-            "media_type": "movie",
-            "release_date": "2020-02-12"
+            "id": 60625,
+            "media_type": "tv",
+            "release_date": "2013-12-02"
           }
         },
         {
           "rank": 10,
-          "title": "That Christmas",
+          "title": "Musafir Cafe",
           "tmdb": {
-            "id": 645757,
-            "media_type": "movie",
-            "release_date": "2024-11-27"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "netflix.kids-tv-shows",
-      "heading": "TOP Kids TV Shows on Netflix in India on December 29, 2026",
-      "category": "kids tv shows",
-      "platform": "Netflix",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "Miraculous World: London, At the Edge of Time",
-          "tmdb": {
-            "id": 1147416,
-            "media_type": "movie",
-            "release_date": "2024-11-14"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Salish's 12 Games of Christmas",
-          "tmdb": {
-            "id": 341600,
+            "id": 313101,
             "media_type": "tv",
-            "release_date": "2026-11-28"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Man Vs Baby",
-          "tmdb": {
-            "id": 279601,
-            "media_type": "tv",
-            "release_date": "2025-12-11"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Masha and the Bear",
-          "tmdb": {
-            "id": 46080,
-            "media_type": "tv",
-            "release_date": "2009-01-07"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Sunshine Girls",
-          "tmdb": {
-            "id": 331822,
-            "media_type": "tv",
-            "release_date": "2026-12-15"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Miraculous World: New York, United HeroeZ",
-          "tmdb": {
-            "id": 755812,
-            "media_type": "movie",
-            "release_date": "2020-09-25"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Peppa Pig",
-          "tmdb": {
-            "id": 12225,
-            "media_type": "tv",
-            "release_date": "2004-05-31"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Jurassic World Camp Cretaceous",
-          "tmdb": {
-            "id": 93741,
-            "media_type": "tv",
-            "release_date": "2020-09-18"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Miraculous World: Tokyo, Stellar Force",
-          "tmdb": {
-            "id": 1147411,
-            "media_type": "movie",
-            "release_date": "2025-12-07"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Mighty Bheem's Playtime",
-          "tmdb": {
-            "id": 242739,
-            "media_type": "tv",
-            "release_date": "2024-01-29"
+            "release_date": "2026-07-24"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.overall",
-      "heading": "TOP Overall on Amazon Prime in India on December 29, 2026",
+      "heading": "TOP Overall on Amazon Prime in India on January 2, 2027",
       "category": "overall",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -420,6 +224,24 @@
         },
         {
           "rank": 2,
+          "title": "Jailer 2",
+          "tmdb": {
+            "id": 1234139,
+            "media_type": "movie",
+            "release_date": "2026-10-14"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Nayyi Navelli",
+          "tmdb": {
+            "id": 1654581,
+            "media_type": "movie",
+            "release_date": "2026-10-16"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Call Me Bae",
           "tmdb": {
             "id": 238108,
@@ -428,30 +250,12 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Nayyi Navelli",
-          "tmdb": {
-            "id": 1654581,
-            "media_type": "movie",
-            "release_date": "2026-10-16"
-          }
-        },
-        {
-          "rank": 4,
+          "rank": 5,
           "title": "Tu Hai Meri Kiran",
           "tmdb": {
             "id": 1785611,
             "media_type": "movie",
             "release_date": "2026-10-23"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Jailer 2",
-          "tmdb": {
-            "id": 1234139,
-            "media_type": "movie",
-            "release_date": "2026-10-14"
           }
         },
         {
@@ -465,15 +269,6 @@
         },
         {
           "rank": 7,
-          "title": "G.O.A.T",
-          "tmdb": {
-            "id": 1649866,
-            "media_type": "movie",
-            "release_date": "2026-03-26"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Verity",
           "tmdb": {
             "id": 1283515,
@@ -482,35 +277,53 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Mirzapur: The Movie",
+          "rank": 8,
+          "title": "G.O.A.T",
           "tmdb": {
-            "id": 1378537,
+            "id": 1649866,
             "media_type": "movie",
-            "release_date": "2026-09-03"
+            "release_date": "2026-03-26"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Beast Games",
+          "tmdb": {
+            "id": 249522,
+            "media_type": "tv",
+            "release_date": "2024-12-19"
           }
         },
         {
           "rank": 10,
-          "title": "Call Girl Wives",
+          "title": "Bala 369 (Atajani Kaanche)",
           "tmdb": {
-            "id": 345917,
+            "id": 1842641,
             "media_type": "movie",
-            "release_date": "2005-06-23"
+            "release_date": "2026-11-27"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in India on December 29, 2026",
+      "heading": "TOP Movies on Amazon Prime in India on January 2, 2027",
       "category": "movies",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Jailer 2",
+          "tmdb": {
+            "id": 1234139,
+            "media_type": "movie",
+            "release_date": "2026-10-14"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Nayyi Navelli",
           "tmdb": {
             "id": 1654581,
@@ -519,21 +332,12 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "Tu Hai Meri Kiran",
           "tmdb": {
             "id": 1785611,
             "media_type": "movie",
             "release_date": "2026-10-23"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Jailer 2",
-          "tmdb": {
-            "id": 1234139,
-            "media_type": "movie",
-            "release_date": "2026-10-14"
           }
         },
         {
@@ -547,15 +351,6 @@
         },
         {
           "rank": 5,
-          "title": "G.O.A.T",
-          "tmdb": {
-            "id": 1649866,
-            "media_type": "movie",
-            "release_date": "2026-03-26"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Verity",
           "tmdb": {
             "id": 1283515,
@@ -564,7 +359,25 @@
           }
         },
         {
+          "rank": 6,
+          "title": "G.O.A.T",
+          "tmdb": {
+            "id": 1649866,
+            "media_type": "movie",
+            "release_date": "2026-03-26"
+          }
+        },
+        {
           "rank": 7,
+          "title": "Bala 369 (Atajani Kaanche)",
+          "tmdb": {
+            "id": 1842641,
+            "media_type": "movie",
+            "release_date": "2026-11-27"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Mirzapur: The Movie",
           "tmdb": {
             "id": 1378537,
@@ -573,7 +386,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "Signal at 11:30",
           "tmdb": {
             "id": 1634545,
@@ -582,27 +395,22 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Vvaan",
-          "tmdb": null
-        },
-        {
           "rank": 10,
-          "title": "Bhogi",
+          "title": "The Man with the Bag",
           "tmdb": {
-            "id": 1450342,
+            "id": 1137888,
             "media_type": "movie",
-            "release_date": "2026-11-27"
+            "release_date": "2026-12-02"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in India on December 29, 2026",
+      "heading": "TOP TV Shows on Amazon Prime in India on January 2, 2027",
       "category": "tv shows",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -625,6 +433,15 @@
         },
         {
           "rank": 3,
+          "title": "Beast Games",
+          "tmdb": {
+            "id": 249522,
+            "media_type": "tv",
+            "release_date": "2024-12-19"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Call Girl Wives",
           "tmdb": {
             "id": 345917,
@@ -633,21 +450,12 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Maxton Hall - The World Between Us",
-          "tmdb": {
-            "id": 250670,
-            "media_type": "tv",
-            "release_date": "2024-05-09"
-          }
-        },
-        {
           "rank": 5,
-          "title": "Beast Games",
+          "title": "Adarsh Baal Vidyalaya",
           "tmdb": {
-            "id": 249522,
+            "id": 328402,
             "media_type": "tv",
-            "release_date": "2024-12-19"
+            "release_date": "2026-07-24"
           }
         },
         {
@@ -661,20 +469,20 @@
         },
         {
           "rank": 7,
-          "title": "Adarsh Baal Vidyalaya",
-          "tmdb": {
-            "id": 328402,
-            "media_type": "tv",
-            "release_date": "2026-07-24"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Off Campus",
           "tmdb": {
             "id": 273240,
             "media_type": "tv",
             "release_date": "2026-05-13"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Maxton Hall - The World Between Us",
+          "tmdb": {
+            "id": 250670,
+            "media_type": "tv",
+            "release_date": "2024-05-09"
           }
         },
         {
@@ -699,10 +507,10 @@
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in India on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in India on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -779,30 +587,30 @@
         },
         {
           "rank": 9,
-          "title": "The Family Plan 2",
-          "tmdb": {
-            "id": 1363123,
-            "media_type": "movie",
-            "release_date": "2025-11-11"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Wolfs",
           "tmdb": {
             "id": 877817,
             "media_type": "movie",
             "release_date": "2024-09-20"
           }
+        },
+        {
+          "rank": 10,
+          "title": "The Family Plan 2",
+          "tmdb": {
+            "id": 1363123,
+            "media_type": "movie",
+            "release_date": "2025-11-11"
+          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in India on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in India on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -816,20 +624,20 @@
         },
         {
           "rank": 2,
+          "title": "Stick",
+          "tmdb": {
+            "id": 248830,
+            "media_type": "tv",
+            "release_date": "2025-06-03"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Ted Lasso",
           "tmdb": {
             "id": 97546,
             "media_type": "tv",
             "release_date": "2020-08-14"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Nocturne",
-          "tmdb": {
-            "id": 292741,
-            "media_type": "tv",
-            "release_date": "2026-10-29"
           }
         },
         {
@@ -843,29 +651,29 @@
         },
         {
           "rank": 5,
-          "title": "Silo",
-          "tmdb": {
-            "id": 125988,
-            "media_type": "tv",
-            "release_date": "2023-05-04"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Stick",
-          "tmdb": {
-            "id": 248830,
-            "media_type": "tv",
-            "release_date": "2025-06-03"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Bad Monkey",
           "tmdb": {
             "id": 130853,
             "media_type": "tv",
             "release_date": "2024-08-13"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Nocturne",
+          "tmdb": {
+            "id": 292741,
+            "media_type": "tv",
+            "release_date": "2026-10-29"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Silo",
+          "tmdb": {
+            "id": 125988,
+            "media_type": "tv",
+            "release_date": "2023-05-04"
           }
         },
         {
@@ -879,30 +687,30 @@
         },
         {
           "rank": 9,
-          "title": "Severance",
-          "tmdb": {
-            "id": 95396,
-            "media_type": "tv",
-            "release_date": "2022-02-17"
-          }
-        },
-        {
-          "rank": 10,
           "title": "The Morning Show",
           "tmdb": {
             "id": 90282,
             "media_type": "tv",
             "release_date": "2019-11-01"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Severance",
+          "tmdb": {
+            "id": 95396,
+            "media_type": "tv",
+            "release_date": "2022-02-17"
+          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in India on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in India on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -916,15 +724,6 @@
         },
         {
           "rank": 2,
-          "title": "Ghost Soldier",
-          "tmdb": {
-            "id": 1562642,
-            "media_type": "movie",
-            "release_date": "2026-11-04"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Heart of the Beast",
           "tmdb": {
             "id": 1263337,
@@ -933,7 +732,34 @@
           }
         },
         {
+          "rank": 3,
+          "title": "Ghost Soldier",
+          "tmdb": {
+            "id": 1562642,
+            "media_type": "movie",
+            "release_date": "2026-11-04"
+          }
+        },
+        {
           "rank": 4,
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "tmdb": {
+            "id": 1300968,
+            "media_type": "movie",
+            "release_date": "2026-11-18"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Digger",
+          "tmdb": {
+            "id": 1248832,
+            "media_type": "movie",
+            "release_date": "2026-09-28"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Dune: Part Two",
           "tmdb": {
             "id": 693134,
@@ -942,7 +768,16 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 7,
+          "title": "The End of Oak Street",
+          "tmdb": {
+            "id": 1101383,
+            "media_type": "movie",
+            "release_date": "2026-08-12"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Hope",
           "tmdb": {
             "id": 1058424,
@@ -951,7 +786,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 9,
           "title": "Resident Evil",
           "tmdb": {
             "id": 1423191,
@@ -960,67 +795,40 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
-        },
-        {
-          "rank": 8,
+          "rank": 10,
           "title": "Street Fighter",
           "tmdb": {
             "id": 1153576,
             "media_type": "movie",
             "release_date": "2026-10-13"
           }
-        },
-        {
-          "rank": 9,
-          "title": "Spider-Man: Brand New Day",
-          "tmdb": {
-            "id": 969681,
-            "media_type": "movie",
-            "release_date": "2026-07-29"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Dirty Harry",
-          "tmdb": {
-            "id": 984,
-            "media_type": "movie",
-            "release_date": "1971-12-23"
-          }
         }
       ]
     },
     {
       "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in India on December 29, 2026",
+      "heading": "TOP Movies on Google in India on January 2, 2027",
       "category": "movies",
       "platform": "Google",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Ghost Soldier",
-          "tmdb": {
-            "id": 1562642,
-            "media_type": "movie",
-            "release_date": "2026-11-04"
-          }
-        },
-        {
-          "rank": 2,
           "title": "The Odyssey",
           "tmdb": {
             "id": 1368337,
             "media_type": "movie",
             "release_date": "2026-07-15"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Ghost Soldier",
+          "tmdb": {
+            "id": 1562642,
+            "media_type": "movie",
+            "release_date": "2026-11-04"
           }
         },
         {
@@ -1034,6 +842,15 @@
         },
         {
           "rank": 4,
+          "title": "Digger",
+          "tmdb": {
+            "id": 1248832,
+            "media_type": "movie",
+            "release_date": "2026-09-28"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
@@ -1042,34 +859,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
           "rank": 6,
-          "title": "Batman: Knightfall Part 2: Knightquest",
-          "tmdb": {
-            "id": 1389765,
-            "media_type": "movie",
-            "release_date": "2026-12-15"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Veer-Zaara",
-          "tmdb": {
-            "id": 4251,
-            "media_type": "movie",
-            "release_date": "2004-11-12"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Saiyaara",
           "tmdb": {
             "id": 1241634,
@@ -1078,41 +868,51 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Resident Evil",
+          "rank": 7,
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
+        },
+        {
+          "rank": 8,
+          "title": "Veer-Zaara",
           "tmdb": {
-            "id": 1423191,
+            "id": 4251,
             "media_type": "movie",
-            "release_date": "2026-09-16"
+            "release_date": "2004-11-12"
           }
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "Street Fighter",
           "tmdb": {
             "id": 1153576,
             "media_type": "movie",
             "release_date": "2026-10-13"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Sultan",
+          "tmdb": {
+            "id": 376812,
+            "media_type": "movie",
+            "release_date": "2016-07-06"
+          }
         }
       ]
     },
     {
       "catalog_id": "hotstar.overall",
-      "heading": "TOP Overall (in English) on Hotstar in India on December 29, 2026",
+      "heading": "TOP Overall (in English) on Hotstar in India on January 2, 2027",
       "category": "overall",
       "platform": "Hotstar",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 2,
@@ -1125,33 +925,11 @@
         },
         {
           "rank": 3,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 4,
-          "title": "Harry Potter: The Official Series Podcast",
-          "tmdb": {
-            "id": 346530,
-            "media_type": "tv",
-            "release_date": "2026-12-25"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Home Alone",
-          "tmdb": {
-            "id": 771,
-            "media_type": "movie",
-            "release_date": "1990-11-16"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
             "id": 672,
@@ -1160,7 +938,16 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 5,
+          "title": "Harry Potter and the Prisoner of Azkaban",
+          "tmdb": {
+            "id": 673,
+            "media_type": "movie",
+            "release_date": "2004-05-31"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Friends",
           "tmdb": {
             "id": 1668,
@@ -1169,31 +956,36 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Home Alone 2: Lost in New York",
+          "rank": 7,
+          "title": "Harry Potter: The Official Series Podcast",
           "tmdb": {
-            "id": 772,
+            "id": 346530,
+            "media_type": "tv",
+            "release_date": "2026-12-25"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Home Alone",
+          "tmdb": {
+            "id": 771,
             "media_type": "movie",
-            "release_date": "1992-11-15"
+            "release_date": "1990-11-16"
           }
         },
         {
           "rank": 9,
-          "title": "Harry Potter and the Philosopher's Stone",
+          "title": "Harry Potter and the Goblet of Fire",
           "tmdb": {
-            "id": 671,
+            "id": 674,
             "media_type": "movie",
-            "release_date": "2001-11-16"
+            "release_date": "2005-11-16"
           }
         },
         {
           "rank": 10,
-          "title": "Loki",
-          "tmdb": {
-            "id": 84958,
-            "media_type": "tv",
-            "release_date": "2021-06-09"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         }
       ]
     },
@@ -1203,23 +995,14 @@
         "id": "hi",
         "label": "Hindi"
       },
-      "heading": "TOP Overall (in Hindi) on Hotstar in India on December 29, 2026",
+      "heading": "TOP Overall (in Hindi) on Hotstar in India on January 2, 2027",
       "category": "overall",
       "platform": "Hotstar",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "MTV Roadies",
-          "tmdb": {
-            "id": 8426,
-            "media_type": "tv",
-            "release_date": "2003-11-03"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Pati Patni Aur Panga",
           "tmdb": {
             "id": 114456,
@@ -1228,16 +1011,7 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Pyaar Ka Pressure Cooker",
-          "tmdb": {
-            "id": 346490,
-            "media_type": "tv",
-            "release_date": "2026-12-21"
-          }
-        },
-        {
-          "rank": 4,
+          "rank": 2,
           "title": "Bigg Boss",
           "tmdb": {
             "id": 72908,
@@ -1246,21 +1020,39 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 6,
+          "rank": 3,
           "title": "Vishakha",
           "tmdb": {
             "id": 1861911,
             "media_type": "movie",
             "release_date": null
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Laughter Chefs Unlimited Entertainment",
+          "tmdb": {
+            "id": 257530,
+            "media_type": "tv",
+            "release_date": "2024-06-01"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "I'm Game",
+          "tmdb": {
+            "id": 1250502,
+            "media_type": "movie",
+            "release_date": "2026-09-03"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "The Court",
+          "tmdb": {
+            "id": 331750,
+            "media_type": "tv",
+            "release_date": "2026-09-04"
           }
         },
         {
@@ -1274,29 +1066,29 @@
         },
         {
           "rank": 8,
-          "title": "Laughter Chefs Unlimited Entertainment",
-          "tmdb": {
-            "id": 257530,
-            "media_type": "tv",
-            "release_date": "2024-06-01"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Dhai Chaal",
-          "tmdb": {
-            "id": 342384,
-            "media_type": "tv",
-            "release_date": "2026-11-27"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Dhurandhar: The Revenge",
           "tmdb": {
             "id": 1582770,
             "media_type": "movie",
             "release_date": "2026-03-18"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "MTV Roadies",
+          "tmdb": {
+            "id": 8426,
+            "media_type": "tv",
+            "release_date": "2003-11-03"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Dhurandhar",
+          "tmdb": {
+            "id": 1291608,
+            "media_type": "movie",
+            "release_date": "2025-12-05"
           }
         }
       ]
@@ -1307,23 +1099,14 @@
         "id": "mr",
         "label": "Marathi"
       },
-      "heading": "TOP Overall (in Marathi) on Hotstar in India on December 29, 2026",
+      "heading": "TOP Overall (in Marathi) on Hotstar in India on January 2, 2027",
       "category": "overall",
       "platform": "Hotstar",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Bigg Boss Marathi",
-          "tmdb": {
-            "id": 80435,
-            "media_type": "tv",
-            "release_date": "2018-04-15"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Vishakha",
           "tmdb": {
             "id": 1861911,
@@ -1332,7 +1115,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 2,
           "title": "Mahabharat: Ek Dharmayudh",
           "tmdb": {
             "id": 303994,
@@ -1341,7 +1124,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Aata Hou De Dhingaana",
           "tmdb": {
             "id": 282179,
@@ -1350,7 +1133,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Navra Mazha Navsacha",
           "tmdb": {
             "id": 907306,
@@ -1359,7 +1142,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "Ved",
           "tmdb": {
             "id": 913544,
@@ -1368,7 +1151,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "Baipan Bhari Deva",
           "tmdb": {
             "id": 1146339,
@@ -1377,13 +1160,18 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Aayatya Gharat Gharoba",
+          "rank": 7,
+          "title": "Sarsenapati Hambirrao",
           "tmdb": {
-            "id": 680899,
+            "id": 980167,
             "media_type": "movie",
-            "release_date": "1991-09-25"
+            "release_date": "2022-05-26"
           }
+        },
+        {
+          "rank": 8,
+          "title": "Chikoo aur Bunty - Siblings Not allowed",
+          "tmdb": null
         },
         {
           "rank": 9,
@@ -1396,21 +1184,21 @@
         },
         {
           "rank": 10,
-          "title": "Sarsenapati Hambirrao",
+          "title": "The Legend of Hanuman",
           "tmdb": {
-            "id": 980167,
-            "media_type": "movie",
-            "release_date": "2022-05-26"
+            "id": 117736,
+            "media_type": "tv",
+            "release_date": "2021-01-29"
           }
         }
       ]
     },
     {
       "catalog_id": "zee5.overall",
-      "heading": "TOP Overall on ZEE5 in India on December 29, 2026",
+      "heading": "TOP Overall on ZEE5 in India on January 2, 2027",
       "category": "overall",
       "platform": "ZEE5",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1424,6 +1212,24 @@
         },
         {
           "rank": 2,
+          "title": "Hello Kadhal",
+          "tmdb": {
+            "id": 1596658,
+            "media_type": "movie",
+            "release_date": "2026-12-04"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Sathyavan Savithiri",
+          "tmdb": {
+            "id": 1540824,
+            "media_type": "movie",
+            "release_date": "2026-11-20"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Dalimb",
           "tmdb": {
             "id": 1645554,
@@ -1432,7 +1238,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 5,
           "title": "Srimathi",
           "tmdb": {
             "id": 1737773,
@@ -1441,7 +1247,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 6,
           "title": "Tandob",
           "tmdb": {
             "id": 1771556,
@@ -1450,7 +1256,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 7,
           "title": "Last Man in Tower",
           "tmdb": {
             "id": 1574560,
@@ -1459,7 +1265,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 8,
           "title": "Parimala and Co",
           "tmdb": {
             "id": 1602337,
@@ -1468,7 +1274,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 9,
           "title": "Bhagwat - Chapter One: Raakshas",
           "tmdb": {
             "id": 1554037,
@@ -1477,30 +1283,12 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 10,
           "title": "Hi!",
           "tmdb": {
             "id": 1314279,
             "media_type": "movie",
             "release_date": "2026-08-28"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Aasha",
-          "tmdb": {
-            "id": 1513475,
-            "media_type": "movie",
-            "release_date": "2026-09-11"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Jana Nayagan",
-          "tmdb": {
-            "id": 1235877,
-            "media_type": "movie",
-            "release_date": "2026-07-22"
           }
         }
       ]

@@ -1,20 +1,29 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/finland/",
-  "page_title": "TOP 10 on Streaming in Finland on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Finland on January 2, 2027",
   "region": "finland",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T21:58:46.200141+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:23:03.153799+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Finland on December 29, 2026",
+      "heading": "TOP Movies on Netflix in Finland on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "One Last Shot",
+          "tmdb": {
+            "id": 1607127,
+            "media_type": "movie",
+            "release_date": "2026-09-22"
+          }
+        },
+        {
+          "rank": 2,
           "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
           "tmdb": {
             "id": 1457866,
@@ -23,52 +32,7 @@
           }
         },
         {
-          "rank": 2,
-          "title": "How to Train Your Dragon",
-          "tmdb": {
-            "id": 1087192,
-            "media_type": "movie",
-            "release_date": "2025-06-06"
-          }
-        },
-        {
           "rank": 3,
-          "title": "Mission: Impossible - The Final Reckoning",
-          "tmdb": {
-            "id": 575265,
-            "media_type": "movie",
-            "release_date": "2025-05-17"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Bad Day",
-          "tmdb": {
-            "id": 1515392,
-            "media_type": "movie",
-            "release_date": "2026-12-11"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Spider-Man: Brand New Day",
-          "tmdb": {
-            "id": 969681,
-            "media_type": "movie",
-            "release_date": "2026-07-29"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Give Me Some Sugah",
-          "tmdb": {
-            "id": 1559982,
-            "media_type": "movie",
-            "release_date": "2026-12-16"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Paradise Highway",
           "tmdb": {
             "id": 939979,
@@ -77,40 +41,72 @@
           }
         },
         {
-          "rank": 8,
-          "title": "The Grinch",
+          "rank": 4,
+          "title": "Sonic the Hedgehog 2",
           "tmdb": {
-            "id": 360920,
+            "id": 675353,
             "media_type": "movie",
-            "release_date": "2018-11-08"
+            "release_date": "2022-03-30"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Repentance",
+          "tmdb": {
+            "id": 80920,
+            "media_type": "movie",
+            "release_date": "2014-02-28"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Bad Day",
+          "tmdb": {
+            "id": 1515392,
+            "media_type": "movie",
+            "release_date": "2026-12-11"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "How to Train Your Dragon",
+          "tmdb": {
+            "id": 1087192,
+            "media_type": "movie",
+            "release_date": "2025-06-06"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Spider-Man: Brand New Day",
+          "tmdb": {
+            "id": 969681,
+            "media_type": "movie",
+            "release_date": "2026-07-29"
           }
         },
         {
           "rank": 9,
-          "title": "One Battle After Another",
+          "title": "Mission: Impossible - The Final Reckoning",
           "tmdb": {
-            "id": 1054867,
+            "id": 575265,
             "media_type": "movie",
-            "release_date": "2025-09-23"
+            "release_date": "2025-05-17"
           }
         },
         {
           "rank": 10,
-          "title": "Ray Gunn",
-          "tmdb": {
-            "id": 940009,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
+          "title": "New Year&#39;s Eve",
+          "tmdb": null
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Finland on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in Finland on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -133,6 +129,24 @@
         },
         {
           "rank": 3,
+          "title": "Rick and Morty",
+          "tmdb": {
+            "id": 60625,
+            "media_type": "tv",
+            "release_date": "2013-12-02"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Sullivan's Crossing",
+          "tmdb": {
+            "id": 211564,
+            "media_type": "tv",
+            "release_date": "2023-03-19"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Pride and Prejudice",
           "tmdb": {
             "id": 1457,
@@ -141,16 +155,7 @@
           }
         },
         {
-          "rank": 4,
-          "title": "The Murder of JonBenét Ramsey",
-          "tmdb": {
-            "id": 270596,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 5,
+          "rank": 6,
           "title": "The Hunting Wives",
           "tmdb": {
             "id": 244447,
@@ -159,7 +164,16 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
+          "title": "The Murder of JonBenét Ramsey",
+          "tmdb": {
+            "id": 270596,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Trinity",
           "tmdb": {
             "id": 294607,
@@ -168,280 +182,44 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Lawmen: Bass Reeves",
+          "rank": 9,
+          "title": "High Korea: Under the Influence",
           "tmdb": {
-            "id": 157732,
+            "id": 344317,
             "media_type": "tv",
-            "release_date": "2023-11-05"
+            "release_date": "2026-12-29"
           }
         },
         {
-          "rank": 8,
+          "rank": 10,
           "title": "The Body",
           "tmdb": {
             "id": 291507,
             "media_type": "tv",
             "release_date": "2026-11-11"
           }
-        },
-        {
-          "rank": 9,
-          "title": "Raising the Cannons",
-          "tmdb": {
-            "id": 342511,
-            "media_type": "tv",
-            "release_date": "2026-12-18"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Unaccustomed Earth",
-          "tmdb": {
-            "id": 289729,
-            "media_type": "tv",
-            "release_date": "2026-12-17"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "netflix.kids-movies",
-      "heading": "TOP Kids Movies on Netflix in Finland on December 29, 2026",
-      "category": "kids movies",
-      "platform": "Netflix",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "How to Train Your Dragon",
-          "tmdb": {
-            "id": 1087192,
-            "media_type": "movie",
-            "release_date": "2025-06-06"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "The Grinch",
-          "tmdb": {
-            "id": 360920,
-            "media_type": "movie",
-            "release_date": "2018-11-08"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Ray Gunn",
-          "tmdb": {
-            "id": 940009,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "PAW Patrol: The Movie",
-          "tmdb": {
-            "id": 675445,
-            "media_type": "movie",
-            "release_date": "2021-08-09"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Dolphins: My Close Encounters",
-          "tmdb": {
-            "id": 1766439,
-            "media_type": "movie",
-            "release_date": "2026-09-28"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Pettson and Findus: The Best Christmas Ever",
-          "tmdb": {
-            "id": 423516,
-            "media_type": "movie",
-            "release_date": "2016-11-03"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "How the Grinch Stole Christmas",
-          "tmdb": {
-            "id": 8871,
-            "media_type": "movie",
-            "release_date": "2000-11-17"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Steps",
-          "tmdb": {
-            "id": 1595124,
-            "media_type": "movie",
-            "release_date": "2026-11-20"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "March of the Jaguars",
-          "tmdb": {
-            "id": 1487852,
-            "media_type": "movie",
-            "release_date": "2026-10-16"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "KPop Demon Hunters",
-          "tmdb": {
-            "id": 803796,
-            "media_type": "movie",
-            "release_date": "2025-06-20"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "netflix.kids-tv-shows",
-      "heading": "TOP Kids TV Shows on Netflix in Finland on December 29, 2026",
-      "category": "kids tv shows",
-      "platform": "Netflix",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "Salish's 12 Games of Christmas",
-          "tmdb": {
-            "id": 341600,
-            "media_type": "tv",
-            "release_date": "2026-11-28"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Peppa Pig",
-          "tmdb": {
-            "id": 12225,
-            "media_type": "tv",
-            "release_date": "2004-05-31"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Salish & Jordan Matter",
-          "tmdb": {
-            "id": 318906,
-            "media_type": "tv",
-            "release_date": "2026-04-11"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
-          "tmdb": {
-            "id": 336605,
-            "media_type": "tv",
-            "release_date": "2026-12-09"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Doozie's Doghouse",
-          "tmdb": {
-            "id": 336478,
-            "media_type": "tv",
-            "release_date": "2026-11-09"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Mark Rober's CrunchLabs",
-          "tmdb": {
-            "id": 306074,
-            "media_type": "tv",
-            "release_date": "2025-11-19"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Hot Wheels Let's Race: Attack of the T-Rex",
-          "tmdb": {
-            "id": 1802674,
-            "media_type": "movie",
-            "release_date": "2026-10-20"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Gabby's Dollhouse",
-          "tmdb": {
-            "id": 111474,
-            "media_type": "tv",
-            "release_date": "2021-01-05"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "CoComelon Lane",
-          "tmdb": {
-            "id": 209710,
-            "media_type": "tv",
-            "release_date": "2023-11-17"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "The Boss Baby: Christmas Bonus",
-          "tmdb": {
-            "id": 1045944,
-            "media_type": "movie",
-            "release_date": "2022-12-06"
-          }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in Finland on December 29, 2026",
+      "heading": "TOP Movies on HBO Max in Finland on January 2, 2027",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Harry Potter and the Philosopher's Stone",
+          "title": "John Wick: Chapter 4",
           "tmdb": {
-            "id": 671,
+            "id": 603692,
             "media_type": "movie",
-            "release_date": "2001-11-16"
+            "release_date": "2023-03-21"
           }
         },
         {
           "rank": 2,
-          "title": "Harry Potter and the Order of the Phoenix",
-          "tmdb": {
-            "id": 675,
-            "media_type": "movie",
-            "release_date": "2007-07-08"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Harry Potter and the Chamber of Secrets",
-          "tmdb": {
-            "id": 672,
-            "media_type": "movie",
-            "release_date": "2002-11-13"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
             "id": 673,
@@ -450,16 +228,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Harry Potter and the Goblet of Fire",
-          "tmdb": {
-            "id": 674,
-            "media_type": "movie",
-            "release_date": "2005-11-16"
-          }
-        },
-        {
-          "rank": 6,
+          "rank": 3,
           "title": "Harry Potter and the Half-Blood Prince",
           "tmdb": {
             "id": 767,
@@ -468,7 +237,39 @@
           }
         },
         {
+          "rank": 4,
+          "title": "Harry Potter and the Order of the Phoenix",
+          "tmdb": {
+            "id": 675,
+            "media_type": "movie",
+            "release_date": "2007-07-08"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Harry Potter and the Chamber of Secrets",
+          "tmdb": {
+            "id": 672,
+            "media_type": "movie",
+            "release_date": "2002-11-13"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Harry Potter and the Goblet of Fire",
+          "tmdb": {
+            "id": 674,
+            "media_type": "movie",
+            "release_date": "2005-11-16"
+          }
+        },
+        {
           "rank": 7,
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
+        },
+        {
+          "rank": 8,
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "tmdb": {
             "id": 12444,
@@ -477,40 +278,31 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Dune: Part Two",
+          "rank": 9,
+          "title": "Harry Potter and the Deathly Hallows: Part 2",
           "tmdb": {
-            "id": 693134,
+            "id": 12445,
             "media_type": "movie",
-            "release_date": "2024-02-27"
+            "release_date": "2011-07-12"
           }
         },
         {
-          "rank": 9,
+          "rank": 10,
           "title": "Practical Magic 2",
           "tmdb": {
             "id": 1302904,
             "media_type": "movie",
             "release_date": "2026-09-09"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in Finland on December 29, 2026",
+      "heading": "TOP TV Shows on HBO Max in Finland on January 2, 2027",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -533,33 +325,6 @@
         },
         {
           "rank": 3,
-          "title": "90 Day: The Last Resort",
-          "tmdb": {
-            "id": 230272,
-            "media_type": "tv",
-            "release_date": "2023-08-14"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "The Gilded Age",
-          "tmdb": {
-            "id": 81723,
-            "media_type": "tv",
-            "release_date": "2022-01-24"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Strike",
-          "tmdb": {
-            "id": 72748,
-            "media_type": "tv",
-            "release_date": "2017-08-27"
-          }
-        },
-        {
-          "rank": 6,
           "title": "90 Day Fiancé: The Other Way",
           "tmdb": {
             "id": 90046,
@@ -568,16 +333,7 @@
           }
         },
         {
-          "rank": 7,
-          "title": "90 Day: Florida",
-          "tmdb": {
-            "id": 342304,
-            "media_type": "tv",
-            "release_date": "2026-12-14"
-          }
-        },
-        {
-          "rank": 8,
+          "rank": 4,
           "title": "90 Day: Hunt For Love",
           "tmdb": {
             "id": 290564,
@@ -586,7 +342,25 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 5,
+          "title": "Making Magic",
+          "tmdb": {
+            "id": 346891,
+            "media_type": "tv",
+            "release_date": "2026-12-28"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "90 Day: Florida",
+          "tmdb": {
+            "id": 342304,
+            "media_type": "tv",
+            "release_date": "2026-12-14"
+          }
+        },
+        {
+          "rank": 7,
           "title": "The Pitt",
           "tmdb": {
             "id": 250307,
@@ -595,22 +369,40 @@
           }
         },
         {
-          "rank": 10,
-          "title": "1000-lb Sisters",
+          "rank": 8,
+          "title": "The Gilded Age",
           "tmdb": {
-            "id": 98410,
+            "id": 81723,
             "media_type": "tv",
-            "release_date": "2020-01-01"
+            "release_date": "2022-01-24"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Sister Wives",
+          "tmdb": {
+            "id": 34045,
+            "media_type": "tv",
+            "release_date": "2010-09-26"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Gold Rush",
+          "tmdb": {
+            "id": 34634,
+            "media_type": "tv",
+            "release_date": "2010-12-03"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in Finland on December 29, 2026",
+      "heading": "TOP Movies on Disney+ in Finland on January 2, 2027",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -642,15 +434,6 @@
         },
         {
           "rank": 4,
-          "title": "The Avengers",
-          "tmdb": {
-            "id": 24428,
-            "media_type": "movie",
-            "release_date": "2012-04-25"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Frozen",
           "tmdb": {
             "id": 109445,
@@ -659,12 +442,21 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Avengers: Endgame",
+          "rank": 5,
+          "title": "Zootopia 2",
           "tmdb": {
-            "id": 299534,
+            "id": 1084242,
             "media_type": "movie",
-            "release_date": "2019-04-24"
+            "release_date": "2025-11-26"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "The Avengers",
+          "tmdb": {
+            "id": 24428,
+            "media_type": "movie",
+            "release_date": "2012-04-25"
           }
         },
         {
@@ -678,20 +470,20 @@
         },
         {
           "rank": 8,
-          "title": "Avengers: Age of Ultron",
+          "title": "Top Gun: Maverick",
           "tmdb": {
-            "id": 99861,
+            "id": 361743,
             "media_type": "movie",
-            "release_date": "2015-04-22"
+            "release_date": "2022-05-21"
           }
         },
         {
           "rank": 9,
-          "title": "Home Alone 3",
+          "title": "Avengers: Endgame",
           "tmdb": {
-            "id": 9714,
+            "id": 299534,
             "media_type": "movie",
-            "release_date": "1997-12-12"
+            "release_date": "2019-04-24"
           }
         },
         {
@@ -707,10 +499,10 @@
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in Finland on December 29, 2026",
+      "heading": "TOP TV Shows on Disney+ in Finland on January 2, 2027",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -742,11 +534,11 @@
         },
         {
           "rank": 4,
-          "title": "The Lowdown",
+          "title": "Bluey Compilations",
           "tmdb": {
-            "id": 273247,
+            "id": 328337,
             "media_type": "tv",
-            "release_date": "2025-09-23"
+            "release_date": "2026-07-02"
           }
         },
         {
@@ -760,33 +552,24 @@
         },
         {
           "rank": 6,
-          "title": "VisionQuest",
+          "title": "The Lowdown",
           "tmdb": {
-            "id": 213375,
+            "id": 273247,
             "media_type": "tv",
-            "release_date": "2026-10-13"
+            "release_date": "2025-09-23"
           }
         },
         {
           "rank": 7,
-          "title": "Percy Jackson and the Olympians",
+          "title": "The Kardashians",
           "tmdb": {
-            "id": 103540,
+            "id": 154521,
             "media_type": "tv",
-            "release_date": "2023-12-19"
+            "release_date": "2022-04-14"
           }
         },
         {
           "rank": 8,
-          "title": "Bluey Compilations",
-          "tmdb": {
-            "id": 328337,
-            "media_type": "tv",
-            "release_date": "2026-07-02"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Abbott Elementary",
           "tmdb": {
             "id": 125935,
@@ -795,26 +578,44 @@
           }
         },
         {
-          "rank": 10,
-          "title": "The Kardashians",
+          "rank": 9,
+          "title": "Prison Break",
           "tmdb": {
-            "id": 154521,
+            "id": 2288,
             "media_type": "tv",
-            "release_date": "2022-04-14"
+            "release_date": "2005-08-29"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Charmed",
+          "tmdb": {
+            "id": 1981,
+            "media_type": "tv",
+            "release_date": "1998-10-07"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in Finland on December 29, 2026",
+      "heading": "TOP Movies on Amazon Prime in Finland on January 2, 2027",
       "category": "movies",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Protector",
+          "tmdb": {
+            "id": 1383731,
+            "media_type": "movie",
+            "release_date": "2026-02-20"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Verity",
           "tmdb": {
             "id": 1283515,
@@ -823,16 +624,16 @@
           }
         },
         {
-          "rank": 2,
-          "title": "The Man with the Bag",
+          "rank": 3,
+          "title": "The Furious",
           "tmdb": {
-            "id": 1137888,
+            "id": 1280738,
             "media_type": "movie",
-            "release_date": "2026-12-02"
+            "release_date": "2026-06-10"
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "The Beekeeper",
           "tmdb": {
             "id": 866398,
@@ -841,7 +642,25 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
+          "title": "The Man with the Bag",
+          "tmdb": {
+            "id": 1137888,
+            "media_type": "movie",
+            "release_date": "2026-12-02"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Project Hail Mary",
+          "tmdb": {
+            "id": 687163,
+            "media_type": "movie",
+            "release_date": "2026-03-15"
+          }
+        },
+        {
+          "rank": 7,
           "title": "The Weight",
           "tmdb": {
             "id": 1433583,
@@ -850,80 +669,40 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 8,
+          "title": "The Beast",
+          "tmdb": {
+            "id": 1185344,
+            "media_type": "movie",
+            "release_date": "2026-10-08"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
+        },
+        {
+          "rank": 10,
           "title": "Harry Potter and the Order of the Phoenix",
           "tmdb": {
             "id": 675,
             "media_type": "movie",
             "release_date": "2007-07-08"
           }
-        },
-        {
-          "rank": 6,
-          "title": "The Shadow's Edge",
-          "tmdb": {
-            "id": 1419406,
-            "media_type": "movie",
-            "release_date": "2025-08-16"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Harry Potter and the Goblet of Fire",
-          "tmdb": {
-            "id": 674,
-            "media_type": "movie",
-            "release_date": "2005-11-16"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Harry Potter and the Prisoner of Azkaban",
-          "tmdb": {
-            "id": 673,
-            "media_type": "movie",
-            "release_date": "2004-05-31"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Harry Potter and the Chamber of Secrets",
-          "tmdb": {
-            "id": 672,
-            "media_type": "movie",
-            "release_date": "2002-11-13"
-          }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in Finland on December 29, 2026",
+      "heading": "TOP TV Shows on Amazon Prime in Finland on January 2, 2027",
       "category": "tv shows",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
-      "title_count": 10,
+      "date": "January 2, 2027",
+      "title_count": 9,
       "entries": [
         {
           "rank": 1,
-          "title": "The Lord of the Rings: The Rings of Power",
-          "tmdb": {
-            "id": 84773,
-            "media_type": "tv",
-            "release_date": "2022-09-01"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Beast Games",
           "tmdb": {
             "id": 249522,
@@ -932,16 +711,16 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Maxton Hall - The World Between Us",
+          "rank": 2,
+          "title": "The Lord of the Rings: The Rings of Power",
           "tmdb": {
-            "id": 250670,
+            "id": 84773,
             "media_type": "tv",
-            "release_date": "2024-05-09"
+            "release_date": "2022-09-01"
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Blade Runner 2099",
           "tmdb": {
             "id": 171802,
@@ -950,7 +729,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Off Campus",
           "tmdb": {
             "id": 273240,
@@ -959,16 +738,7 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Sacred Jewel",
-          "tmdb": {
-            "id": 258862,
-            "media_type": "tv",
-            "release_date": "2026-12-05"
-          }
-        },
-        {
-          "rank": 7,
+          "rank": 5,
           "title": "Reacher",
           "tmdb": {
             "id": 108978,
@@ -977,40 +747,49 @@
           }
         },
         {
-          "rank": 8,
-          "title": "The Terminal List",
+          "rank": 6,
+          "title": "Maxton Hall - The World Between Us",
           "tmdb": {
-            "id": 120911,
+            "id": 250670,
             "media_type": "tv",
-            "release_date": "2022-06-30"
+            "release_date": "2024-05-09"
           }
         },
         {
-          "rank": 9,
-          "title": "Neagley",
-          "tmdb": {
-            "id": 273207,
-            "media_type": "tv",
-            "release_date": "2026-09-16"
-          }
-        },
-        {
-          "rank": 10,
+          "rank": 7,
           "title": "Clarkson's Farm",
           "tmdb": {
             "id": 117648,
             "media_type": "tv",
             "release_date": "2021-06-11"
           }
+        },
+        {
+          "rank": 8,
+          "title": "Fallout",
+          "tmdb": {
+            "id": 106379,
+            "media_type": "tv",
+            "release_date": "2024-04-10"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Terminal List",
+          "tmdb": {
+            "id": 120911,
+            "media_type": "tv",
+            "release_date": "2022-06-30"
+          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Finland on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Finland on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1033,24 +812,15 @@
         },
         {
           "rank": 3,
-          "title": "Wolfs",
+          "title": "Greyhound",
           "tmdb": {
-            "id": 877817,
+            "id": 516486,
             "media_type": "movie",
-            "release_date": "2024-09-20"
+            "release_date": "2020-07-09"
           }
         },
         {
           "rank": 4,
-          "title": "Tenzing",
-          "tmdb": {
-            "id": 1288069,
-            "media_type": "movie",
-            "release_date": "2026-10-09"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Matchbox the Movie",
           "tmdb": {
             "id": 1148365,
@@ -1059,16 +829,16 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Way of the Warrior Kid",
+          "rank": 5,
+          "title": "Wolfs",
           "tmdb": {
-            "id": 1280115,
+            "id": 877817,
             "media_type": "movie",
-            "release_date": "2026-11-24"
+            "release_date": "2024-09-20"
           }
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "Sunshine",
           "tmdb": {
             "id": 1272,
@@ -1077,53 +847,53 @@
           }
         },
         {
+          "rank": 7,
+          "title": "Way of the Warrior Kid",
+          "tmdb": {
+            "id": 1280115,
+            "media_type": "movie",
+            "release_date": "2026-11-24"
+          }
+        },
+        {
           "rank": 8,
+          "title": "Tenzing",
+          "tmdb": {
+            "id": 1288069,
+            "media_type": "movie",
+            "release_date": "2026-10-09"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Gorge",
+          "tmdb": {
+            "id": 950396,
+            "media_type": "movie",
+            "release_date": "2025-02-13"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Napoleon",
           "tmdb": {
             "id": 753342,
             "media_type": "movie",
             "release_date": "2023-11-22"
           }
-        },
-        {
-          "rank": 9,
-          "title": "Spirited",
-          "tmdb": {
-            "id": 632856,
-            "media_type": "movie",
-            "release_date": "2022-11-10"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Minority Report",
-          "tmdb": {
-            "id": 180,
-            "media_type": "movie",
-            "release_date": "2002-06-20"
-          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Finland on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Finland on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Nocturne",
-          "tmdb": {
-            "id": 292741,
-            "media_type": "tv",
-            "release_date": "2026-10-29"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Bad Monkey",
           "tmdb": {
             "id": 130853,
@@ -1132,7 +902,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 2,
           "title": "Slow Horses",
           "tmdb": {
             "id": 95480,
@@ -1141,21 +911,30 @@
           }
         },
         {
-          "rank": 4,
-          "title": "12 12 12",
+          "rank": 3,
+          "title": "Nocturne",
           "tmdb": {
-            "id": 254630,
+            "id": 292741,
             "media_type": "tv",
-            "release_date": "2026-11-12"
+            "release_date": "2026-10-29"
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Ted Lasso",
           "tmdb": {
             "id": 97546,
             "media_type": "tv",
             "release_date": "2020-08-14"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Stick",
+          "tmdb": {
+            "id": 248830,
+            "media_type": "tv",
+            "release_date": "2025-06-03"
           }
         },
         {
@@ -1169,20 +948,20 @@
         },
         {
           "rank": 7,
+          "title": "12 12 12",
+          "tmdb": {
+            "id": 254630,
+            "media_type": "tv",
+            "release_date": "2026-11-12"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Timberlake",
           "tmdb": {
             "id": 343253,
             "media_type": "tv",
             "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Stick",
-          "tmdb": {
-            "id": 248830,
-            "media_type": "tv",
-            "release_date": "2025-06-03"
           }
         },
         {
@@ -1207,10 +986,10 @@
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Finland on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Finland on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1224,20 +1003,20 @@
         },
         {
           "rank": 2,
-          "title": "Ghost Soldier",
-          "tmdb": {
-            "id": 1562642,
-            "media_type": "movie",
-            "release_date": "2026-11-04"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Heart of the Beast",
           "tmdb": {
             "id": 1263337,
             "media_type": "movie",
             "release_date": "2026-09-23"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Ghost Soldier",
+          "tmdb": {
+            "id": 1562642,
+            "media_type": "movie",
+            "release_date": "2026-11-04"
           }
         },
         {
@@ -1251,24 +1030,33 @@
         },
         {
           "rank": 5,
-          "title": "Dune: Part Two",
+          "title": "Digger",
           "tmdb": {
-            "id": 693134,
+            "id": 1248832,
             "media_type": "movie",
-            "release_date": "2024-02-27"
+            "release_date": "2026-09-28"
           }
         },
         {
           "rank": 6,
-          "title": "Mutiny",
+          "title": "The Kidnapping of a President",
           "tmdb": {
-            "id": 1288445,
+            "id": 1412214,
             "media_type": "movie",
-            "release_date": "2026-08-19"
+            "release_date": "2026-09-04"
           }
         },
         {
           "rank": 7,
+          "title": "Project Hail Mary",
+          "tmdb": {
+            "id": 687163,
+            "media_type": "movie",
+            "release_date": "2026-03-15"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Resident Evil",
           "tmdb": {
             "id": 1423191,
@@ -1277,40 +1065,31 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Home Alone 2: Lost in New York",
-          "tmdb": {
-            "id": 772,
-            "media_type": "movie",
-            "release_date": "1992-11-15"
-          }
-        },
-        {
           "rank": 9,
-          "title": "Dune",
+          "title": "The Hobbit: An Unexpected Journey",
           "tmdb": {
-            "id": 438631,
+            "id": 49051,
             "media_type": "movie",
-            "release_date": "2021-09-15"
+            "release_date": "2012-12-12"
           }
         },
         {
           "rank": 10,
-          "title": "Project Hail Mary",
+          "title": "Backrooms",
           "tmdb": {
-            "id": 687163,
+            "id": 1083381,
             "media_type": "movie",
-            "release_date": "2026-03-15"
+            "release_date": "2026-05-27"
           }
         }
       ]
     },
     {
       "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in Finland on December 29, 2026",
+      "heading": "TOP Movies on Google in Finland on January 2, 2027",
       "category": "movies",
       "platform": "Google",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1342,11 +1121,11 @@
         },
         {
           "rank": 4,
-          "title": "Resident Evil",
+          "title": "Obsession",
           "tmdb": {
-            "id": 1423191,
+            "id": 1339713,
             "media_type": "movie",
-            "release_date": "2026-09-16"
+            "release_date": "2026-05-13"
           }
         },
         {
@@ -1360,24 +1139,15 @@
         },
         {
           "rank": 6,
-          "title": "Love Actually",
+          "title": "Resident Evil",
           "tmdb": {
-            "id": 508,
+            "id": 1423191,
             "media_type": "movie",
-            "release_date": "2003-09-07"
+            "release_date": "2026-09-16"
           }
         },
         {
           "rank": 7,
-          "title": "Obsession",
-          "tmdb": {
-            "id": 1339713,
-            "media_type": "movie",
-            "release_date": "2026-05-13"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Dune: Part Two",
           "tmdb": {
             "id": 693134,
@@ -1386,7 +1156,7 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "Home Alone 2: Lost in New York",
           "tmdb": {
             "id": 772,
@@ -1395,22 +1165,31 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Dune",
+          "rank": 9,
+          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
           "tmdb": {
-            "id": 438631,
+            "id": 695721,
             "media_type": "movie",
-            "release_date": "2021-09-15"
+            "release_date": "2023-11-15"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "PAW Patrol: The Dino Movie",
+          "tmdb": {
+            "id": 1185806,
+            "media_type": "movie",
+            "release_date": "2026-07-23"
           }
         }
       ]
     },
     {
       "catalog_id": "rakuten-tv.movies",
-      "heading": "TOP Movies on Rakuten TV in Finland on December 29, 2026",
+      "heading": "TOP Movies on Rakuten TV in Finland on January 2, 2027",
       "category": "movies",
       "platform": "Rakuten TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1442,24 +1221,15 @@
         },
         {
           "rank": 4,
-          "title": "Home Alone",
+          "title": "Ghost Soldier",
           "tmdb": {
-            "id": 771,
+            "id": 1562642,
             "media_type": "movie",
-            "release_date": "1990-11-16"
+            "release_date": "2026-11-04"
           }
         },
         {
           "rank": 5,
-          "title": "Home Alone 2: Lost in New York",
-          "tmdb": {
-            "id": 772,
-            "media_type": "movie",
-            "release_date": "1992-11-15"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Resident Evil",
           "tmdb": {
             "id": 1423191,
@@ -1468,49 +1238,58 @@
           }
         },
         {
+          "rank": 6,
+          "title": "The Kidnapping of a President",
+          "tmdb": {
+            "id": 1412214,
+            "media_type": "movie",
+            "release_date": "2026-09-04"
+          }
+        },
+        {
           "rank": 7,
-          "title": "Colony",
-          "tmdb": {
-            "id": 1375646,
-            "media_type": "movie",
-            "release_date": "2026-05-21"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Runner",
-          "tmdb": {
-            "id": 1377237,
-            "media_type": "movie",
-            "release_date": "2026-09-07"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "The Death of Robin Hood",
-          "tmdb": {
-            "id": 1284465,
-            "media_type": "movie",
-            "release_date": "2026-06-18"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Fall 2: Deadpoint",
           "tmdb": {
             "id": 1101412,
             "media_type": "movie",
             "release_date": "2026-09-01"
           }
+        },
+        {
+          "rank": 8,
+          "title": "Home Alone 2: Lost in New York",
+          "tmdb": {
+            "id": 772,
+            "media_type": "movie",
+            "release_date": "1992-11-15"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Verity",
+          "tmdb": {
+            "id": 1283515,
+            "media_type": "movie",
+            "release_date": "2026-09-30"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Hippo Love",
+          "tmdb": {
+            "id": 1450473,
+            "media_type": "movie",
+            "release_date": "2026-09-25"
+          }
         }
       ]
     },
     {
       "catalog_id": "viaplay.movies",
-      "heading": "TOP Movies on Viaplay in Finland on December 29, 2026",
+      "heading": "TOP Movies on Viaplay in Finland on January 2, 2027",
       "category": "movies",
       "platform": "Viaplay",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1533,6 +1312,15 @@
         },
         {
           "rank": 3,
+          "title": "Seven Snipers",
+          "tmdb": {
+            "id": 1288341,
+            "media_type": "movie",
+            "release_date": "2026-04-30"
+          }
+        },
+        {
+          "rank": 4,
           "title": "A Working Man",
           "tmdb": {
             "id": 1197306,
@@ -1541,7 +1329,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "Sisu: Road to Revenge",
           "tmdb": {
             "id": 1223601,
@@ -1550,7 +1338,16 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
+          "title": "The Accountant",
+          "tmdb": {
+            "id": 302946,
+            "media_type": "movie",
+            "release_date": "2016-10-13"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Warfare",
           "tmdb": {
             "id": 1241436,
@@ -1559,7 +1356,16 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 8,
+          "title": "Dead of Winter",
+          "tmdb": {
+            "id": 1235746,
+            "media_type": "movie",
+            "release_date": "2025-09-23"
+          }
+        },
+        {
+          "rank": 9,
           "title": "PAW Patrol: The Mighty Movie",
           "tmdb": {
             "id": 893723,
@@ -1568,49 +1374,22 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Love Actually",
-          "tmdb": {
-            "id": 508,
-            "media_type": "movie",
-            "release_date": "2003-09-07"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "The Flight Before Christmas",
-          "tmdb": {
-            "id": 367538,
-            "media_type": "movie",
-            "release_date": "2015-12-01"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "The Elf",
-          "tmdb": {
-            "id": 1286995,
-            "media_type": "movie",
-            "release_date": "2025-11-14"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Dear Santa",
+          "title": "Hunting Season",
           "tmdb": {
-            "id": 1097870,
+            "id": 1387382,
             "media_type": "movie",
-            "release_date": "2024-11-24"
+            "release_date": "2025-12-05"
           }
         }
       ]
     },
     {
       "catalog_id": "viaplay.series",
-      "heading": "TOP TV Shows on Viaplay in Finland on December 29, 2026",
+      "heading": "TOP TV Shows on Viaplay in Finland on January 2, 2027",
       "category": "tv shows",
       "platform": "Viaplay",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1633,11 +1412,11 @@
         },
         {
           "rank": 3,
-          "title": "Chicago Fire",
+          "title": "The Bridge",
           "tmdb": {
-            "id": 44006,
+            "id": 45016,
             "media_type": "tv",
-            "release_date": "2012-10-10"
+            "release_date": "2011-09-21"
           }
         },
         {
@@ -1651,11 +1430,11 @@
         },
         {
           "rank": 5,
-          "title": "The Bridge",
+          "title": "Chicago Fire",
           "tmdb": {
-            "id": 45016,
+            "id": 44006,
             "media_type": "tv",
-            "release_date": "2011-09-21"
+            "release_date": "2012-10-10"
           }
         },
         {
@@ -1707,14 +1486,23 @@
     },
     {
       "catalog_id": "skyshowtime.movies",
-      "heading": "TOP Movies on SkyShowtime in Finland on December 29, 2026",
+      "heading": "TOP Movies on SkyShowtime in Finland on January 2, 2027",
       "category": "movies",
       "platform": "SkyShowtime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Obsession",
+          "tmdb": {
+            "id": 1339713,
+            "media_type": "movie",
+            "release_date": "2026-05-13"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Jackass: Best and Last",
           "tmdb": {
             "id": 1612018,
@@ -1723,21 +1511,12 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "Scary Movie",
           "tmdb": {
             "id": 1273221,
             "media_type": "movie",
             "release_date": "2026-06-03"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Confinement",
-          "tmdb": {
-            "id": 1742458,
-            "media_type": "movie",
-            "release_date": "2026-09-01"
           }
         },
         {
@@ -1751,24 +1530,33 @@
         },
         {
           "rank": 5,
-          "title": "Session 9",
+          "title": "Old",
           "tmdb": {
-            "id": 10972,
+            "id": 631843,
             "media_type": "movie",
-            "release_date": "2001-08-10"
+            "release_date": "2021-07-21"
           }
         },
         {
           "rank": 6,
-          "title": "Significant Other",
+          "title": "Drunk Parents",
           "tmdb": {
-            "id": 901385,
+            "id": 369560,
             "media_type": "movie",
-            "release_date": "2022-10-06"
+            "release_date": "2019-02-08"
           }
         },
         {
           "rank": 7,
+          "title": "Confinement",
+          "tmdb": {
+            "id": 1742458,
+            "media_type": "movie",
+            "release_date": "2026-09-01"
+          }
+        },
+        {
+          "rank": 8,
           "title": "The Infernal Machine",
           "tmdb": {
             "id": 916605,
@@ -1777,40 +1565,31 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Brothers by Blood",
-          "tmdb": {
-            "id": 592656,
-            "media_type": "movie",
-            "release_date": "2021-01-22"
-          }
-        },
-        {
           "rank": 9,
-          "title": "Salting the Battlefield",
+          "title": "The Car: Road to Revenge",
           "tmdb": {
-            "id": 260339,
+            "id": 573560,
             "media_type": "movie",
-            "release_date": "2014-03-27"
+            "release_date": "2019-01-08"
           }
         },
         {
           "rank": 10,
-          "title": "Miami Vice",
+          "title": "Significant Other",
           "tmdb": {
-            "id": 82,
+            "id": 901385,
             "media_type": "movie",
-            "release_date": "2006-07-27"
+            "release_date": "2022-10-06"
           }
         }
       ]
     },
     {
       "catalog_id": "skyshowtime.series",
-      "heading": "TOP TV Shows on SkyShowtime in Finland on December 29, 2026",
+      "heading": "TOP TV Shows on SkyShowtime in Finland on January 2, 2027",
       "category": "tv shows",
       "platform": "SkyShowtime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1842,20 +1621,20 @@
         },
         {
           "rank": 4,
-          "title": "Yellowjackets",
-          "tmdb": {
-            "id": 117488,
-            "media_type": "tv",
-            "release_date": "2021-11-14"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Miami Vice",
           "tmdb": {
             "id": 1908,
             "media_type": "tv",
             "release_date": "1984-09-16"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Yellowjackets",
+          "tmdb": {
+            "id": 117488,
+            "media_type": "tv",
+            "release_date": "2021-11-14"
           }
         },
         {
@@ -1887,20 +1666,20 @@
         },
         {
           "rank": 9,
-          "title": "The Wargame",
-          "tmdb": {
-            "id": 330800,
-            "media_type": "tv",
-            "release_date": "2026-09-21"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Where the Sun Always Shines",
           "tmdb": {
             "id": 294405,
             "media_type": "tv",
             "release_date": "2025-11-10"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "The Irrational",
+          "tmdb": {
+            "id": 217211,
+            "media_type": "tv",
+            "release_date": "2023-09-25"
           }
         }
       ]

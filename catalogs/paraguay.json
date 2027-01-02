@@ -1,47 +1,29 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/paraguay/",
-  "page_title": "TOP 10 on Streaming in Paraguay on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Paraguay on January 2, 2027",
   "region": "paraguay",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:03:58.132982+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:24:44.596449+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Paraguay on December 29, 2026",
+      "heading": "TOP Movies on Netflix in Paraguay on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Give Me Some Sugah",
+          "title": "Sonic the Hedgehog 2",
           "tmdb": {
-            "id": 1559982,
+            "id": 675353,
             "media_type": "movie",
-            "release_date": "2026-12-16"
+            "release_date": "2022-03-30"
           }
         },
         {
           "rank": 2,
-          "title": "Superman",
-          "tmdb": {
-            "id": 1061474,
-            "media_type": "movie",
-            "release_date": "2025-07-09"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-          "tmdb": {
-            "id": 1457866,
-            "media_type": "movie",
-            "release_date": "2026-11-24"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Revenge",
           "tmdb": {
             "id": 1620334,
@@ -50,21 +32,39 @@
           }
         },
         {
+          "rank": 3,
+          "title": "Repentance",
+          "tmdb": {
+            "id": 80920,
+            "media_type": "movie",
+            "release_date": "2014-02-28"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Superman",
+          "tmdb": {
+            "id": 1061474,
+            "media_type": "movie",
+            "release_date": "2025-07-09"
+          }
+        },
+        {
           "rank": 5,
+          "title": "Give Me Some Sugah",
+          "tmdb": {
+            "id": 1559982,
+            "media_type": "movie",
+            "release_date": "2026-12-16"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Mission: Cross 2",
           "tmdb": {
             "id": 1579433,
             "media_type": "movie",
             "release_date": "2026-12-25"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Proxies",
-          "tmdb": {
-            "id": 1623160,
-            "media_type": "movie",
-            "release_date": "2026-12-11"
           }
         },
         {
@@ -78,11 +78,11 @@
         },
         {
           "rank": 8,
-          "title": "Bad Day",
+          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
           "tmdb": {
-            "id": 1515392,
+            "id": 1457866,
             "media_type": "movie",
-            "release_date": "2026-12-11"
+            "release_date": "2026-11-24"
           }
         },
         {
@@ -96,21 +96,21 @@
         },
         {
           "rank": 10,
-          "title": "March of the Jaguars",
+          "title": "Bad Day",
           "tmdb": {
-            "id": 1487852,
+            "id": 1515392,
             "media_type": "movie",
-            "release_date": "2026-10-16"
+            "release_date": "2026-12-11"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Paraguay on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in Paraguay on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -142,20 +142,20 @@
         },
         {
           "rank": 4,
+          "title": "The Åre Murders",
+          "tmdb": {
+            "id": 224021,
+            "media_type": "tv",
+            "release_date": "2025-02-06"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Purple Dahlia",
           "tmdb": {
             "id": 297430,
             "media_type": "tv",
             "release_date": "2026-12-24"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Million Dollar Secret: Mexico",
-          "tmdb": {
-            "id": 344510,
-            "media_type": "tv",
-            "release_date": "2026-12-18"
           }
         },
         {
@@ -178,39 +178,39 @@
         },
         {
           "rank": 8,
-          "title": "Raw",
+          "title": "Rick and Morty",
           "tmdb": {
-            "id": 4656,
+            "id": 60625,
             "media_type": "tv",
-            "release_date": "1993-01-11"
+            "release_date": "2013-12-02"
           }
         },
         {
           "rank": 9,
-          "title": "The Åre Murders",
-          "tmdb": {
-            "id": 224021,
-            "media_type": "tv",
-            "release_date": "2025-02-06"
-          }
-        },
-        {
-          "rank": 10,
           "title": "The Murder of JonBenét Ramsey",
           "tmdb": {
             "id": 270596,
             "media_type": "tv",
             "release_date": "2026-12-10"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Million Dollar Secret: Mexico",
+          "tmdb": {
+            "id": 344510,
+            "media_type": "tv",
+            "release_date": "2026-12-18"
+          }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in Paraguay on December 29, 2026",
+      "heading": "TOP Movies on HBO Max in Paraguay on January 2, 2027",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -224,24 +224,6 @@
         },
         {
           "rank": 2,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Resident Evil",
-          "tmdb": {
-            "id": 1423191,
-            "media_type": "movie",
-            "release_date": "2026-09-16"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
@@ -250,16 +232,25 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Practical Magic 2",
+          "rank": 3,
+          "title": "Harry Potter and the Philosopher's Stone",
           "tmdb": {
-            "id": 1302904,
+            "id": 671,
             "media_type": "movie",
-            "release_date": "2026-09-09"
+            "release_date": "2001-11-16"
           }
         },
         {
-          "rank": 6,
+          "rank": 4,
+          "title": "Resident Evil",
+          "tmdb": {
+            "id": 1423191,
+            "media_type": "movie",
+            "release_date": "2026-09-16"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
             "id": 672,
@@ -268,7 +259,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
             "id": 673,
@@ -277,40 +268,49 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 10,
+          "rank": 7,
           "title": "Harry Potter and the Goblet of Fire",
           "tmdb": {
             "id": 674,
             "media_type": "movie",
             "release_date": "2005-11-16"
           }
+        },
+        {
+          "rank": 8,
+          "title": "New Year's Eve",
+          "tmdb": {
+            "id": 62838,
+            "media_type": "movie",
+            "release_date": "2011-12-08"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Harry Potter and the Order of the Phoenix",
+          "tmdb": {
+            "id": 675,
+            "media_type": "movie",
+            "release_date": "2007-07-08"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Harry Potter and the Half-Blood Prince",
+          "tmdb": {
+            "id": 767,
+            "media_type": "movie",
+            "release_date": "2009-07-15"
+          }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in Paraguay on December 29, 2026",
+      "heading": "TOP TV Shows on HBO Max in Paraguay on January 2, 2027",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -342,33 +342,6 @@
         },
         {
           "rank": 4,
-          "title": "The Gilded Age",
-          "tmdb": {
-            "id": 81723,
-            "media_type": "tv",
-            "release_date": "2022-01-24"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Georgie & Mandy's First Marriage",
-          "tmdb": {
-            "id": 243875,
-            "media_type": "tv",
-            "release_date": "2024-10-17"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Dragon Ball Super: Beerus",
-          "tmdb": {
-            "id": 312359,
-            "media_type": "tv",
-            "release_date": "2026-10-11"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Leyla",
           "tmdb": {
             "id": 259812,
@@ -377,7 +350,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 5,
           "title": "Wild Heart",
           "tmdb": {
             "id": 231503,
@@ -386,31 +359,58 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Harry Potter: Wizards of Baking",
+          "rank": 6,
+          "title": "Making Magic",
           "tmdb": {
-            "id": 254514,
+            "id": 346891,
             "media_type": "tv",
-            "release_date": "2024-11-14"
+            "release_date": "2026-12-28"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Georgie & Mandy's First Marriage",
+          "tmdb": {
+            "id": 243875,
+            "media_type": "tv",
+            "release_date": "2024-10-17"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Gilded Age",
+          "tmdb": {
+            "id": 81723,
+            "media_type": "tv",
+            "release_date": "2022-01-24"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Line of Fire",
+          "tmdb": {
+            "id": 321958,
+            "media_type": "tv",
+            "release_date": "2026-09-21"
           }
         },
         {
           "rank": 10,
-          "title": "Dune: Prophecy",
+          "title": "Next Level Chef",
           "tmdb": {
-            "id": 90228,
+            "id": 129500,
             "media_type": "tv",
-            "release_date": "2024-11-17"
+            "release_date": "2022-01-02"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in Paraguay on December 29, 2026",
+      "heading": "TOP Movies on Disney+ in Paraguay on January 2, 2027",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -442,24 +442,6 @@
         },
         {
           "rank": 4,
-          "title": "The Dog Stars",
-          "tmdb": {
-            "id": 1384216,
-            "media_type": "movie",
-            "release_date": "2026-08-26"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Avengers: Endgame",
-          "tmdb": {
-            "id": 299534,
-            "media_type": "movie",
-            "release_date": "2019-04-24"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Avengers: Infinity War",
           "tmdb": {
             "id": 299536,
@@ -468,12 +450,30 @@
           }
         },
         {
-          "rank": 7,
-          "title": "When the World Stands Still",
+          "rank": 5,
+          "title": "Top Gun: Maverick",
           "tmdb": {
-            "id": 1861774,
+            "id": 361743,
             "media_type": "movie",
-            "release_date": "2026-11-27"
+            "release_date": "2022-05-21"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Avengers: Endgame",
+          "tmdb": {
+            "id": 299534,
+            "media_type": "movie",
+            "release_date": "2019-04-24"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Avengers: Endgame",
+          "tmdb": {
+            "id": 299534,
+            "media_type": "movie",
+            "release_date": "2019-04-24"
           }
         },
         {
@@ -487,30 +487,30 @@
         },
         {
           "rank": 9,
+          "title": "The Dog Stars",
+          "tmdb": {
+            "id": 1384216,
+            "media_type": "movie",
+            "release_date": "2026-08-26"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Deadpool & Wolverine",
           "tmdb": {
             "id": 533535,
             "media_type": "movie",
             "release_date": "2024-07-24"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Avengers: Endgame",
-          "tmdb": {
-            "id": 299534,
-            "media_type": "movie",
-            "release_date": "2019-04-24"
-          }
         }
       ]
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in Paraguay on December 29, 2026",
+      "heading": "TOP TV Shows on Disney+ in Paraguay on January 2, 2027",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -529,51 +529,6 @@
         },
         {
           "rank": 3,
-          "title": "About Us",
-          "tmdb": {
-            "id": 156776,
-            "media_type": "tv",
-            "release_date": "2017-07-31"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Loki",
-          "tmdb": {
-            "id": 84958,
-            "media_type": "tv",
-            "release_date": "2021-06-09"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "VisionQuest",
-          "tmdb": {
-            "id": 213375,
-            "media_type": "tv",
-            "release_date": "2026-10-13"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Percy Jackson and the Olympians",
-          "tmdb": {
-            "id": 103540,
-            "media_type": "tv",
-            "release_date": "2023-12-19"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Killings at Parrish Station",
-          "tmdb": {
-            "id": 301284,
-            "media_type": "tv",
-            "release_date": "2026-06-24"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Only Murders in the Building",
           "tmdb": {
             "id": 107113,
@@ -582,31 +537,76 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Remarried Empress",
+          "rank": 4,
+          "title": "About Us",
           "tmdb": {
-            "id": 279246,
+            "id": 156776,
             "media_type": "tv",
-            "release_date": "2026-11-03"
+            "release_date": "2017-07-31"
           }
         },
         {
-          "rank": 10,
+          "rank": 5,
+          "title": "Loki",
+          "tmdb": {
+            "id": 84958,
+            "media_type": "tv",
+            "release_date": "2021-06-09"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "¿Volverías con tu ex?",
+          "tmdb": {
+            "id": 228686,
+            "media_type": "tv",
+            "release_date": "2016-01-19"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Bluey",
+          "tmdb": {
+            "id": 82728,
+            "media_type": "tv",
+            "release_date": "2018-10-01"
+          }
+        },
+        {
+          "rank": 8,
           "title": "The Simpsons",
           "tmdb": {
             "id": 456,
             "media_type": "tv",
             "release_date": "1989-12-17"
           }
+        },
+        {
+          "rank": 9,
+          "title": "VisionQuest",
+          "tmdb": {
+            "id": 213375,
+            "media_type": "tv",
+            "release_date": "2026-10-13"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Bluey Compilations",
+          "tmdb": {
+            "id": 328337,
+            "media_type": "tv",
+            "release_date": "2026-07-02"
+          }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in Paraguay on December 29, 2026",
+      "heading": "TOP Movies on Amazon Prime in Paraguay on January 2, 2027",
       "category": "movies",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -620,6 +620,33 @@
         },
         {
           "rank": 2,
+          "title": "Weekend in Taipei",
+          "tmdb": {
+            "id": 1167271,
+            "media_type": "movie",
+            "release_date": "2024-09-19"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Project Hail Mary",
+          "tmdb": {
+            "id": 687163,
+            "media_type": "movie",
+            "release_date": "2026-03-15"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Materialists",
+          "tmdb": {
+            "id": 1136867,
+            "media_type": "movie",
+            "release_date": "2025-06-12"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Runner",
           "tmdb": {
             "id": 1377237,
@@ -628,7 +655,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 6,
           "title": "57 Seconds",
           "tmdb": {
             "id": 937249,
@@ -637,52 +664,7 @@
           }
         },
         {
-          "rank": 4,
-          "title": "The Invite",
-          "tmdb": {
-            "id": 950028,
-            "media_type": "movie",
-            "release_date": "2026-06-25"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "The Man with the Bag",
-          "tmdb": {
-            "id": 1137888,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Karate Kid: Legends",
-          "tmdb": {
-            "id": 1011477,
-            "media_type": "movie",
-            "release_date": "2025-05-08"
-          }
-        },
-        {
           "rank": 7,
-          "title": "Sacrifice",
-          "tmdb": {
-            "id": 1284186,
-            "media_type": "movie",
-            "release_date": "2026-08-12"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Spa Weekend",
-          "tmdb": {
-            "id": 1341138,
-            "media_type": "movie",
-            "release_date": "2026-08-20"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Harry Potter and the Philosopher's Stone",
           "tmdb": {
             "id": 671,
@@ -691,35 +673,44 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Harry Potter and the Chamber of Secrets",
+          "rank": 8,
+          "title": "Karate Kid: Legends",
           "tmdb": {
-            "id": 672,
+            "id": 1011477,
             "media_type": "movie",
-            "release_date": "2002-11-13"
+            "release_date": "2025-05-08"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Man with the Bag",
+          "tmdb": {
+            "id": 1137888,
+            "media_type": "movie",
+            "release_date": "2026-12-02"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "The Invite",
+          "tmdb": {
+            "id": 950028,
+            "media_type": "movie",
+            "release_date": "2026-06-25"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in Paraguay on December 29, 2026",
+      "heading": "TOP TV Shows on Amazon Prime in Paraguay on January 2, 2027",
       "category": "tv shows",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Maxton Hall - The World Between Us",
-          "tmdb": {
-            "id": 250670,
-            "media_type": "tv",
-            "release_date": "2024-05-09"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Beast Games",
           "tmdb": {
             "id": 249522,
@@ -728,16 +719,16 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Avenida Brasil",
+          "rank": 2,
+          "title": "Maxton Hall - The World Between Us",
           "tmdb": {
-            "id": 45815,
+            "id": 250670,
             "media_type": "tv",
-            "release_date": "2012-03-26"
+            "release_date": "2024-05-09"
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Yo soy Betty, la fea",
           "tmdb": {
             "id": 16286,
@@ -746,7 +737,25 @@
           }
         },
         {
+          "rank": 4,
+          "title": "Avenida Brasil",
+          "tmdb": {
+            "id": 45815,
+            "media_type": "tv",
+            "release_date": "2012-03-26"
+          }
+        },
+        {
           "rank": 5,
+          "title": "The Five Star Weekend",
+          "tmdb": {
+            "id": 283151,
+            "media_type": "tv",
+            "release_date": "2026-07-09"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Nine to Six",
           "tmdb": {
             "id": 310209,
@@ -755,21 +764,12 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "Off Campus",
           "tmdb": {
             "id": 273240,
             "media_type": "tv",
             "release_date": "2026-05-13"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Campus Drivers",
-          "tmdb": {
-            "id": 303044,
-            "media_type": "tv",
-            "release_date": "2026-11-06"
           }
         },
         {
@@ -783,30 +783,30 @@
         },
         {
           "rank": 9,
-          "title": "Sacred Jewel",
+          "title": "Love in Disguise",
           "tmdb": {
-            "id": 258862,
+            "id": 303745,
             "media_type": "tv",
-            "release_date": "2026-12-05"
+            "release_date": "2026-10-19"
           }
         },
         {
           "rank": 10,
-          "title": "The Chosen",
+          "title": "Reacher",
           "tmdb": {
-            "id": 85077,
+            "id": 108978,
             "media_type": "tv",
-            "release_date": "2019-04-21"
+            "release_date": "2022-02-03"
           }
         }
       ]
     },
     {
       "catalog_id": "paramount.movies",
-      "heading": "TOP Movies on Paramount+ in Paraguay on December 29, 2026",
+      "heading": "TOP Movies on Paramount+ in Paraguay on January 2, 2027",
       "category": "movies",
       "platform": "Paramount+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -829,11 +829,11 @@
         },
         {
           "rank": 3,
-          "title": "Off the Grid",
+          "title": "Drive Through Fire",
           "tmdb": {
-            "id": 1371151,
+            "id": 1378742,
             "media_type": "movie",
-            "release_date": "2025-06-27"
+            "release_date": "2026-09-11"
           }
         },
         {
@@ -847,42 +847,6 @@
         },
         {
           "rank": 5,
-          "title": "Oscar Shaw",
-          "tmdb": {
-            "id": 1601243,
-            "media_type": "movie",
-            "release_date": "2026-01-09"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Courier",
-          "tmdb": {
-            "id": 522241,
-            "media_type": "movie",
-            "release_date": "2020-01-24"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Drive Through Fire",
-          "tmdb": {
-            "id": 1378742,
-            "media_type": "movie",
-            "release_date": "2026-09-11"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "The 12 Dates of Christmas",
-          "tmdb": {
-            "id": 1600653,
-            "media_type": "movie",
-            "release_date": "2026-12-31"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Scary Movie",
           "tmdb": {
             "id": 1273221,
@@ -891,22 +855,58 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Exit 8",
+          "rank": 6,
+          "title": "Oscar Shaw",
           "tmdb": {
-            "id": 1408208,
+            "id": 1601243,
             "media_type": "movie",
-            "release_date": "2025-08-03"
+            "release_date": "2026-01-09"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Off the Grid",
+          "tmdb": {
+            "id": 1371151,
+            "media_type": "movie",
+            "release_date": "2025-06-27"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Courier",
+          "tmdb": {
+            "id": 522241,
+            "media_type": "movie",
+            "release_date": "2020-01-24"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Tuner",
+          "tmdb": {
+            "id": 1340206,
+            "media_type": "movie",
+            "release_date": "2026-05-21"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "The 12 Dates of Christmas",
+          "tmdb": {
+            "id": 1600653,
+            "media_type": "movie",
+            "release_date": "2026-12-31"
           }
         }
       ]
     },
     {
       "catalog_id": "paramount.series",
-      "heading": "TOP TV Shows on Paramount+ in Paraguay on December 29, 2026",
+      "heading": "TOP TV Shows on Paramount+ in Paraguay on January 2, 2027",
       "category": "tv shows",
       "platform": "Paramount+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -929,60 +929,6 @@
         },
         {
           "rank": 3,
-          "title": "South Park",
-          "tmdb": {
-            "id": 2190,
-            "media_type": "tv",
-            "release_date": "1997-08-13"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "MobLand",
-          "tmdb": {
-            "id": 247718,
-            "media_type": "tv",
-            "release_date": "2025-03-30"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Yellowstone",
-          "tmdb": {
-            "id": 73586,
-            "media_type": "tv",
-            "release_date": "2018-06-20"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Dexter",
-          "tmdb": {
-            "id": 1405,
-            "media_type": "tv",
-            "release_date": "2006-10-01"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Sheriff Country",
-          "tmdb": {
-            "id": 253391,
-            "media_type": "tv",
-            "release_date": "2025-10-17"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Marshals",
-          "tmdb": {
-            "id": 290856,
-            "media_type": "tv",
-            "release_date": "2026-03-01"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Dexter: Resurrection",
           "tmdb": {
             "id": 259909,
@@ -991,22 +937,76 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 4,
+          "title": "South Park",
+          "tmdb": {
+            "id": 2190,
+            "media_type": "tv",
+            "release_date": "1997-08-13"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "MobLand",
+          "tmdb": {
+            "id": 247718,
+            "media_type": "tv",
+            "release_date": "2025-03-30"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Yellowstone",
+          "tmdb": {
+            "id": 73586,
+            "media_type": "tv",
+            "release_date": "2018-06-20"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Dexter",
+          "tmdb": {
+            "id": 1405,
+            "media_type": "tv",
+            "release_date": "2006-10-01"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Lioness",
           "tmdb": {
             "id": 113962,
             "media_type": "tv",
             "release_date": "2023-07-23"
           }
+        },
+        {
+          "rank": 9,
+          "title": "Marshals",
+          "tmdb": {
+            "id": 290856,
+            "media_type": "tv",
+            "release_date": "2026-03-01"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Sheriff Country",
+          "tmdb": {
+            "id": 253391,
+            "media_type": "tv",
+            "release_date": "2025-10-17"
+          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Paraguay on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Paraguay on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1020,24 +1020,6 @@
         },
         {
           "rank": 2,
-          "title": "Way of the Warrior Kid",
-          "tmdb": {
-            "id": 1280115,
-            "media_type": "movie",
-            "release_date": "2026-11-24"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Spider-Man: Far from Home",
-          "tmdb": {
-            "id": 429617,
-            "media_type": "movie",
-            "release_date": "2019-06-28"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Mayday",
           "tmdb": {
             "id": 1137844,
@@ -1046,21 +1028,39 @@
           }
         },
         {
-          "rank": 5,
-          "title": "The Proposal",
+          "rank": 3,
+          "title": "Way of the Warrior Kid",
           "tmdb": {
-            "id": 18240,
+            "id": 1280115,
             "media_type": "movie",
-            "release_date": "2009-06-02"
+            "release_date": "2026-11-24"
           }
         },
         {
-          "rank": 6,
+          "rank": 4,
+          "title": "Matchbox the Movie",
+          "tmdb": {
+            "id": 1148365,
+            "media_type": "movie",
+            "release_date": "2026-10-05"
+          }
+        },
+        {
+          "rank": 5,
           "title": "The Gorge",
           "tmdb": {
             "id": 950396,
             "media_type": "movie",
             "release_date": "2025-02-13"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "The Proposal",
+          "tmdb": {
+            "id": 18240,
+            "media_type": "movie",
+            "release_date": "2009-06-02"
           }
         },
         {
@@ -1074,57 +1074,57 @@
         },
         {
           "rank": 8,
-          "title": "Snoopy Presents: 12 Days of Snoopy",
-          "tmdb": {
-            "id": 1780407,
-            "media_type": "movie",
-            "release_date": "2026-11-12"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Matchbox the Movie",
-          "tmdb": {
-            "id": 1148365,
-            "media_type": "movie",
-            "release_date": "2026-10-05"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Greyhound",
           "tmdb": {
             "id": 516486,
             "media_type": "movie",
             "release_date": "2020-07-09"
           }
+        },
+        {
+          "rank": 9,
+          "title": "Sherlock Holmes",
+          "tmdb": {
+            "id": 10528,
+            "media_type": "movie",
+            "release_date": "2009-12-23"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Ready Player One",
+          "tmdb": {
+            "id": 333339,
+            "media_type": "movie",
+            "release_date": "2018-03-28"
+          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Paraguay on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Paraguay on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Nocturne",
-          "tmdb": {
-            "id": 292741,
-            "media_type": "tv",
-            "release_date": "2026-10-29"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Ted Lasso",
           "tmdb": {
             "id": 97546,
             "media_type": "tv",
             "release_date": "2020-08-14"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Nocturne",
+          "tmdb": {
+            "id": 292741,
+            "media_type": "tv",
+            "release_date": "2026-10-29"
           }
         },
         {
@@ -1138,6 +1138,15 @@
         },
         {
           "rank": 4,
+          "title": "Stick",
+          "tmdb": {
+            "id": 248830,
+            "media_type": "tv",
+            "release_date": "2025-06-03"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Silo",
           "tmdb": {
             "id": 125988,
@@ -1146,7 +1155,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "Severance",
           "tmdb": {
             "id": 95396,
@@ -1155,21 +1164,12 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "Timberlake",
           "tmdb": {
             "id": 343253,
             "media_type": "tv",
             "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Stick",
-          "tmdb": {
-            "id": 248830,
-            "media_type": "tv",
-            "release_date": "2025-06-03"
           }
         },
         {
@@ -1203,10 +1203,10 @@
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Paraguay on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Paraguay on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1220,15 +1220,6 @@
         },
         {
           "rank": 2,
-          "title": "Heart of the Beast",
-          "tmdb": {
-            "id": 1263337,
-            "media_type": "movie",
-            "release_date": "2026-09-23"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Obsession",
           "tmdb": {
             "id": 1339713,
@@ -1237,25 +1228,16 @@
           }
         },
         {
+          "rank": 3,
+          "title": "Heart of the Beast",
+          "tmdb": {
+            "id": 1263337,
+            "media_type": "movie",
+            "release_date": "2026-09-23"
+          }
+        },
+        {
           "rank": 4,
-          "title": "Fall 2: Deadpoint",
-          "tmdb": {
-            "id": 1101412,
-            "media_type": "movie",
-            "release_date": "2026-09-01"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "The Wolf of Wall Street",
-          "tmdb": {
-            "id": 106646,
-            "media_type": "movie",
-            "release_date": "2013-12-25"
-          }
-        },
-        {
-          "rank": 6,
           "title": "The Invite",
           "tmdb": {
             "id": 950028,
@@ -1264,98 +1246,71 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Richest Woman in the World",
+          "rank": 5,
+          "title": "Ebenezer",
           "tmdb": {
-            "id": 1309725,
+            "id": 1567605,
             "media_type": "movie",
-            "release_date": "2025-10-29"
+            "release_date": "2026-11-11"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Batman: Knightfall Part 2: Knightquest",
+          "tmdb": {
+            "id": 1389765,
+            "media_type": "movie",
+            "release_date": "2026-12-15"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Street Fighter",
+          "tmdb": {
+            "id": 1153576,
+            "media_type": "movie",
+            "release_date": "2026-10-13"
           }
         },
         {
           "rank": 8,
-          "title": "Santa Sangre",
+          "title": "Made in Italy",
           "tmdb": {
-            "id": 19236,
+            "id": 659991,
             "media_type": "movie",
-            "release_date": "1989-11-24"
+            "release_date": "2020-07-09"
           }
         },
         {
           "rank": 9,
-          "title": "Disclosure Day",
+          "title": "Dune",
           "tmdb": {
-            "id": 1275779,
+            "id": 438631,
             "media_type": "movie",
-            "release_date": "2026-06-10"
+            "release_date": "2021-09-15"
           }
         },
         {
           "rank": 10,
-          "title": "Dune: Part Two",
+          "title": "Flow",
           "tmdb": {
-            "id": 693134,
+            "id": 823219,
             "media_type": "movie",
-            "release_date": "2024-02-27"
+            "release_date": "2024-08-29"
           }
         }
       ]
     },
     {
       "catalog_id": "claro-video.movies",
-      "heading": "TOP Movies on Claro Video in Paraguay on December 29, 2026",
+      "heading": "TOP Movies on Claro Video in Paraguay on January 2, 2027",
       "category": "movies",
       "platform": "Claro Video",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "How the Grinch Stole Christmas",
-          "tmdb": {
-            "id": 8871,
-            "media_type": "movie",
-            "release_date": "2000-11-17"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "The Grinch",
-          "tmdb": {
-            "id": 360920,
-            "media_type": "movie",
-            "release_date": "2018-11-08"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "The Garfield Movie",
-          "tmdb": {
-            "id": 748783,
-            "media_type": "movie",
-            "release_date": "2024-04-30"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "The Polar Express",
-          "tmdb": {
-            "id": 5255,
-            "media_type": "movie",
-            "release_date": "2004-11-10"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Fred Claus",
-          "tmdb": {
-            "id": 5375,
-            "media_type": "movie",
-            "release_date": "2007-11-09"
-          }
-        },
-        {
-          "rank": 6,
           "title": "The Super Mario Bros. Movie",
           "tmdb": {
             "id": 502356,
@@ -1364,7 +1319,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 2,
           "title": "Coraline",
           "tmdb": {
             "id": 14836,
@@ -1373,40 +1328,85 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Despicable Me 3",
+          "rank": 3,
+          "title": "Hotel Transylvania 2",
           "tmdb": {
-            "id": 324852,
+            "id": 159824,
             "media_type": "movie",
-            "release_date": "2017-06-15"
+            "release_date": "2015-09-21"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Migration",
+          "tmdb": {
+            "id": 940551,
+            "media_type": "movie",
+            "release_date": "2023-12-06"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "The Lego Movie 2: The Second Part",
+          "tmdb": {
+            "id": 280217,
+            "media_type": "movie",
+            "release_date": "2019-02-06"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Shrek the Third",
+          "tmdb": {
+            "id": 810,
+            "media_type": "movie",
+            "release_date": "2007-05-17"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "How to Train Your Dragon 2",
+          "tmdb": {
+            "id": 82702,
+            "media_type": "movie",
+            "release_date": "2014-06-05"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Shrek Forever After",
+          "tmdb": {
+            "id": 10192,
+            "media_type": "movie",
+            "release_date": "2010-05-16"
           }
         },
         {
           "rank": 9,
-          "title": "Kung Fu Panda",
+          "title": "Rango",
           "tmdb": {
-            "id": 9502,
+            "id": 44896,
             "media_type": "movie",
-            "release_date": "2008-06-04"
+            "release_date": "2011-03-02"
           }
         },
         {
           "rank": 10,
-          "title": "Spider-Man: Into the Spider-Verse",
+          "title": "Dora and the Lost City of Gold",
           "tmdb": {
-            "id": 324857,
+            "id": 499701,
             "media_type": "movie",
-            "release_date": "2018-12-06"
+            "release_date": "2019-08-08"
           }
         }
       ]
     },
     {
       "catalog_id": "claro-video.series",
-      "heading": "TOP TV Shows on Claro Video in Paraguay on December 29, 2026",
+      "heading": "TOP TV Shows on Claro Video in Paraguay on January 2, 2027",
       "category": "tv shows",
       "platform": "Claro Video",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {

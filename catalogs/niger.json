@@ -1,83 +1,74 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/niger/",
-  "page_title": "TOP 10 on Streaming in Niger on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Niger on January 2, 2027",
   "region": "niger",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:03:13.838442+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:24:25.048042+00:00",
   "charts": [
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Niger on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Niger on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Way of the Warrior Kid",
+          "title": "Catch Me If You Can",
           "tmdb": {
-            "id": 1280115,
+            "id": 640,
             "media_type": "movie",
-            "release_date": "2026-11-24"
+            "release_date": "2002-12-16"
           }
         },
         {
           "rank": 2,
-          "title": "Sunshine",
+          "title": "Sherlock Holmes",
           "tmdb": {
-            "id": 1272,
+            "id": 10528,
             "media_type": "movie",
-            "release_date": "2007-04-05"
+            "release_date": "2009-12-23"
           }
         },
         {
           "rank": 3,
-          "title": "Mayday",
+          "title": "The Family Plan 2",
           "tmdb": {
-            "id": 1137844,
+            "id": 1363123,
             "media_type": "movie",
-            "release_date": "2026-09-03"
+            "release_date": "2025-11-11"
           }
         },
         {
           "rank": 4,
-          "title": "Mamma Mia!",
+          "title": "Wolfs",
           "tmdb": {
-            "id": 11631,
+            "id": 877817,
             "media_type": "movie",
-            "release_date": "2008-07-03"
+            "release_date": "2024-09-20"
           }
         },
         {
           "rank": 5,
-          "title": "The Accountant",
+          "title": "The Family Plan",
           "tmdb": {
-            "id": 302946,
+            "id": 1029575,
             "media_type": "movie",
-            "release_date": "2016-10-13"
+            "release_date": "2023-12-14"
           }
         },
         {
           "rank": 6,
-          "title": "The Proposal",
+          "title": "It's Christmastime Again, Charlie Brown",
           "tmdb": {
-            "id": 18240,
+            "id": 23998,
             "media_type": "movie",
-            "release_date": "2009-06-02"
+            "release_date": "1992-11-27"
           }
         },
         {
           "rank": 7,
-          "title": "Tetris",
-          "tmdb": {
-            "id": 726759,
-            "media_type": "movie",
-            "release_date": "2023-03-15"
-          }
-        },
-        {
-          "rank": 8,
           "title": "The Instigators",
           "tmdb": {
             "id": 1059064,
@@ -86,31 +77,40 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Spider-Man: Far from Home",
-          "tmdb": {
-            "id": 429617,
-            "media_type": "movie",
-            "release_date": "2019-06-28"
-          }
-        },
-        {
-          "rank": 10,
+          "rank": 8,
           "title": "Matchbox the Movie",
           "tmdb": {
             "id": 1148365,
             "media_type": "movie",
             "release_date": "2026-10-05"
           }
+        },
+        {
+          "rank": 9,
+          "title": "Way of the Warrior Kid",
+          "tmdb": {
+            "id": 1280115,
+            "media_type": "movie",
+            "release_date": "2026-11-24"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "The Proposal",
+          "tmdb": {
+            "id": 18240,
+            "media_type": "movie",
+            "release_date": "2009-06-02"
+          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Niger on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Niger on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -124,6 +124,15 @@
         },
         {
           "rank": 2,
+          "title": "Bad Monkey",
+          "tmdb": {
+            "id": 130853,
+            "media_type": "tv",
+            "release_date": "2024-08-13"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Nocturne",
           "tmdb": {
             "id": 292741,
@@ -132,34 +141,16 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Your Friends & Neighbors",
-          "tmdb": {
-            "id": 241609,
-            "media_type": "tv",
-            "release_date": "2025-04-10"
-          }
-        },
-        {
           "rank": 4,
-          "title": "See",
+          "title": "Dope Thief",
           "tmdb": {
-            "id": 80752,
+            "id": 209876,
             "media_type": "tv",
-            "release_date": "2019-11-01"
+            "release_date": "2025-03-13"
           }
         },
         {
           "rank": 5,
-          "title": "Widow's Bay",
-          "tmdb": {
-            "id": 270476,
-            "media_type": "tv",
-            "release_date": "2026-04-28"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Ted Lasso",
           "tmdb": {
             "id": 97546,
@@ -168,7 +159,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "Invasion",
           "tmdb": {
             "id": 127235,
@@ -177,7 +168,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "For All Mankind",
           "tmdb": {
             "id": 87917,
@@ -186,35 +177,98 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Last Frontier",
+          "rank": 8,
+          "title": "Truth Be Told",
           "tmdb": {
-            "id": 221079,
+            "id": 80054,
             "media_type": "tv",
-            "release_date": "2025-10-09"
+            "release_date": "2019-12-06"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Liaison",
+          "tmdb": {
+            "id": 128066,
+            "media_type": "tv",
+            "release_date": "2023-02-24"
           }
         },
         {
           "rank": 10,
-          "title": "Swagger",
+          "title": "Lucky",
           "tmdb": {
-            "id": 94245,
+            "id": 278624,
             "media_type": "tv",
-            "release_date": "2021-10-29"
+            "release_date": "2026-07-14"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Niger on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Niger on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "The Conjuring: Last Rites",
+          "tmdb": {
+            "id": 1038392,
+            "media_type": "movie",
+            "release_date": "2025-09-03"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Dune - The Real Story",
+          "tmdb": {
+            "id": 1808250,
+            "media_type": "movie",
+            "release_date": "2026-12-07"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "The Lord of the Rings: The Return of the King",
+          "tmdb": {
+            "id": 122,
+            "media_type": "movie",
+            "release_date": "2003-12-17"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Those Who Wish Me Dead",
+          "tmdb": {
+            "id": 578701,
+            "media_type": "movie",
+            "release_date": "2021-05-05"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Revolutionary Road",
+          "tmdb": {
+            "id": 4148,
+            "media_type": "movie",
+            "release_date": "2008-12-19"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "The Lord of the Rings: The Two Towers",
+          "tmdb": {
+            "id": 121,
+            "media_type": "movie",
+            "release_date": "2002-12-18"
+          }
+        },
+        {
+          "rank": 7,
           "title": "The Lord of the Rings: The Fellowship of the Ring",
           "tmdb": {
             "id": 120,
@@ -223,7 +277,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 8,
           "title": "Focus",
           "tmdb": {
             "id": 256591,
@@ -232,25 +286,7 @@
           }
         },
         {
-          "rank": 3,
-          "title": "The Dark Knight Rises",
-          "tmdb": {
-            "id": 49026,
-            "media_type": "movie",
-            "release_date": "2012-07-17"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Last Holiday",
-          "tmdb": {
-            "id": 17379,
-            "media_type": "movie",
-            "release_date": "2006-01-13"
-          }
-        },
-        {
-          "rank": 5,
+          "rank": 9,
           "title": "The Woman King",
           "tmdb": {
             "id": 724495,
@@ -259,48 +295,12 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Fast X",
-          "tmdb": {
-            "id": 385687,
-            "media_type": "movie",
-            "release_date": "2023-05-17"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Aquaman",
-          "tmdb": {
-            "id": 297802,
-            "media_type": "movie",
-            "release_date": "2018-12-07"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Fifty Shades Freed",
-          "tmdb": {
-            "id": 337167,
-            "media_type": "movie",
-            "release_date": "2018-01-17"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "The Hangover",
-          "tmdb": {
-            "id": 18785,
-            "media_type": "movie",
-            "release_date": "2009-06-02"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Bullet Train",
+          "title": "The Dark Knight Rises",
           "tmdb": {
-            "id": 718930,
+            "id": 49026,
             "media_type": "movie",
-            "release_date": "2022-08-03"
+            "release_date": "2012-07-17"
           }
         }
       ]

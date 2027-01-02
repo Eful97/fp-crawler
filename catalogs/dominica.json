@@ -1,16 +1,16 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/dominica/",
-  "page_title": "TOP 10 on Streaming in Dominica on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Dominica on January 2, 2027",
   "region": "dominica",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T21:58:14.557111+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:22:50.583339+00:00",
   "charts": [
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in Dominica on December 29, 2026",
+      "heading": "TOP Movies on Disney+ in Dominica on January 2, 2027",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -33,15 +33,6 @@
         },
         {
           "rank": 3,
-          "title": "The Avengers",
-          "tmdb": {
-            "id": 24428,
-            "media_type": "movie",
-            "release_date": "2012-04-25"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Avengers: Endgame",
           "tmdb": {
             "id": 299534,
@@ -50,25 +41,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Deadpool & Wolverine",
-          "tmdb": {
-            "id": 533535,
-            "media_type": "movie",
-            "release_date": "2024-07-24"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Fantastic 4: First Steps",
-          "tmdb": {
-            "id": 617126,
-            "media_type": "movie",
-            "release_date": "2025-07-23"
-          }
-        },
-        {
-          "rank": 7,
+          "rank": 4,
           "title": "Ratatouille",
           "tmdb": {
             "id": 2062,
@@ -77,16 +50,25 @@
           }
         },
         {
-          "rank": 8,
-          "title": "The Dog Stars",
+          "rank": 5,
+          "title": "The Avengers",
           "tmdb": {
-            "id": 1384216,
+            "id": 24428,
             "media_type": "movie",
-            "release_date": "2026-08-26"
+            "release_date": "2012-04-25"
           }
         },
         {
-          "rank": 9,
+          "rank": 6,
+          "title": "Deadpool & Wolverine",
+          "tmdb": {
+            "id": 533535,
+            "media_type": "movie",
+            "release_date": "2024-07-24"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Avengers: Age of Ultron",
           "tmdb": {
             "id": 99861,
@@ -95,22 +77,40 @@
           }
         },
         {
-          "rank": 10,
-          "title": "The Grinch",
+          "rank": 8,
+          "title": "Iron Man",
           "tmdb": {
-            "id": 360920,
+            "id": 1726,
             "media_type": "movie",
-            "release_date": "2018-11-08"
+            "release_date": "2008-04-30"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Fantastic 4: First Steps",
+          "tmdb": {
+            "id": 617126,
+            "media_type": "movie",
+            "release_date": "2025-07-23"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Captain America: Civil War",
+          "tmdb": {
+            "id": 271110,
+            "media_type": "movie",
+            "release_date": "2016-04-27"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in Dominica on December 29, 2026",
+      "heading": "TOP TV Shows on Disney+ in Dominica on January 2, 2027",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -133,33 +133,6 @@
         },
         {
           "rank": 3,
-          "title": "The Remarried Empress",
-          "tmdb": {
-            "id": 279246,
-            "media_type": "tv",
-            "release_date": "2026-11-03"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "VisionQuest",
-          "tmdb": {
-            "id": 213375,
-            "media_type": "tv",
-            "release_date": "2026-10-13"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Percy Jackson and the Olympians",
-          "tmdb": {
-            "id": 103540,
-            "media_type": "tv",
-            "release_date": "2023-12-19"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Bluey",
           "tmdb": {
             "id": 82728,
@@ -168,25 +141,34 @@
           }
         },
         {
+          "rank": 4,
+          "title": "The Remarried Empress",
+          "tmdb": {
+            "id": 279246,
+            "media_type": "tv",
+            "release_date": "2026-11-03"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Bluey Compilations",
+          "tmdb": {
+            "id": 328337,
+            "media_type": "tv",
+            "release_date": "2026-07-02"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "VisionQuest",
+          "tmdb": {
+            "id": 213375,
+            "media_type": "tv",
+            "release_date": "2026-10-13"
+          }
+        },
+        {
           "rank": 7,
-          "title": "Tokyo Revengers",
-          "tmdb": {
-            "id": 105009,
-            "media_type": "tv",
-            "release_date": "2021-04-11"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Malcolm in the Middle",
-          "tmdb": {
-            "id": 2004,
-            "media_type": "tv",
-            "release_date": "2000-01-09"
-          }
-        },
-        {
-          "rank": 9,
           "title": "The Simpsons",
           "tmdb": {
             "id": 456,
@@ -195,35 +177,80 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Bluey Compilations",
+          "rank": 8,
+          "title": "Percy Jackson and the Olympians",
           "tmdb": {
-            "id": 328337,
+            "id": 103540,
             "media_type": "tv",
-            "release_date": "2026-07-02"
+            "release_date": "2023-12-19"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Malcolm in the Middle",
+          "tmdb": {
+            "id": 2004,
+            "media_type": "tv",
+            "release_date": "2000-01-09"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Miraculous: Tales of Ladybug & Cat Noir",
+          "tmdb": {
+            "id": 65334,
+            "media_type": "tv",
+            "release_date": "2015-10-19"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Dominica on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Dominica on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Killers of the Flower Moon",
+          "title": "Catch Me If You Can",
           "tmdb": {
-            "id": 466420,
+            "id": 640,
             "media_type": "movie",
-            "release_date": "2023-10-18"
+            "release_date": "2002-12-16"
           }
         },
         {
           "rank": 2,
+          "title": "Fountain of Youth",
+          "tmdb": {
+            "id": 1098006,
+            "media_type": "movie",
+            "release_date": "2025-05-19"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Snoopy Presents: Welcome Home, Franklin",
+          "tmdb": {
+            "id": 1128606,
+            "media_type": "movie",
+            "release_date": "2024-02-15"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Snoopy Presents: 12 Days of Snoopy",
+          "tmdb": {
+            "id": 1780407,
+            "media_type": "movie",
+            "release_date": "2026-11-12"
+          }
+        },
+        {
+          "rank": 5,
           "title": "The Accountant",
           "tmdb": {
             "id": 302946,
@@ -232,85 +259,58 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Matchbox the Movie",
+          "rank": 6,
+          "title": "Fingernails",
           "tmdb": {
-            "id": 1148365,
+            "id": 790459,
             "media_type": "movie",
-            "release_date": "2026-10-05"
+            "release_date": "2023-10-27"
           }
         },
         {
-          "rank": 4,
+          "rank": 7,
+          "title": "Cherry",
+          "tmdb": {
+            "id": 544401,
+            "media_type": "movie",
+            "release_date": "2021-02-26"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "F1",
+          "tmdb": {
+            "id": 911430,
+            "media_type": "movie",
+            "release_date": "2025-06-25"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Fraggle Rock: A Holiday Gift",
+          "tmdb": {
+            "id": 1801852,
+            "media_type": "movie",
+            "release_date": "2026-12-03"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Way of the Warrior Kid",
           "tmdb": {
             "id": 1280115,
             "media_type": "movie",
             "release_date": "2026-11-24"
           }
-        },
-        {
-          "rank": 5,
-          "title": "Spider-Man: Far from Home",
-          "tmdb": {
-            "id": 429617,
-            "media_type": "movie",
-            "release_date": "2019-06-28"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Men in Black",
-          "tmdb": {
-            "id": 607,
-            "media_type": "movie",
-            "release_date": "1997-07-02"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Proposal",
-          "tmdb": {
-            "id": 18240,
-            "media_type": "movie",
-            "release_date": "2009-06-02"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Sherlock Holmes",
-          "tmdb": {
-            "id": 10528,
-            "media_type": "movie",
-            "release_date": "2009-12-23"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Spirited",
-          "tmdb": {
-            "id": 632856,
-            "media_type": "movie",
-            "release_date": "2022-11-10"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "The Instigators",
-          "tmdb": {
-            "id": 1059064,
-            "media_type": "movie",
-            "release_date": "2024-08-02"
-          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Dominica on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Dominica on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -324,24 +324,6 @@
         },
         {
           "rank": 2,
-          "title": "Nocturne",
-          "tmdb": {
-            "id": 292741,
-            "media_type": "tv",
-            "release_date": "2026-10-29"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Dark Matter",
-          "tmdb": {
-            "id": 62425,
-            "media_type": "tv",
-            "release_date": "2015-06-12"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Ted Lasso",
           "tmdb": {
             "id": 97546,
@@ -350,16 +332,25 @@
           }
         },
         {
-          "rank": 5,
-          "title": "The Buccaneers",
+          "rank": 3,
+          "title": "Nocturne",
           "tmdb": {
-            "id": 12033,
+            "id": 292741,
             "media_type": "tv",
-            "release_date": "1956-09-19"
+            "release_date": "2026-10-29"
           }
         },
         {
-          "rank": 6,
+          "rank": 4,
+          "title": "Bad Monkey",
+          "tmdb": {
+            "id": 130853,
+            "media_type": "tv",
+            "release_date": "2024-08-13"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Surface",
           "tmdb": {
             "id": 127641,
@@ -368,39 +359,48 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Shrinking",
+          "rank": 6,
+          "title": "Margo's Got Money Troubles",
           "tmdb": {
-            "id": 136311,
+            "id": 245318,
             "media_type": "tv",
-            "release_date": "2023-01-26"
+            "release_date": "2026-04-14"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Lucky",
+          "tmdb": {
+            "id": 278624,
+            "media_type": "tv",
+            "release_date": "2026-07-14"
           }
         },
         {
           "rank": 8,
-          "title": "Women in Blue",
+          "title": "Presumed Innocent",
           "tmdb": {
-            "id": 253983,
+            "id": 156933,
             "media_type": "tv",
-            "release_date": "2024-07-30"
+            "release_date": "2024-06-11"
           }
         },
         {
           "rank": 9,
-          "title": "The Last Frontier",
+          "title": "Foundation",
           "tmdb": {
-            "id": 221079,
+            "id": 93740,
             "media_type": "tv",
-            "release_date": "2025-10-09"
+            "release_date": "2021-09-23"
           }
         },
         {
           "rank": 10,
-          "title": "Timberlake",
+          "title": "Stick",
           "tmdb": {
-            "id": 343253,
+            "id": 248830,
             "media_type": "tv",
-            "release_date": "2026-12-10"
+            "release_date": "2025-06-03"
           }
         }
       ]

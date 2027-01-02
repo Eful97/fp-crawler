@@ -1,20 +1,29 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/hong-kong/",
-  "page_title": "TOP 10 on Streaming in Hong-Kong on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Hong-Kong on January 2, 2027",
   "region": "hong-kong",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T21:59:37.338494+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:23:17.203659+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Hong-Kong on December 29, 2026",
+      "heading": "TOP Movies on Netflix in Hong-Kong on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "One Last Shot",
+          "tmdb": {
+            "id": 1607127,
+            "media_type": "movie",
+            "release_date": "2026-09-22"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Mission: Cross 2",
           "tmdb": {
             "id": 1579433,
@@ -23,16 +32,16 @@
           }
         },
         {
-          "rank": 2,
-          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "rank": 3,
+          "title": "The Rope Curse 4: Kuntilanak",
           "tmdb": {
-            "id": 1457866,
+            "id": 1433568,
             "media_type": "movie",
-            "release_date": "2026-11-24"
+            "release_date": "2026-08-27"
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "Top Gun: Maverick",
           "tmdb": {
             "id": 361743,
@@ -41,7 +50,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
@@ -50,7 +59,25 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
+          "title": "Mission: Cross",
+          "tmdb": {
+            "id": 1002088,
+            "media_type": "movie",
+            "release_date": "2024-08-08"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "tmdb": {
+            "id": 1457866,
+            "media_type": "movie",
+            "release_date": "2026-11-24"
+          }
+        },
+        {
+          "rank": 8,
           "title": "V",
           "tmdb": {
             "id": 1567937,
@@ -59,7 +86,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 9,
           "title": "Dune",
           "tmdb": {
             "id": 438631,
@@ -68,49 +95,22 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Replacement Killers",
-          "tmdb": {
-            "id": 11702,
-            "media_type": "movie",
-            "release_date": "1998-02-06"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Proxies",
-          "tmdb": {
-            "id": 1623160,
-            "media_type": "movie",
-            "release_date": "2026-12-11"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "KungFu (International Cut)",
-          "tmdb": {
-            "id": 1272405,
-            "media_type": "movie",
-            "release_date": "2026-02-06"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Mission: Cross",
+          "title": "Jumanji: Welcome to the Jungle",
           "tmdb": {
-            "id": 1002088,
+            "id": 353486,
             "media_type": "movie",
-            "release_date": "2024-08-08"
+            "release_date": "2017-12-20"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Hong-Kong on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in Hong-Kong on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -124,11 +124,11 @@
         },
         {
           "rank": 2,
-          "title": "Tantara",
+          "title": "COUNTDOWN CONCERT 2026-2027 STARTO to WORLD",
           "tmdb": {
-            "id": 256726,
-            "media_type": "tv",
-            "release_date": "2026-12-11"
+            "id": 1853620,
+            "media_type": "movie",
+            "release_date": "2026-12-31"
           }
         },
         {
@@ -142,15 +142,33 @@
         },
         {
           "rank": 4,
-          "title": "Gift",
+          "title": "Tantara",
           "tmdb": {
-            "id": 314647,
+            "id": 256726,
             "media_type": "tv",
-            "release_date": "2026-04-12"
+            "release_date": "2026-12-11"
           }
         },
         {
           "rank": 5,
+          "title": "Gift",
+          "tmdb": {
+            "id": 302987,
+            "media_type": "tv",
+            "release_date": "2026-12-05"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "We Live in Nanjing",
+          "tmdb": {
+            "id": 290897,
+            "media_type": "tv",
+            "release_date": "2026-12-31"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Quiztopia",
           "tmdb": {
             "id": 283220,
@@ -159,7 +177,16 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 8,
+          "title": "Six Kings Slam",
+          "tmdb": {
+            "id": 303214,
+            "media_type": "tv",
+            "release_date": "2025-10-15"
+          }
+        },
+        {
+          "rank": 9,
           "title": "100 Days of Deception",
           "tmdb": {
             "id": 293607,
@@ -168,262 +195,40 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Apothecary Diaries",
-          "tmdb": {
-            "id": 220542,
-            "media_type": "tv",
-            "release_date": "2023-10-22"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Fool Night",
-          "tmdb": {
-            "id": 326247,
-            "media_type": "tv",
-            "release_date": "2026-11-26"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-          "tmdb": {
-            "id": 313346,
-            "media_type": "tv",
-            "release_date": "2026-10-07"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Long Vacation",
+          "title": "Rick and Morty",
           "tmdb": {
-            "id": 6100,
+            "id": 60625,
             "media_type": "tv",
-            "release_date": "1996-04-15"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "netflix.kids-movies",
-      "heading": "TOP Kids Movies on Netflix in Hong-Kong on December 29, 2026",
-      "category": "kids movies",
-      "platform": "Netflix",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "Ray Gunn",
-          "tmdb": {
-            "id": 940009,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Charlie and the Chocolate Factory",
-          "tmdb": {
-            "id": 118,
-            "media_type": "movie",
-            "release_date": "2005-07-13"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "The Grinch",
-          "tmdb": {
-            "id": 360920,
-            "media_type": "movie",
-            "release_date": "2018-11-08"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Steps",
-          "tmdb": {
-            "id": 1595124,
-            "media_type": "movie",
-            "release_date": "2026-11-20"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "March of the Jaguars",
-          "tmdb": {
-            "id": 1487852,
-            "media_type": "movie",
-            "release_date": "2026-10-16"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Dolphins: My Close Encounters",
-          "tmdb": {
-            "id": 1766439,
-            "media_type": "movie",
-            "release_date": "2026-09-28"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Kung Fu Panda 3",
-          "tmdb": {
-            "id": 140300,
-            "media_type": "movie",
-            "release_date": "2016-01-23"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "PAW Patrol: The Movie",
-          "tmdb": {
-            "id": 675445,
-            "media_type": "movie",
-            "release_date": "2021-08-09"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "KPop Demon Hunters",
-          "tmdb": {
-            "id": 803796,
-            "media_type": "movie",
-            "release_date": "2025-06-20"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Kung Fu Panda",
-          "tmdb": {
-            "id": 9502,
-            "media_type": "movie",
-            "release_date": "2008-06-04"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "netflix.kids-tv-shows",
-      "heading": "TOP Kids TV Shows on Netflix in Hong-Kong on December 29, 2026",
-      "category": "kids tv shows",
-      "platform": "Netflix",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "Salish's 12 Games of Christmas",
-          "tmdb": {
-            "id": 341600,
-            "media_type": "tv",
-            "release_date": "2026-11-28"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Danny Go!",
-          "tmdb": {
-            "id": 258124,
-            "media_type": "tv",
-            "release_date": "2019-08-21"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Man Vs Baby",
-          "tmdb": {
-            "id": 279601,
-            "media_type": "tv",
-            "release_date": "2025-12-11"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Peppa Pig",
-          "tmdb": {
-            "id": 12225,
-            "media_type": "tv",
-            "release_date": "2004-05-31"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Oz Pearlman: Magic of the Mind",
-          "tmdb": {
-            "id": 1888314,
-            "media_type": "movie",
-            "release_date": "2026-12-22"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Boss Baby: Christmas Bonus",
-          "tmdb": {
-            "id": 1045944,
-            "media_type": "movie",
-            "release_date": "2022-12-06"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Salish & Jordan Matter",
-          "tmdb": {
-            "id": 318906,
-            "media_type": "tv",
-            "release_date": "2026-04-11"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Sheriff Labrador",
-          "tmdb": {
-            "id": 219799,
-            "media_type": "tv",
-            "release_date": "2022-10-20"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Ms. Rachel",
-          "tmdb": {
-            "id": 282238,
-            "media_type": "tv",
-            "release_date": "2025-01-27"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Mark Rober's CrunchLabs",
-          "tmdb": {
-            "id": 306074,
-            "media_type": "tv",
-            "release_date": "2025-11-19"
+            "release_date": "2013-12-02"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in Hong-Kong on December 29, 2026",
+      "heading": "TOP Movies on HBO Max in Hong-Kong on January 2, 2027",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Harry Potter and the Philosopher's Stone",
+          "title": "Obsession",
           "tmdb": {
-            "id": 671,
+            "id": 1339713,
             "media_type": "movie",
-            "release_date": "2001-11-16"
+            "release_date": "2026-05-13"
           }
         },
         {
           "rank": 2,
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
+        },
+        {
+          "rank": 3,
           "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
             "id": 672,
@@ -432,34 +237,7 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Harry Potter and the Prisoner of Azkaban",
-          "tmdb": {
-            "id": 673,
-            "media_type": "movie",
-            "release_date": "2004-05-31"
-          }
-        },
-        {
           "rank": 4,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Harry Potter and the Goblet of Fire",
-          "tmdb": {
-            "id": 674,
-            "media_type": "movie",
-            "release_date": "2005-11-16"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Disclosure Day",
           "tmdb": {
             "id": 1275779,
@@ -468,25 +246,25 @@
           }
         },
         {
+          "rank": 5,
+          "title": "Harry Potter and the Prisoner of Azkaban",
+          "tmdb": {
+            "id": 673,
+            "media_type": "movie",
+            "release_date": "2004-05-31"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Harry Potter and the Goblet of Fire",
+          "tmdb": {
+            "id": 674,
+            "media_type": "movie",
+            "release_date": "2005-11-16"
+          }
+        },
+        {
           "rank": 7,
-          "title": "Harry Potter and the Order of the Phoenix",
-          "tmdb": {
-            "id": 675,
-            "media_type": "movie",
-            "release_date": "2007-07-08"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Finding Harry: The Craft Behind the Magic",
-          "tmdb": {
-            "id": 1662432,
-            "media_type": "movie",
-            "release_date": "2026-04-05"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Scary Movie",
           "tmdb": {
             "id": 1273221,
@@ -495,22 +273,40 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 8,
+          "title": "Harry Potter and the Order of the Phoenix",
+          "tmdb": {
+            "id": 675,
+            "media_type": "movie",
+            "release_date": "2007-07-08"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Harry Potter and the Half-Blood Prince",
           "tmdb": {
             "id": 767,
             "media_type": "movie",
             "release_date": "2009-07-15"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Practical Magic 2",
+          "tmdb": {
+            "id": 1302904,
+            "media_type": "movie",
+            "release_date": "2026-09-09"
+          }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in Hong-Kong on December 29, 2026",
+      "heading": "TOP TV Shows on HBO Max in Hong-Kong on January 2, 2027",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -533,20 +329,20 @@
         },
         {
           "rank": 3,
-          "title": "The Village Barber",
+          "title": "Making Magic",
           "tmdb": {
-            "id": 312826,
+            "id": 346891,
             "media_type": "tv",
-            "release_date": "2026-01-30"
+            "release_date": "2026-12-28"
           }
         },
         {
           "rank": 4,
-          "title": "The Gilded Age",
+          "title": "The Pitt",
           "tmdb": {
-            "id": 81723,
+            "id": 250307,
             "media_type": "tv",
-            "release_date": "2022-01-24"
+            "release_date": "2025-01-09"
           }
         },
         {
@@ -560,6 +356,24 @@
         },
         {
           "rank": 6,
+          "title": "The Gilded Age",
+          "tmdb": {
+            "id": 81723,
+            "media_type": "tv",
+            "release_date": "2022-01-24"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Village Barber",
+          "tmdb": {
+            "id": 312826,
+            "media_type": "tv",
+            "release_date": "2026-01-30"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Dune: Prophecy",
           "tmdb": {
             "id": 90228,
@@ -568,49 +382,31 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Substitute",
-          "tmdb": {
-            "id": 303552,
-            "media_type": "tv",
-            "release_date": "2026-11-23"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "The Last of Us",
-          "tmdb": {
-            "id": 100088,
-            "media_type": "tv",
-            "release_date": "2023-01-15"
-          }
-        },
-        {
           "rank": 9,
-          "title": "Harry Potter: The Official Series Podcast",
+          "title": "Duty After School",
           "tmdb": {
-            "id": 346530,
+            "id": 158258,
             "media_type": "tv",
-            "release_date": "2026-12-25"
+            "release_date": "2023-03-31"
           }
         },
         {
           "rank": 10,
-          "title": "Heated Rivalry",
+          "title": "Study Group",
           "tmdb": {
-            "id": 301507,
+            "id": 233347,
             "media_type": "tv",
-            "release_date": "2025-11-28"
+            "release_date": "2025-01-23"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in Hong-Kong on December 29, 2026",
+      "heading": "TOP Movies on Disney+ in Hong-Kong on January 2, 2027",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -651,6 +447,15 @@
         },
         {
           "rank": 5,
+          "title": "Twilight of the Warriors: Walled In",
+          "tmdb": {
+            "id": 923667,
+            "media_type": "movie",
+            "release_date": "2024-05-01"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Thunderbolts*",
           "tmdb": {
             "id": 986056,
@@ -659,21 +464,12 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Home Alone",
-          "tmdb": {
-            "id": 771,
-            "media_type": "movie",
-            "release_date": "1990-11-16"
-          }
-        },
-        {
           "rank": 7,
-          "title": "The Fantastic 4: First Steps",
+          "title": "Avengers: Endgame",
           "tmdb": {
-            "id": 617126,
+            "id": 299534,
             "media_type": "movie",
-            "release_date": "2025-07-23"
+            "release_date": "2019-04-24"
           }
         },
         {
@@ -687,30 +483,30 @@
         },
         {
           "rank": 9,
-          "title": "Home Alone 2: Lost in New York",
+          "title": "The Fantastic 4: First Steps",
           "tmdb": {
-            "id": 772,
+            "id": 617126,
             "media_type": "movie",
-            "release_date": "1992-11-15"
+            "release_date": "2025-07-23"
           }
         },
         {
           "rank": 10,
-          "title": "Avengers: Endgame",
+          "title": "Iron Man",
           "tmdb": {
-            "id": 299534,
+            "id": 1726,
             "media_type": "movie",
-            "release_date": "2019-04-24"
+            "release_date": "2008-04-30"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in Hong-Kong on December 29, 2026",
+      "heading": "TOP TV Shows on Disney+ in Hong-Kong on January 2, 2027",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -760,24 +556,6 @@
         },
         {
           "rank": 6,
-          "title": "Bluey Compilations",
-          "tmdb": {
-            "id": 328337,
-            "media_type": "tv",
-            "release_date": "2026-07-02"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Tokyo Revengers",
-          "tmdb": {
-            "id": 105009,
-            "media_type": "tv",
-            "release_date": "2021-04-11"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Only Murders in the Building",
           "tmdb": {
             "id": 107113,
@@ -786,31 +564,49 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Marvel Recap",
+          "rank": 7,
+          "title": "Animal Oddballs",
           "tmdb": {
-            "id": 346404,
+            "id": 343816,
             "media_type": "tv",
-            "release_date": "2026-12-19"
+            "release_date": "2026-12-26"
           }
         },
         {
-          "rank": 10,
+          "rank": 8,
+          "title": "Bluey Compilations",
+          "tmdb": {
+            "id": 328337,
+            "media_type": "tv",
+            "release_date": "2026-07-02"
+          }
+        },
+        {
+          "rank": 9,
           "title": "The Perfect Lie",
           "tmdb": {
             "id": 307478,
             "media_type": "tv",
             "release_date": "2026-10-30"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Marvel Recap",
+          "tmdb": {
+            "id": 346404,
+            "media_type": "tv",
+            "release_date": "2026-12-19"
+          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Hong-Kong on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Hong-Kong on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -824,15 +620,6 @@
         },
         {
           "rank": 2,
-          "title": "Spider-Man: Far from Home",
-          "tmdb": {
-            "id": 429617,
-            "media_type": "movie",
-            "release_date": "2019-06-28"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Ready Player One",
           "tmdb": {
             "id": 333339,
@@ -841,7 +628,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "The Gorge",
           "tmdb": {
             "id": 950396,
@@ -850,7 +637,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Greyhound",
           "tmdb": {
             "id": 516486,
@@ -859,16 +646,7 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Mayday",
-          "tmdb": {
-            "id": 1137844,
-            "media_type": "movie",
-            "release_date": "2026-09-03"
-          }
-        },
-        {
-          "rank": 7,
+          "rank": 5,
           "title": "Men in Black",
           "tmdb": {
             "id": 607,
@@ -877,12 +655,30 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 6,
+          "title": "Matchbox the Movie",
+          "tmdb": {
+            "id": 1148365,
+            "media_type": "movie",
+            "release_date": "2026-10-05"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Snoopy Presents: 12 Days of Snoopy",
           "tmdb": {
             "id": 1780407,
             "media_type": "movie",
             "release_date": "2026-11-12"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Mayday",
+          "tmdb": {
+            "id": 1137844,
+            "media_type": "movie",
+            "release_date": "2026-09-03"
           }
         },
         {
@@ -896,21 +692,21 @@
         },
         {
           "rank": 10,
-          "title": "Matchbox the Movie",
+          "title": "Mad Max: Fury Road",
           "tmdb": {
-            "id": 1148365,
+            "id": 76341,
             "media_type": "movie",
-            "release_date": "2026-10-05"
+            "release_date": "2015-05-13"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Hong-Kong on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Hong-Kong on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -960,15 +756,6 @@
         },
         {
           "rank": 6,
-          "title": "Severance",
-          "tmdb": {
-            "id": 95396,
-            "media_type": "tv",
-            "release_date": "2022-02-17"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Monarch: Legacy of Monsters",
           "tmdb": {
             "id": 202411,
@@ -977,12 +764,21 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Nocturne",
+          "rank": 7,
+          "title": "Severance",
           "tmdb": {
-            "id": 292741,
+            "id": 95396,
             "media_type": "tv",
-            "release_date": "2026-10-29"
+            "release_date": "2022-02-17"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Stick",
+          "tmdb": {
+            "id": 248830,
+            "media_type": "tv",
+            "release_date": "2025-06-03"
           }
         },
         {
@@ -996,21 +792,21 @@
         },
         {
           "rank": 10,
-          "title": "Stick",
+          "title": "Bad Monkey",
           "tmdb": {
-            "id": 248830,
+            "id": 130853,
             "media_type": "tv",
-            "release_date": "2025-06-03"
+            "release_date": "2024-08-13"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Hong-Kong on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Hong-Kong on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1033,33 +829,11 @@
         },
         {
           "rank": 3,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 4,
-          "title": "Harry Potter and the Chamber of Secrets",
-          "tmdb": {
-            "id": 672,
-            "media_type": "movie",
-            "release_date": "2002-11-13"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Resident Evil",
-          "tmdb": {
-            "id": 1423191,
-            "media_type": "movie",
-            "release_date": "2026-09-16"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Jumanji: The Next Level",
           "tmdb": {
             "id": 512200,
@@ -1068,7 +842,43 @@
           }
         },
         {
+          "rank": 5,
+          "title": "Blue Moon",
+          "tmdb": {
+            "id": 1299655,
+            "media_type": "movie",
+            "release_date": "2025-10-17"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Harry Potter and the Chamber of Secrets",
+          "tmdb": {
+            "id": 672,
+            "media_type": "movie",
+            "release_date": "2002-11-13"
+          }
+        },
+        {
           "rank": 7,
+          "title": "Resident Evil",
+          "tmdb": {
+            "id": 1423191,
+            "media_type": "movie",
+            "release_date": "2026-09-16"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Project Hail Mary",
+          "tmdb": {
+            "id": 687163,
+            "media_type": "movie",
+            "release_date": "2026-03-15"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
             "id": 673,
@@ -1077,40 +887,22 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Harry Potter and the Order of the Phoenix",
-          "tmdb": {
-            "id": 675,
-            "media_type": "movie",
-            "release_date": "2007-07-08"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Heart of the Beast",
+          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
           "tmdb": {
-            "id": 1263337,
+            "id": 695721,
             "media_type": "movie",
-            "release_date": "2026-09-23"
+            "release_date": "2023-11-15"
           }
         }
       ]
     },
     {
       "catalog_id": "viu.series",
-      "heading": "TOP TV Shows on Viu in Hong-Kong on December 29, 2026",
+      "heading": "TOP TV Shows on Viu in Hong-Kong on January 2, 2027",
       "category": "tv shows",
       "platform": "Viu",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1207,10 +999,10 @@
     },
     {
       "catalog_id": "viu.anime",
-      "heading": "TOP Anime on Viu in Hong-Kong on December 29, 2026",
+      "heading": "TOP Anime on Viu in Hong-Kong on January 2, 2027",
       "category": "anime",
       "platform": "Viu",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {

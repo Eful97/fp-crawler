@@ -1,25 +1,25 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/botswana/",
-  "page_title": "TOP 10 on Streaming in Botswana on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Botswana on January 2, 2027",
   "region": "botswana",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T21:56:58.684007+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:22:24.815327+00:00",
   "charts": [
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Botswana on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Botswana on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Matchbox the Movie",
+          "title": "Catch Me If You Can",
           "tmdb": {
-            "id": 1148365,
+            "id": 640,
             "media_type": "movie",
-            "release_date": "2026-10-05"
+            "release_date": "2002-12-16"
           }
         },
         {
@@ -33,24 +33,15 @@
         },
         {
           "rank": 3,
-          "title": "Mad Max: Fury Road",
+          "title": "Matchbox the Movie",
           "tmdb": {
-            "id": 76341,
+            "id": 1148365,
             "media_type": "movie",
-            "release_date": "2015-05-13"
+            "release_date": "2026-10-05"
           }
         },
         {
           "rank": 4,
-          "title": "Mayday",
-          "tmdb": {
-            "id": 1137844,
-            "media_type": "movie",
-            "release_date": "2026-09-03"
-          }
-        },
-        {
-          "rank": 5,
           "title": "The Instigators",
           "tmdb": {
             "id": 1059064,
@@ -59,7 +50,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "The Family Plan 2",
           "tmdb": {
             "id": 1363123,
@@ -68,7 +59,25 @@
           }
         },
         {
+          "rank": 6,
+          "title": "Argylle",
+          "tmdb": {
+            "id": 848538,
+            "media_type": "movie",
+            "release_date": "2024-01-31"
+          }
+        },
+        {
           "rank": 7,
+          "title": "Mayday",
+          "tmdb": {
+            "id": 1137844,
+            "media_type": "movie",
+            "release_date": "2026-09-03"
+          }
+        },
+        {
+          "rank": 8,
           "title": "F1",
           "tmdb": {
             "id": 911430,
@@ -77,40 +86,31 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Luck",
-          "tmdb": {
-            "id": 585511,
-            "media_type": "movie",
-            "release_date": "2022-08-05"
-          }
-        },
-        {
           "rank": 9,
-          "title": "Spider-Man: Far from Home",
+          "title": "Ghosted",
           "tmdb": {
-            "id": 429617,
+            "id": 868759,
             "media_type": "movie",
-            "release_date": "2019-06-28"
+            "release_date": "2023-04-18"
           }
         },
         {
           "rank": 10,
-          "title": "Men in Black",
+          "title": "Wolfs",
           "tmdb": {
-            "id": 607,
+            "id": 877817,
             "media_type": "movie",
-            "release_date": "1997-07-02"
+            "release_date": "2024-09-20"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Botswana on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Botswana on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -142,51 +142,6 @@
         },
         {
           "rank": 4,
-          "title": "Timberlake",
-          "tmdb": {
-            "id": 343253,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Invasion",
-          "tmdb": {
-            "id": 127235,
-            "media_type": "tv",
-            "release_date": "2021-10-21"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Silo",
-          "tmdb": {
-            "id": 125988,
-            "media_type": "tv",
-            "release_date": "2023-05-04"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Slow Horses",
-          "tmdb": {
-            "id": 95480,
-            "media_type": "tv",
-            "release_date": "2022-04-01"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "See",
-          "tmdb": {
-            "id": 80752,
-            "media_type": "tv",
-            "release_date": "2019-11-01"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Stick",
           "tmdb": {
             "id": 248830,
@@ -195,22 +150,67 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 5,
+          "title": "Silo",
+          "tmdb": {
+            "id": 125988,
+            "media_type": "tv",
+            "release_date": "2023-05-04"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Invasion",
+          "tmdb": {
+            "id": 127235,
+            "media_type": "tv",
+            "release_date": "2021-10-21"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Timberlake",
+          "tmdb": {
+            "id": 343253,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Hijack",
+          "tmdb": {
+            "id": 198102,
+            "media_type": "tv",
+            "release_date": "2023-06-28"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Ted Lasso",
           "tmdb": {
             "id": 97546,
             "media_type": "tv",
             "release_date": "2020-08-14"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Slow Horses",
+          "tmdb": {
+            "id": 95480,
+            "media_type": "tv",
+            "release_date": "2022-04-01"
+          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Botswana on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Botswana on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -224,51 +224,6 @@
         },
         {
           "rank": 2,
-          "title": "Home Alone",
-          "tmdb": {
-            "id": 771,
-            "media_type": "movie",
-            "release_date": "1990-11-16"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Heart of the Beast",
-          "tmdb": {
-            "id": 1263337,
-            "media_type": "movie",
-            "release_date": "2026-09-23"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Send Help",
-          "tmdb": {
-            "id": 1198994,
-            "media_type": "movie",
-            "release_date": "2026-01-22"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Disclosure Day",
-          "tmdb": {
-            "id": 1275779,
-            "media_type": "movie",
-            "release_date": "2026-06-10"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Death of Robin Hood",
-          "tmdb": {
-            "id": 1284465,
-            "media_type": "movie",
-            "release_date": "2026-06-18"
-          }
-        },
-        {
-          "rank": 7,
           "title": "The Fantastic 4: First Steps",
           "tmdb": {
             "id": 617126,
@@ -277,53 +232,85 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Dune",
+          "rank": 3,
+          "title": "X2: X-Men United",
           "tmdb": {
-            "id": 438631,
+            "id": 36658,
             "media_type": "movie",
-            "release_date": "2021-09-15"
+            "release_date": "2003-04-27"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Obsession",
+          "tmdb": {
+            "id": 1339713,
+            "media_type": "movie",
+            "release_date": "2026-05-13"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Wicked: For Good",
+          "tmdb": {
+            "id": 967941,
+            "media_type": "movie",
+            "release_date": "2025-11-19"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "After",
+          "tmdb": {
+            "id": 537915,
+            "media_type": "movie",
+            "release_date": "2019-04-11"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Legend of Tarzan",
+          "tmdb": {
+            "id": 258489,
+            "media_type": "movie",
+            "release_date": "2016-06-29"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Hangover",
+          "tmdb": {
+            "id": 18785,
+            "media_type": "movie",
+            "release_date": "2009-06-02"
           }
         },
         {
           "rank": 9,
-          "title": "Once Upon a Time... in Hollywood",
-          "tmdb": {
-            "id": 466272,
-            "media_type": "movie",
-            "release_date": "2019-07-24"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 10,
-          "title": "The End of Oak Street",
+          "title": "Avatar",
           "tmdb": {
-            "id": 1101383,
+            "id": 19995,
             "media_type": "movie",
-            "release_date": "2026-08-12"
+            "release_date": "2009-12-16"
           }
         }
       ]
     },
     {
       "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in Botswana on December 29, 2026",
+      "heading": "TOP Movies on Google in Botswana on January 2, 2027",
       "category": "movies",
       "platform": "Google",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Home Alone",
-          "tmdb": {
-            "id": 771,
-            "media_type": "movie",
-            "release_date": "1990-11-16"
-          }
-        },
-        {
-          "rank": 2,
           "title": "The Odyssey",
           "tmdb": {
             "id": 1368337,
@@ -332,16 +319,7 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Home Alone 2: Lost in New York",
-          "tmdb": {
-            "id": 772,
-            "media_type": "movie",
-            "release_date": "1992-11-15"
-          }
-        },
-        {
-          "rank": 4,
+          "rank": 2,
           "title": "Heart of the Beast",
           "tmdb": {
             "id": 1263337,
@@ -350,12 +328,30 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Other Mommy",
+          "rank": 3,
+          "title": "Mutiny",
           "tmdb": {
-            "id": 1400837,
+            "id": 1288445,
             "media_type": "movie",
-            "release_date": "2026-10-07"
+            "release_date": "2026-08-19"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Ghost Soldier",
+          "tmdb": {
+            "id": 1562642,
+            "media_type": "movie",
+            "release_date": "2026-11-04"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Resident Evil",
+          "tmdb": {
+            "id": 1423191,
+            "media_type": "movie",
+            "release_date": "2026-09-16"
           }
         },
         {
@@ -369,38 +365,38 @@
         },
         {
           "rank": 7,
-          "title": "Mutiny",
+          "title": "Dune: Part Two",
           "tmdb": {
-            "id": 1288445,
+            "id": 693134,
             "media_type": "movie",
-            "release_date": "2026-08-19"
+            "release_date": "2024-02-27"
           }
         },
         {
           "rank": 8,
-          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+          "title": "Clayface",
           "tmdb": {
-            "id": 695721,
+            "id": 1400940,
             "media_type": "movie",
-            "release_date": "2023-11-15"
+            "release_date": "2026-10-19"
           }
         },
         {
           "rank": 9,
-          "title": "Runner",
+          "title": "Dune",
           "tmdb": {
-            "id": 1377237,
+            "id": 438631,
             "media_type": "movie",
-            "release_date": "2026-09-07"
+            "release_date": "2021-09-15"
           }
         },
         {
           "rank": 10,
-          "title": "Backrooms",
+          "title": "Other Mommy",
           "tmdb": {
-            "id": 1083381,
+            "id": 1400837,
             "media_type": "movie",
-            "release_date": "2026-05-27"
+            "release_date": "2026-10-07"
           }
         }
       ]

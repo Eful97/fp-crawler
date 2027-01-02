@@ -1,20 +1,38 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/taiwan/",
-  "page_title": "TOP 10 on Streaming in Taiwan on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Taiwan on January 2, 2027",
   "region": "taiwan",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:05:59.863548+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:25:19.861055+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Taiwan on December 29, 2026",
+      "heading": "TOP Movies on Netflix in Taiwan on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "The Rope Curse 4: Kuntilanak",
+          "tmdb": {
+            "id": 1433568,
+            "media_type": "movie",
+            "release_date": "2026-08-27"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "One Last Shot",
+          "tmdb": {
+            "id": 1607127,
+            "media_type": "movie",
+            "release_date": "2026-09-22"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Mission: Cross 2",
           "tmdb": {
             "id": 1579433,
@@ -23,16 +41,7 @@
           }
         },
         {
-          "rank": 2,
-          "title": "Greenland",
-          "tmdb": {
-            "id": 524047,
-            "media_type": "movie",
-            "release_date": "2020-07-29"
-          }
-        },
-        {
-          "rank": 3,
+          "rank": 4,
           "title": "Love Fool",
           "tmdb": {
             "id": 1080494,
@@ -41,21 +50,12 @@
           }
         },
         {
-          "rank": 4,
-          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-          "tmdb": {
-            "id": 1457866,
-            "media_type": "movie",
-            "release_date": "2026-11-24"
-          }
-        },
-        {
           "rank": 5,
-          "title": "KungFu (International Cut)",
+          "title": "Greenland",
           "tmdb": {
-            "id": 1272405,
+            "id": 524047,
             "media_type": "movie",
-            "release_date": "2026-02-06"
+            "release_date": "2020-07-29"
           }
         },
         {
@@ -69,48 +69,48 @@
         },
         {
           "rank": 7,
-          "title": "Proxies",
-          "tmdb": {
-            "id": 1623160,
-            "media_type": "movie",
-            "release_date": "2026-12-11"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "V",
-          "tmdb": {
-            "id": 1567937,
-            "media_type": "movie",
-            "release_date": "2026-08-19"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
             "media_type": "movie",
             "release_date": "2026-07-29"
           }
+        },
+        {
+          "rank": 8,
+          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "tmdb": {
+            "id": 1457866,
+            "media_type": "movie",
+            "release_date": "2026-11-24"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "KungFu (International Cut)",
+          "tmdb": {
+            "id": 1272405,
+            "media_type": "movie",
+            "release_date": "2026-02-06"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Dune",
+          "tmdb": {
+            "id": 438631,
+            "media_type": "movie",
+            "release_date": "2021-09-15"
+          }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Taiwan on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in Taiwan on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -124,33 +124,15 @@
         },
         {
           "rank": 2,
-          "title": "Gift",
+          "title": "COUNTDOWN CONCERT 2026-2027 STARTO to WORLD",
           "tmdb": {
-            "id": 314647,
-            "media_type": "tv",
-            "release_date": "2026-04-12"
+            "id": 1853620,
+            "media_type": "movie",
+            "release_date": "2026-12-31"
           }
         },
         {
           "rank": 3,
-          "title": "Tantara",
-          "tmdb": {
-            "id": 256726,
-            "media_type": "tv",
-            "release_date": "2026-12-11"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Emily in Paris",
-          "tmdb": {
-            "id": 82596,
-            "media_type": "tv",
-            "release_date": "2020-10-02"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Story Starts from Bed",
           "tmdb": {
             "id": 293142,
@@ -159,21 +141,39 @@
           }
         },
         {
+          "rank": 4,
+          "title": "Tantara",
+          "tmdb": {
+            "id": 256726,
+            "media_type": "tv",
+            "release_date": "2026-12-11"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Emily in Paris",
+          "tmdb": {
+            "id": 82596,
+            "media_type": "tv",
+            "release_date": "2020-10-02"
+          }
+        },
+        {
           "rank": 6,
+          "title": "Gift",
+          "tmdb": {
+            "id": 302987,
+            "media_type": "tv",
+            "release_date": "2026-12-05"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Our Blues",
           "tmdb": {
             "id": 135840,
             "media_type": "tv",
             "release_date": "2022-04-09"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "100 Days of Deception",
-          "tmdb": {
-            "id": 293607,
-            "media_type": "tv",
-            "release_date": "2026-10-10"
           }
         },
         {
@@ -187,34 +187,43 @@
         },
         {
           "rank": 9,
-          "title": "The Apothecary Diaries",
+          "title": "We Live in Nanjing",
           "tmdb": {
-            "id": 220542,
+            "id": 290897,
             "media_type": "tv",
-            "release_date": "2023-10-22"
+            "release_date": "2026-12-31"
           }
         },
         {
           "rank": 10,
-          "title": "Blossom in Darkness",
+          "title": "100 Days of Deception",
           "tmdb": {
-            "id": 261315,
+            "id": 293607,
             "media_type": "tv",
-            "release_date": "2026-11-15"
+            "release_date": "2026-10-10"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in Taiwan on December 29, 2026",
+      "heading": "TOP Movies on HBO Max in Taiwan on January 2, 2027",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Obsession",
+          "tmdb": {
+            "id": 1339713,
+            "media_type": "movie",
+            "release_date": "2026-05-13"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Harry Potter and the Philosopher's Stone",
           "tmdb": {
             "id": 671,
@@ -223,7 +232,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
             "id": 672,
@@ -232,34 +241,7 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Harry Potter and the Prisoner of Azkaban",
-          "tmdb": {
-            "id": 673,
-            "media_type": "movie",
-            "release_date": "2004-05-31"
-          }
-        },
-        {
           "rank": 4,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Harry Potter and the Goblet of Fire",
-          "tmdb": {
-            "id": 674,
-            "media_type": "movie",
-            "release_date": "2005-11-16"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Disclosure Day",
           "tmdb": {
             "id": 1275779,
@@ -268,25 +250,25 @@
           }
         },
         {
+          "rank": 5,
+          "title": "Harry Potter and the Prisoner of Azkaban",
+          "tmdb": {
+            "id": 673,
+            "media_type": "movie",
+            "release_date": "2004-05-31"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Harry Potter and the Goblet of Fire",
+          "tmdb": {
+            "id": 674,
+            "media_type": "movie",
+            "release_date": "2005-11-16"
+          }
+        },
+        {
           "rank": 7,
-          "title": "Harry Potter and the Order of the Phoenix",
-          "tmdb": {
-            "id": 675,
-            "media_type": "movie",
-            "release_date": "2007-07-08"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Scary Movie",
           "tmdb": {
             "id": 1273221,
@@ -295,22 +277,40 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Finding Harry: The Craft Behind the Magic",
+          "rank": 8,
+          "title": "Harry Potter and the Order of the Phoenix",
           "tmdb": {
-            "id": 1662432,
+            "id": 675,
             "media_type": "movie",
-            "release_date": "2026-04-05"
+            "release_date": "2007-07-08"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Harry Potter and the Half-Blood Prince",
+          "tmdb": {
+            "id": 767,
+            "media_type": "movie",
+            "release_date": "2009-07-15"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Practical Magic 2",
+          "tmdb": {
+            "id": 1302904,
+            "media_type": "movie",
+            "release_date": "2026-09-09"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in Taiwan on December 29, 2026",
+      "heading": "TOP TV Shows on HBO Max in Taiwan on January 2, 2027",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -324,20 +324,20 @@
         },
         {
           "rank": 2,
+          "title": "Making Magic",
+          "tmdb": {
+            "id": 346891,
+            "media_type": "tv",
+            "release_date": "2026-12-28"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Signal",
           "tmdb": {
             "id": 64840,
             "media_type": "tv",
             "release_date": "2016-01-22"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "The Substitute",
-          "tmdb": {
-            "id": 303552,
-            "media_type": "tv",
-            "release_date": "2026-11-23"
           }
         },
         {
@@ -351,66 +351,66 @@
         },
         {
           "rank": 5,
-          "title": "The Village Barber",
+          "title": "The Substitute",
           "tmdb": {
-            "id": 312826,
+            "id": 303552,
             "media_type": "tv",
-            "release_date": "2026-01-30"
+            "release_date": "2026-11-23"
           }
         },
         {
           "rank": 6,
+          "title": "The Pitt",
+          "tmdb": {
+            "id": 250307,
+            "media_type": "tv",
+            "release_date": "2025-01-09"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Legend of Kitchen Soldier",
+          "tmdb": {
+            "id": 295509,
+            "media_type": "tv",
+            "release_date": "2026-05-11"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "House of the Dragon",
+          "tmdb": {
+            "id": 94997,
+            "media_type": "tv",
+            "release_date": "2022-08-21"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Study Group",
+          "tmdb": {
+            "id": 233347,
+            "media_type": "tv",
+            "release_date": "2025-01-23"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Dune: Prophecy",
           "tmdb": {
             "id": 90228,
             "media_type": "tv",
             "release_date": "2024-11-17"
           }
-        },
-        {
-          "rank": 7,
-          "title": "The Gilded Age",
-          "tmdb": {
-            "id": 81723,
-            "media_type": "tv",
-            "release_date": "2022-01-24"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Strike",
-          "tmdb": {
-            "id": 72748,
-            "media_type": "tv",
-            "release_date": "2017-08-27"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Mr. Bean: The Animated Series",
-          "tmdb": {
-            "id": 2530,
-            "media_type": "tv",
-            "release_date": "2002-01-05"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Harry Potter: The Official Series Podcast",
-          "tmdb": {
-            "id": 346530,
-            "media_type": "tv",
-            "release_date": "2026-12-25"
-          }
         }
       ]
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in Taiwan on December 29, 2026",
+      "heading": "TOP Movies on Disney+ in Taiwan on January 2, 2027",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -442,20 +442,20 @@
         },
         {
           "rank": 4,
+          "title": "Avengers: Endgame",
+          "tmdb": {
+            "id": 299534,
+            "media_type": "movie",
+            "release_date": "2019-04-24"
+          }
+        },
+        {
+          "rank": 5,
           "title": "The Fantastic 4: First Steps",
           "tmdb": {
             "id": 617126,
             "media_type": "movie",
             "release_date": "2025-07-23"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Shang-Chi and the Legend of the Ten Rings",
-          "tmdb": {
-            "id": 566525,
-            "media_type": "movie",
-            "release_date": "2021-09-01"
           }
         },
         {
@@ -469,11 +469,11 @@
         },
         {
           "rank": 7,
-          "title": "Avengers: Endgame",
+          "title": "Shang-Chi and the Legend of the Ten Rings",
           "tmdb": {
-            "id": 299534,
+            "id": 566525,
             "media_type": "movie",
-            "release_date": "2019-04-24"
+            "release_date": "2021-09-01"
           }
         },
         {
@@ -496,21 +496,21 @@
         },
         {
           "rank": 10,
-          "title": "Iron Man",
+          "title": "Zootopia 2",
           "tmdb": {
-            "id": 1726,
+            "id": 1084242,
             "media_type": "movie",
-            "release_date": "2008-04-30"
+            "release_date": "2025-11-26"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in Taiwan on December 29, 2026",
+      "heading": "TOP TV Shows on Disney+ in Taiwan on January 2, 2027",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -524,15 +524,6 @@
         },
         {
           "rank": 2,
-          "title": "Live in This Moment",
-          "tmdb": {
-            "id": 304083,
-            "media_type": "tv",
-            "release_date": "2026-12-03"
-          }
-        },
-        {
-          "rank": 3,
           "title": "The Remarried Empress",
           "tmdb": {
             "id": 279246,
@@ -541,35 +532,48 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Against the Current",
+          "rank": 3,
+          "title": "Live in This Moment",
           "tmdb": {
-            "id": 282326,
+            "id": 304083,
             "media_type": "tv",
-            "release_date": "2026-09-11"
+            "release_date": "2026-12-03"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "The Perfect Lie",
+          "tmdb": {
+            "id": 307478,
+            "media_type": "tv",
+            "release_date": "2026-10-30"
           }
         },
         {
           "rank": 5,
-          "title": "2026 Asia Artist Awards",
-          "tmdb": null
-        },
-        {
-          "rank": 6,
-          "title": "Loki",
+          "title": "Bluey Compilations",
           "tmdb": {
-            "id": 84958,
+            "id": 328337,
             "media_type": "tv",
-            "release_date": "2021-06-09"
+            "release_date": "2026-07-02"
           }
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "Taming the Husband",
           "tmdb": {
             "id": 318349,
             "media_type": "tv",
             "release_date": "2026-11-18"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Loki",
+          "tmdb": {
+            "id": 84958,
+            "media_type": "tv",
+            "release_date": "2021-06-09"
           }
         },
         {
@@ -583,30 +587,26 @@
         },
         {
           "rank": 9,
-          "title": "Tokyo Revengers",
-          "tmdb": {
-            "id": 105009,
-            "media_type": "tv",
-            "release_date": "2021-04-11"
-          }
-        },
-        {
-          "rank": 10,
           "title": "VisionQuest",
           "tmdb": {
             "id": 213375,
             "media_type": "tv",
             "release_date": "2026-10-13"
           }
+        },
+        {
+          "rank": 10,
+          "title": "2026 Asia Artist Awards",
+          "tmdb": null
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Taiwan on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Taiwan on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -620,11 +620,11 @@
         },
         {
           "rank": 2,
-          "title": "Spider-Man: Far from Home",
+          "title": "Ready Player One",
           "tmdb": {
-            "id": 429617,
+            "id": 333339,
             "media_type": "movie",
-            "release_date": "2019-06-28"
+            "release_date": "2018-03-28"
           }
         },
         {
@@ -638,15 +638,6 @@
         },
         {
           "rank": 4,
-          "title": "Ready Player One",
-          "tmdb": {
-            "id": 333339,
-            "media_type": "movie",
-            "release_date": "2018-03-28"
-          }
-        },
-        {
-          "rank": 5,
           "title": "The Gorge",
           "tmdb": {
             "id": 950396,
@@ -655,12 +646,21 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "Greyhound",
           "tmdb": {
             "id": 516486,
             "media_type": "movie",
             "release_date": "2020-07-09"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Matchbox the Movie",
+          "tmdb": {
+            "id": 1148365,
+            "media_type": "movie",
+            "release_date": "2026-10-05"
           }
         },
         {
@@ -674,15 +674,6 @@
         },
         {
           "rank": 8,
-          "title": "Matchbox the Movie",
-          "tmdb": {
-            "id": 1148365,
-            "media_type": "movie",
-            "release_date": "2026-10-05"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Snoopy Presents: 12 Days of Snoopy",
           "tmdb": {
             "id": 1780407,
@@ -691,22 +682,31 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "Men in Black",
           "tmdb": {
             "id": 607,
             "media_type": "movie",
             "release_date": "1997-07-02"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Eat Pray Love",
+          "tmdb": {
+            "id": 38167,
+            "media_type": "movie",
+            "release_date": "2010-08-12"
+          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Taiwan on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Taiwan on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -729,15 +729,6 @@
         },
         {
           "rank": 3,
-          "title": "Severance",
-          "tmdb": {
-            "id": 95396,
-            "media_type": "tv",
-            "release_date": "2022-02-17"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Slow Horses",
           "tmdb": {
             "id": 95480,
@@ -746,7 +737,25 @@
           }
         },
         {
+          "rank": 4,
+          "title": "Timberlake",
+          "tmdb": {
+            "id": 343253,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
+          }
+        },
+        {
           "rank": 5,
+          "title": "Severance",
+          "tmdb": {
+            "id": 95396,
+            "media_type": "tv",
+            "release_date": "2022-02-17"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Shrinking",
           "tmdb": {
             "id": 136311,
@@ -755,7 +764,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "12 12 12",
           "tmdb": {
             "id": 254630,
@@ -764,21 +773,12 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Ted Lasso",
-          "tmdb": {
-            "id": 97546,
-            "media_type": "tv",
-            "release_date": "2020-08-14"
-          }
-        },
-        {
           "rank": 8,
-          "title": "Timberlake",
+          "title": "Stick",
           "tmdb": {
-            "id": 343253,
+            "id": 248830,
             "media_type": "tv",
-            "release_date": "2026-12-10"
+            "release_date": "2025-06-03"
           }
         },
         {
@@ -792,21 +792,21 @@
         },
         {
           "rank": 10,
-          "title": "The Morning Show",
+          "title": "Ted Lasso",
           "tmdb": {
-            "id": 90282,
+            "id": 97546,
             "media_type": "tv",
-            "release_date": "2019-11-01"
+            "release_date": "2020-08-14"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Taiwan on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Taiwan on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -829,42 +829,6 @@
         },
         {
           "rank": 3,
-          "title": "Project Hail Mary",
-          "tmdb": {
-            "id": 687163,
-            "media_type": "movie",
-            "release_date": "2026-03-15"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Once Upon a Time... in Hollywood",
-          "tmdb": {
-            "id": 466272,
-            "media_type": "movie",
-            "release_date": "2019-07-24"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Back to the Future",
-          "tmdb": {
-            "id": 105,
-            "media_type": "movie",
-            "release_date": "1985-07-03"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Obsession",
           "tmdb": {
             "id": 1339713,
@@ -873,40 +837,76 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Thelma & Louise",
+          "rank": 4,
+          "title": "Project Hail Mary",
           "tmdb": {
-            "id": 1541,
+            "id": 687163,
             "media_type": "movie",
-            "release_date": "1991-05-24"
+            "release_date": "2026-03-15"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Harry Potter and the Philosopher's Stone",
+          "tmdb": {
+            "id": 671,
+            "media_type": "movie",
+            "release_date": "2001-11-16"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "aespa: MY First page",
+          "tmdb": {
+            "id": 1229421,
+            "media_type": "movie",
+            "release_date": "2024-02-14"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Resident Evil",
+          "tmdb": {
+            "id": 1423191,
+            "media_type": "movie",
+            "release_date": "2026-09-16"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Blue Moon",
+          "tmdb": {
+            "id": 1299655,
+            "media_type": "movie",
+            "release_date": "2025-10-17"
           }
         },
         {
           "rank": 9,
-          "title": "Merry Christmas, Mr. Lawrence",
-          "tmdb": {
-            "id": 11948,
-            "media_type": "movie",
-            "release_date": "1983-05-28"
-          }
-        },
-        {
-          "rank": 10,
           "title": "The Hunger Games",
           "tmdb": {
             "id": 70160,
             "media_type": "movie",
             "release_date": "2012-03-12"
           }
+        },
+        {
+          "rank": 10,
+          "title": "The Shawshank Redemption",
+          "tmdb": {
+            "id": 278,
+            "media_type": "movie",
+            "release_date": "1994-09-23"
+          }
         }
       ]
     },
     {
       "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in Taiwan on December 29, 2026",
+      "heading": "TOP Movies on Google in Taiwan on January 2, 2027",
       "category": "movies",
       "platform": "Google",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -947,33 +947,6 @@
         },
         {
           "rank": 5,
-          "title": "Heart of the Beast",
-          "tmdb": {
-            "id": 1263337,
-            "media_type": "movie",
-            "release_date": "2026-09-23"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Spider-Man: Brand New Day",
-          "tmdb": {
-            "id": 969681,
-            "media_type": "movie",
-            "release_date": "2026-07-29"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Chainsaw Man - The Movie: Reze Arc",
-          "tmdb": {
-            "id": 1218925,
-            "media_type": "movie",
-            "release_date": "2025-09-19"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Harry Potter and the Philosopher's Stone",
           "tmdb": {
             "id": 671,
@@ -982,31 +955,58 @@
           }
         },
         {
-          "rank": 9,
-          "title": "ATEEZ World Tour - Towards The Light : Will To Power",
+          "rank": 6,
+          "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
-            "id": 1259853,
+            "id": 673,
             "media_type": "movie",
-            "release_date": "2024-02-04"
+            "release_date": "2004-05-31"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Mandalorian and Grogu",
+          "tmdb": {
+            "id": 1228710,
+            "media_type": "movie",
+            "release_date": "2026-05-20"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Sunshine Women's Choir",
+          "tmdb": {
+            "id": 1481955,
+            "media_type": "movie",
+            "release_date": "2025-12-31"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Heart of the Beast",
+          "tmdb": {
+            "id": 1263337,
+            "media_type": "movie",
+            "release_date": "2026-09-23"
           }
         },
         {
           "rank": 10,
-          "title": "Harry Potter and the Chamber of Secrets",
+          "title": "Project Hail Mary",
           "tmdb": {
-            "id": 672,
+            "id": 687163,
             "media_type": "movie",
-            "release_date": "2002-11-13"
+            "release_date": "2026-03-15"
           }
         }
       ]
     },
     {
       "catalog_id": "myvideo.movies",
-      "heading": "TOP Movies on MyVideo in Taiwan on December 29, 2026",
+      "heading": "TOP Movies on MyVideo in Taiwan on January 2, 2027",
       "category": "movies",
       "platform": "MyVideo",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1020,51 +1020,42 @@
         },
         {
           "rank": 2,
-          "title": "G Storm",
+          "title": "A Good Lawyer's Wife",
           "tmdb": {
-            "id": 814785,
+            "id": 61952,
             "media_type": "movie",
-            "release_date": "2021-12-31"
+            "release_date": "2003-08-14"
           }
         },
         {
           "rank": 3,
-          "title": "Dead End",
+          "title": "Just Play Dead",
           "tmdb": {
-            "id": 11427,
+            "id": 1480574,
             "media_type": "movie",
-            "release_date": "2003-12-12"
+            "release_date": "2026-08-28"
           }
         },
         {
           "rank": 4,
-          "title": "Azooma",
+          "title": "The Pout-Pout Fish",
           "tmdb": {
-            "id": 137547,
+            "id": 1146058,
             "media_type": "movie",
-            "release_date": "2013-04-18"
+            "release_date": "2026-01-01"
           }
         },
         {
           "rank": 5,
-          "title": "Dune: Part Two",
+          "title": "Demon Hunters",
           "tmdb": {
-            "id": 693134,
+            "id": 1612923,
             "media_type": "movie",
-            "release_date": "2024-02-27"
+            "release_date": "2026-01-06"
           }
         },
         {
           "rank": 6,
-          "title": "Master Z: Ip Man Legacy",
-          "tmdb": {
-            "id": 450001,
-            "media_type": "movie",
-            "release_date": "2018-12-20"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Ne Zha 2",
           "tmdb": {
             "id": 980477,
@@ -1073,53 +1064,53 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Dune",
+          "rank": 7,
+          "title": "Dune: Part Two",
           "tmdb": {
-            "id": 438631,
+            "id": 693134,
             "media_type": "movie",
-            "release_date": "2021-09-15"
+            "release_date": "2024-02-27"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Sunshine Women's Choir",
+          "tmdb": {
+            "id": 1481955,
+            "media_type": "movie",
+            "release_date": "2025-12-31"
           }
         },
         {
           "rank": 9,
-          "title": "In Faith We Dream",
+          "title": "Dead End",
           "tmdb": {
-            "id": 1502602,
+            "id": 11427,
             "media_type": "movie",
-            "release_date": "2026-01-30"
+            "release_date": "2003-12-12"
           }
         },
         {
           "rank": 10,
-          "title": "Shelter",
+          "title": "Spider-Man: No Way Home",
           "tmdb": {
-            "id": 1290821,
+            "id": 634649,
             "media_type": "movie",
-            "release_date": "2026-01-28"
+            "release_date": "2021-12-15"
           }
         }
       ]
     },
     {
       "catalog_id": "myvideo.series",
-      "heading": "TOP TV Shows on MyVideo in Taiwan on December 29, 2026",
+      "heading": "TOP TV Shows on MyVideo in Taiwan on January 2, 2027",
       "category": "tv shows",
       "platform": "MyVideo",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Great Tipsy 1980s",
-          "tmdb": {
-            "id": 290789,
-            "media_type": "tv",
-            "release_date": "2026-12-06"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Good Partner",
           "tmdb": {
             "id": 243761,
@@ -1128,7 +1119,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 2,
           "title": "Story Starts from Bed",
           "tmdb": {
             "id": 293142,
@@ -1137,21 +1128,30 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Daughter of a Concubine",
+          "rank": 3,
+          "title": "The Great Tipsy 1980s",
           "tmdb": {
-            "id": 342038,
+            "id": 290789,
             "media_type": "tv",
-            "release_date": "2026-11-23"
+            "release_date": "2026-12-06"
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Good Partner",
           "tmdb": {
             "id": 243761,
             "media_type": "tv",
             "release_date": "2024-07-12"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Daughter of a Concubine",
+          "tmdb": {
+            "id": 342038,
+            "media_type": "tv",
+            "release_date": "2026-11-23"
           }
         },
         {
@@ -1174,15 +1174,6 @@
         },
         {
           "rank": 8,
-          "title": "Story Starts from Bed",
-          "tmdb": {
-            "id": 293142,
-            "media_type": "tv",
-            "release_date": "2026-11-28"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Pride and Prejudice",
           "tmdb": {
             "id": 1457,
@@ -1191,22 +1182,31 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "Beyond Paradise",
           "tmdb": {
             "id": 205072,
             "media_type": "tv",
             "release_date": "2023-02-24"
           }
+        },
+        {
+          "rank": 10,
+          "title": "The Cleaner",
+          "tmdb": {
+            "id": 132156,
+            "media_type": "tv",
+            "release_date": "2021-09-10"
+          }
         }
       ]
     },
     {
       "catalog_id": "myvideo.kids-overall",
-      "heading": "TOP Kids Overall on MyVideo in Taiwan on December 29, 2026",
+      "heading": "TOP Kids Overall on MyVideo in Taiwan on January 2, 2027",
       "category": "kids overall",
       "platform": "MyVideo",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1229,11 +1229,11 @@
         },
         {
           "rank": 3,
-          "title": "Bluey",
+          "title": "PAW Patrol: Ready, Race, Rescue!",
           "tmdb": {
-            "id": 82728,
-            "media_type": "tv",
-            "release_date": "2018-10-01"
+            "id": 624620,
+            "media_type": "movie",
+            "release_date": "2019-08-02"
           }
         },
         {
@@ -1247,15 +1247,20 @@
         },
         {
           "rank": 5,
-          "title": "PAW Patrol: Ready, Race, Rescue!",
+          "title": "Bluey",
           "tmdb": {
-            "id": 624620,
-            "media_type": "movie",
-            "release_date": "2019-08-02"
+            "id": 82728,
+            "media_type": "tv",
+            "release_date": "2018-10-01"
           }
         },
         {
           "rank": 6,
+          "title": "Baby Shark Toy Car",
+          "tmdb": null
+        },
+        {
+          "rank": 7,
           "title": "Pinkfong & Baby Shark's Space Adventure",
           "tmdb": {
             "id": 649233,
@@ -1264,17 +1269,12 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Baby Shark Toy Car",
-          "tmdb": null
-        },
-        {
           "rank": 8,
-          "title": "Tommy & Tuppence",
+          "title": "Stick Man",
           "tmdb": {
-            "id": 318312,
-            "media_type": "tv",
-            "release_date": "2026-09-15"
+            "id": 374251,
+            "media_type": "movie",
+            "release_date": "2015-12-07"
           }
         },
         {
@@ -1288,39 +1288,39 @@
         },
         {
           "rank": 10,
-          "title": "Pinkfong Super Rescue Team",
+          "title": "Superworm",
           "tmdb": {
-            "id": 283784,
-            "media_type": "tv",
-            "release_date": "2022-11-30"
+            "id": 912802,
+            "media_type": "movie",
+            "release_date": "2021-12-25"
           }
         }
       ]
     },
     {
       "catalog_id": "myvideo.entertainment-shows",
-      "heading": "TOP Entertainment Shows on MyVideo in Taiwan on December 29, 2026",
+      "heading": "TOP Entertainment Shows on MyVideo in Taiwan on January 2, 2027",
       "category": "entertainment shows",
       "platform": "MyVideo",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Bear Grylls is Running Wild",
+          "tmdb": {
+            "id": 319179,
+            "media_type": "tv",
+            "release_date": "2026-04-22"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Genius Go Go Go",
           "tmdb": {
             "id": 48376,
             "media_type": "tv",
             "release_date": null
-          }
-        },
-        {
-          "rank": 2,
-          "title": "The Graham Norton Show",
-          "tmdb": {
-            "id": 1220,
-            "media_type": "tv",
-            "release_date": "2007-02-22"
           }
         },
         {
@@ -1334,38 +1334,38 @@
         },
         {
           "rank": 4,
-          "title": "Bear Grylls is Running Wild",
+          "title": "Genius Go Go Go",
           "tmdb": {
-            "id": 319179,
+            "id": 48376,
             "media_type": "tv",
-            "release_date": "2026-04-22"
+            "release_date": null
           }
         },
         {
           "rank": 5,
-          "title": "Panda School",
-          "tmdb": {
-            "id": 331856,
-            "media_type": "tv",
-            "release_date": "2026-08-02"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Blue Planet III",
-          "tmdb": {
-            "id": 208929,
-            "media_type": "tv",
-            "release_date": "2026-11-01"
-          }
-        },
-        {
-          "rank": 7,
           "title": "The Graham Norton Show",
           "tmdb": {
             "id": 1220,
             "media_type": "tv",
             "release_date": "2007-02-22"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Big Bang Show",
+          "tmdb": {
+            "id": 616144,
+            "media_type": "movie",
+            "release_date": "2014-01-01"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Panda School",
+          "tmdb": {
+            "id": 331856,
+            "media_type": "tv",
+            "release_date": "2026-08-02"
           }
         },
         {
@@ -1379,57 +1379,49 @@
         },
         {
           "rank": 9,
-          "title": "The Graham Norton Show",
+          "title": "Blue Planet III",
           "tmdb": {
-            "id": 1220,
+            "id": 208929,
             "media_type": "tv",
-            "release_date": "2007-02-22"
+            "release_date": "2026-11-01"
           }
         },
         {
           "rank": 10,
-          "title": "Dee Girls Talk",
+          "title": "Big Bang Show",
           "tmdb": {
-            "id": 201900,
-            "media_type": "tv",
-            "release_date": "2022-02-14"
+            "id": 616144,
+            "media_type": "movie",
+            "release_date": "2014-01-01"
           }
         }
       ]
     },
     {
       "catalog_id": "myvideo.anime",
-      "heading": "TOP Anime on MyVideo in Taiwan on December 29, 2026",
+      "heading": "TOP Anime on MyVideo in Taiwan on January 2, 2027",
       "category": "anime",
       "platform": "MyVideo",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "A Record of a Mortal's Journey to Immortality",
-          "tmdb": {
-            "id": 106449,
-            "media_type": "tv",
-            "release_date": "2020-07-25"
-          }
+          "title": "The Fledgling Demon Lord&#39;s Starter Shop",
+          "tmdb": null
         },
         {
           "rank": 2,
-          "title": "Full Clearing Another World Under a Goddess with Zero Believers",
-          "tmdb": {
-            "id": 288588,
-            "media_type": "tv",
-            "release_date": "2026-10-11"
-          }
+          "title": "金光御九界終章之龍淵九決",
+          "tmdb": null
         },
         {
           "rank": 3,
-          "title": "Black Clover",
+          "title": "Magic Repo Man: Dumped by My Party, I'll Cash In with a Cute Support Fairy to Become the Strongest!",
           "tmdb": {
-            "id": 73223,
+            "id": 333622,
             "media_type": "tv",
-            "release_date": "2017-10-03"
+            "release_date": "2026-10-04"
           }
         },
         {
@@ -1443,15 +1435,33 @@
         },
         {
           "rank": 5,
-          "title": "Magic Repo Man: Dumped by My Party, I'll Cash In with a Cute Support Fairy to Become the Strongest!",
+          "title": "A Record of a Mortal's Journey to Immortality",
           "tmdb": {
-            "id": 333622,
+            "id": 106449,
             "media_type": "tv",
-            "release_date": "2026-10-04"
+            "release_date": "2020-07-25"
           }
         },
         {
           "rank": 6,
+          "title": "Full Clearing Another World Under a Goddess with Zero Believers",
+          "tmdb": {
+            "id": 288588,
+            "media_type": "tv",
+            "release_date": "2026-10-11"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "My Senior Brother is Too Steady",
+          "tmdb": {
+            "id": 218642,
+            "media_type": "tv",
+            "release_date": "2023-01-19"
+          }
+        },
+        {
+          "rank": 8,
           "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
           "tmdb": {
             "id": 313346,
@@ -1460,55 +1470,41 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-          "tmdb": {
-            "id": 283692,
-            "media_type": "tv",
-            "release_date": "2026-10-04"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé",
-          "tmdb": {
-            "id": 303060,
-            "media_type": "tv",
-            "release_date": "2026-10-04"
-          }
-        },
-        {
           "rank": 9,
-          "title": "The Exiled Heavy Knight Knows How to Game the System",
+          "title": "Black Clover",
           "tmdb": {
-            "id": 270603,
+            "id": 73223,
             "media_type": "tv",
-            "release_date": "2026-07-03"
+            "release_date": "2017-10-03"
           }
         },
         {
           "rank": 10,
-          "title": "Even the Student Council Has Its Holes!",
+          "title": "Detective Conan",
           "tmdb": {
-            "id": 283938,
+            "id": 30983,
             "media_type": "tv",
-            "release_date": "2026-10-04"
+            "release_date": "1996-01-08"
           }
         }
       ]
     },
     {
       "catalog_id": "catchplay.overall",
-      "heading": "TOP Overall on Catchplay in Taiwan on December 29, 2026",
+      "heading": "TOP Overall on Catchplay in Taiwan on January 2, 2027",
       "category": "overall",
       "platform": "Catchplay",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "2026 SBS GAYO DAEJEON Summer",
-          "tmdb": null
+          "title": "2026 SBS Gayo Daejeon",
+          "tmdb": {
+            "id": 1876736,
+            "media_type": "movie",
+            "release_date": null
+          }
         },
         {
           "rank": 2,
@@ -1591,10 +1587,10 @@
     },
     {
       "catalog_id": "catchplay.movies",
-      "heading": "TOP Movies on Catchplay in Taiwan on December 29, 2026",
+      "heading": "TOP Movies on Catchplay in Taiwan on January 2, 2027",
       "category": "movies",
       "platform": "Catchplay",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1691,10 +1687,10 @@
     },
     {
       "catalog_id": "catchplay.series",
-      "heading": "TOP TV Shows on Catchplay in Taiwan on December 29, 2026",
+      "heading": "TOP TV Shows on Catchplay in Taiwan on January 2, 2027",
       "category": "tv shows",
       "platform": "Catchplay",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1791,10 +1787,10 @@
     },
     {
       "catalog_id": "catchplay.rental-movies",
-      "heading": "TOP Rental Movies on Catchplay in Taiwan on December 29, 2026",
+      "heading": "TOP Rental Movies on Catchplay in Taiwan on January 2, 2027",
       "category": "rental movies",
       "platform": "Catchplay",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1891,10 +1887,10 @@
     },
     {
       "catalog_id": "hami-video.overall",
-      "heading": "TOP Overall on Hami Video in Taiwan on December 29, 2026",
+      "heading": "TOP Overall on Hami Video in Taiwan on January 2, 2027",
       "category": "overall",
       "platform": "Hami Video",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1922,6 +1918,15 @@
         },
         {
           "rank": 4,
+          "title": "Runner",
+          "tmdb": {
+            "id": 1377237,
+            "media_type": "movie",
+            "release_date": "2026-09-07"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Dune: Part Two",
           "tmdb": {
             "id": 693134,
@@ -1930,34 +1935,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Fall 2: Deadpoint",
-          "tmdb": {
-            "id": 1101412,
-            "media_type": "movie",
-            "release_date": "2026-09-01"
-          }
-        },
-        {
           "rank": 6,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Forbidden Fairytale",
-          "tmdb": {
-            "id": 1174128,
-            "media_type": "movie",
-            "release_date": "2025-01-08"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Wardriver",
           "tmdb": {
             "id": 938150,
@@ -1966,7 +1944,16 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 7,
+          "title": "Dune",
+          "tmdb": {
+            "id": 438631,
+            "media_type": "movie",
+            "release_date": "2021-09-15"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Gintama the Movie 2026: Yoshiwara in Flames",
           "tmdb": {
             "id": 1530941,
@@ -1975,22 +1962,31 @@
           }
         },
         {
-          "rank": 10,
-          "title": "The Enforcer",
+          "rank": 9,
+          "title": "Fall 2: Deadpoint",
           "tmdb": {
-            "id": 846433,
+            "id": 1101412,
             "media_type": "movie",
-            "release_date": "2022-09-22"
+            "release_date": "2026-09-01"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Forbidden Fairytale",
+          "tmdb": {
+            "id": 1174128,
+            "media_type": "movie",
+            "release_date": "2025-01-08"
           }
         }
       ]
     },
     {
       "catalog_id": "hami-video.series",
-      "heading": "TOP TV Shows on Hami Video in Taiwan on December 29, 2026",
+      "heading": "TOP TV Shows on Hami Video in Taiwan on January 2, 2027",
       "category": "tv shows",
       "platform": "Hami Video",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -2013,15 +2009,6 @@
         },
         {
           "rank": 3,
-          "title": "Against the Current",
-          "tmdb": {
-            "id": 282326,
-            "media_type": "tv",
-            "release_date": "2026-09-11"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Sacred Jewel",
           "tmdb": {
             "id": 258862,
@@ -2030,7 +2017,21 @@
           }
         },
         {
+          "rank": 4,
+          "title": "Kodoku no gurume",
+          "tmdb": null
+        },
+        {
           "rank": 5,
+          "title": "Against the Current",
+          "tmdb": {
+            "id": 282326,
+            "media_type": "tv",
+            "release_date": "2026-09-11"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Chef and My Fridge",
           "tmdb": {
             "id": 73036,
@@ -2039,25 +2040,7 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Found Family",
-          "tmdb": {
-            "id": 316616,
-            "media_type": "tv",
-            "release_date": "2026-12-20"
-          }
-        },
-        {
           "rank": 7,
-          "title": "My Genie Secretary",
-          "tmdb": {
-            "id": 331336,
-            "media_type": "tv",
-            "release_date": "2026-08-28"
-          }
-        },
-        {
-          "rank": 8,
           "title": "The Great Tipsy 1980s",
           "tmdb": {
             "id": 290789,
@@ -2066,31 +2049,40 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Running Man",
+          "rank": 8,
+          "title": "Found Family",
           "tmdb": {
-            "id": 33238,
+            "id": 316616,
             "media_type": "tv",
-            "release_date": "2010-07-11"
+            "release_date": "2026-12-20"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "My Genie Secretary",
+          "tmdb": {
+            "id": 331336,
+            "media_type": "tv",
+            "release_date": "2026-08-28"
           }
         },
         {
           "rank": 10,
-          "title": "kiDnap GAME",
+          "title": "My Sibling's Romance",
           "tmdb": {
-            "id": 320513,
+            "id": 247085,
             "media_type": "tv",
-            "release_date": "2026-10-06"
+            "release_date": "2024-03-01"
           }
         }
       ]
     },
     {
       "catalog_id": "hami-video.rental-movies",
-      "heading": "TOP Rental Movies on Hami Video in Taiwan on December 29, 2026",
+      "heading": "TOP Rental Movies on Hami Video in Taiwan on January 2, 2027",
       "category": "rental movies",
       "platform": "Hami Video",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -2140,53 +2132,53 @@
         },
         {
           "rank": 6,
-          "title": "Spider-Man: No Way Home",
+          "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
-            "id": 634649,
+            "id": 673,
             "media_type": "movie",
-            "release_date": "2021-12-15"
+            "release_date": "2004-05-31"
           }
         },
         {
           "rank": 7,
+          "title": "Harry Potter and the Goblet of Fire",
+          "tmdb": {
+            "id": 674,
+            "media_type": "movie",
+            "release_date": "2005-11-16"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Doraemon the Movie: New Nobita and the Castle of the Undersea Devil",
           "tmdb": null
         },
         {
-          "rank": 8,
+          "rank": 9,
+          "title": "Harry Potter and the Chamber of Secrets",
+          "tmdb": {
+            "id": 672,
+            "media_type": "movie",
+            "release_date": "2002-11-13"
+          }
+        },
+        {
+          "rank": 10,
           "title": "HERO! HITO!",
           "tmdb": {
             "id": 1546166,
             "media_type": "movie",
             "release_date": "2025-12-25"
           }
-        },
-        {
-          "rank": 9,
-          "title": "Heart of the Beast",
-          "tmdb": {
-            "id": 1263337,
-            "media_type": "movie",
-            "release_date": "2026-09-23"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "PAW Patrol: The Dino Movie",
-          "tmdb": {
-            "id": 1185806,
-            "media_type": "movie",
-            "release_date": "2026-07-23"
-          }
         }
       ]
     },
     {
       "catalog_id": "hami-video.anime",
-      "heading": "TOP Anime on Hami Video in Taiwan on December 29, 2026",
+      "heading": "TOP Anime on Hami Video in Taiwan on January 2, 2027",
       "category": "anime",
       "platform": "Hami Video",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -2200,20 +2192,20 @@
         },
         {
           "rank": 2,
-          "title": "Magic Repo Man: Dumped by My Party, I'll Cash In with a Cute Support Fairy to Become the Strongest!",
-          "tmdb": {
-            "id": 333622,
-            "media_type": "tv",
-            "release_date": "2026-10-04"
-          }
-        },
-        {
-          "rank": 3,
           "title": "The Exiled Heavy Knight Knows How to Game the System",
           "tmdb": {
             "id": 270603,
             "media_type": "tv",
             "release_date": "2026-07-03"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Magic Repo Man: Dumped by My Party, I'll Cash In with a Cute Support Fairy to Become the Strongest!",
+          "tmdb": {
+            "id": 333622,
+            "media_type": "tv",
+            "release_date": "2026-10-04"
           }
         },
         {
@@ -2227,20 +2219,20 @@
         },
         {
           "rank": 5,
-          "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
-          "tmdb": {
-            "id": 237150,
-            "media_type": "tv",
-            "release_date": "2024-04-07"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
           "tmdb": {
             "id": 313068,
             "media_type": "tv",
             "release_date": "2026-10-05"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
+          "tmdb": {
+            "id": 237150,
+            "media_type": "tv",
+            "release_date": "2024-04-07"
           }
         },
         {
@@ -2263,30 +2255,30 @@
         },
         {
           "rank": 9,
-          "title": "Black Clover",
-          "tmdb": {
-            "id": 73223,
-            "media_type": "tv",
-            "release_date": "2017-10-03"
-          }
-        },
-        {
-          "rank": 10,
           "title": "The World's Strongest Witch",
           "tmdb": {
             "id": 321518,
             "media_type": "tv",
             "release_date": "2026-10-07"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Black Clover",
+          "tmdb": {
+            "id": 73223,
+            "media_type": "tv",
+            "release_date": "2017-10-03"
+          }
         }
       ]
     },
     {
       "catalog_id": "friday.overall",
-      "heading": "TOP Overall on friDay in Taiwan on December 29, 2026",
+      "heading": "TOP Overall on friDay in Taiwan on January 2, 2027",
       "category": "overall",
       "platform": "friDay",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -2300,20 +2292,6 @@
         },
         {
           "rank": 2,
-          "title": "Chef and My Fridge",
-          "tmdb": {
-            "id": 73036,
-            "media_type": "tv",
-            "release_date": "2014-11-17"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "MY GRUMPY SECRETARY - THE ASSISTANTS",
-          "tmdb": null
-        },
-        {
-          "rank": 4,
           "title": "Running Man",
           "tmdb": {
             "id": 33238,
@@ -2322,21 +2300,25 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Crayon Shin-chan: Intense Battle! Robo Dad Strikes Back",
-          "tmdb": null
-        },
-        {
-          "rank": 6,
-          "title": "Family Matters",
+          "rank": 3,
+          "title": "Whenever Possible",
           "tmdb": {
-            "id": 2685,
+            "id": 247805,
             "media_type": "tv",
-            "release_date": "1989-09-22"
+            "release_date": "2024-04-23"
           }
         },
         {
-          "rank": 7,
+          "rank": 4,
+          "title": "Chef and My Fridge",
+          "tmdb": {
+            "id": 73036,
+            "media_type": "tv",
+            "release_date": "2014-11-17"
+          }
+        },
+        {
+          "rank": 5,
           "title": "대탈출: 도시괴담",
           "tmdb": {
             "id": 341627,
@@ -2345,13 +2327,23 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Whenever Possible",
+          "rank": 6,
+          "title": "Crayon Shin-chan: Intense Battle! Robo Dad Strikes Back",
+          "tmdb": null
+        },
+        {
+          "rank": 7,
+          "title": "Family Matters",
           "tmdb": {
-            "id": 247805,
+            "id": 2685,
             "media_type": "tv",
-            "release_date": "2024-04-23"
+            "release_date": "1989-09-22"
           }
+        },
+        {
+          "rank": 8,
+          "title": "MY GRUMPY SECRETARY - THE ASSISTANTS",
+          "tmdb": null
         },
         {
           "rank": 9,
@@ -2364,21 +2356,21 @@
         },
         {
           "rank": 10,
-          "title": "Home Alone",
+          "title": "1 Night and 2 Days",
           "tmdb": {
-            "id": 771,
-            "media_type": "movie",
-            "release_date": "1990-11-16"
+            "id": 30801,
+            "media_type": "tv",
+            "release_date": "2007-08-05"
           }
         }
       ]
     },
     {
       "catalog_id": "friday.movies",
-      "heading": "TOP Movies on friDay in Taiwan on December 29, 2026",
+      "heading": "TOP Movies on friDay in Taiwan on January 2, 2027",
       "category": "movies",
       "platform": "friDay",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -2392,33 +2384,6 @@
         },
         {
           "rank": 2,
-          "title": "Merry Christmas, Mr. Lawrence",
-          "tmdb": {
-            "id": 11948,
-            "media_type": "movie",
-            "release_date": "1983-05-28"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Tokyo Godfathers",
-          "tmdb": {
-            "id": 13398,
-            "media_type": "movie",
-            "release_date": "2003-12-05"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Ghost in the Shell",
-          "tmdb": {
-            "id": 315837,
-            "media_type": "movie",
-            "release_date": "2017-03-29"
-          }
-        },
-        {
-          "rank": 5,
           "title": "All About Lily Chou-Chou",
           "tmdb": {
             "id": 16664,
@@ -2427,16 +2392,16 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Yi Yi",
+          "rank": 3,
+          "title": "Doraemon: Nobita and the Castle of the Undersea Devil",
           "tmdb": {
-            "id": 25538,
+            "id": 147576,
             "media_type": "movie",
-            "release_date": "2000-09-20"
+            "release_date": "1983-03-12"
           }
         },
         {
-          "rank": 7,
+          "rank": 4,
           "title": "Doraemon: Nobita and the Galaxy Super-express",
           "tmdb": {
             "id": 106164,
@@ -2445,62 +2410,71 @@
           }
         },
         {
-          "rank": 8,
-          "title": "The Big Blue",
+          "rank": 5,
+          "title": "Doraemon: Nobita's Great Adventure in the South Seas",
           "tmdb": {
-            "id": 175,
+            "id": 105444,
             "media_type": "movie",
-            "release_date": "1988-05-10"
+            "release_date": "1998-03-07"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Doraemon: Nobita and the Spiral City",
+          "tmdb": {
+            "id": 163394,
+            "media_type": "movie",
+            "release_date": "1997-03-08"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Emmanuelle 2: Lantivierge",
+          "tmdb": {
+            "id": 28209,
+            "media_type": "movie",
+            "release_date": "1975-12-15"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Doraemon: Nobita's Diary on the Creation of the World",
+          "tmdb": {
+            "id": 162069,
+            "media_type": "movie",
+            "release_date": "1995-03-04"
           }
         },
         {
           "rank": 9,
-          "title": "Doraemon: Nobita and the Knights on Dinosaurs",
+          "title": "Merry Christmas, Mr. Lawrence",
           "tmdb": {
-            "id": 72565,
+            "id": 11948,
             "media_type": "movie",
-            "release_date": "1987-03-14"
+            "release_date": "1983-05-28"
           }
         },
         {
           "rank": 10,
-          "title": "Mr. Vampire",
+          "title": "Lost Paradise",
           "tmdb": {
-            "id": 67342,
+            "id": 68606,
             "media_type": "movie",
-            "release_date": "1985-11-07"
+            "release_date": "1997-05-10"
           }
         }
       ]
     },
     {
       "catalog_id": "friday.kids-overall",
-      "heading": "TOP Kids Overall on friDay in Taiwan on December 29, 2026",
+      "heading": "TOP Kids Overall on friDay in Taiwan on January 2, 2027",
       "category": "kids overall",
       "platform": "friDay",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
-          "tmdb": {
-            "id": 1311031,
-            "media_type": "movie",
-            "release_date": "2025-07-18"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "A New Dawn",
-          "tmdb": {
-            "id": 1279865,
-            "media_type": "movie",
-            "release_date": "2026-03-06"
-          }
-        },
-        {
-          "rank": 3,
           "title": "JUJUTSU KAISEN: Hidden Inventory / Premature Death - The Movie",
           "tmdb": {
             "id": 1338799,
@@ -2509,7 +2483,34 @@
           }
         },
         {
+          "rank": 2,
+          "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+          "tmdb": {
+            "id": 1311031,
+            "media_type": "movie",
+            "release_date": "2025-07-18"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "VIRGIN PUNK Clockwork Girl",
+          "tmdb": {
+            "id": 1360829,
+            "media_type": "movie",
+            "release_date": "2025-06-27"
+          }
+        },
+        {
           "rank": 4,
+          "title": "A New Dawn",
+          "tmdb": {
+            "id": 1279865,
+            "media_type": "movie",
+            "release_date": "2026-03-06"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Minions & Monsters",
           "tmdb": {
             "id": 1315772,
@@ -2518,7 +2519,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "The Super Mario Galaxy Movie",
           "tmdb": {
             "id": 1226863,
@@ -2527,16 +2528,25 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Tokyo Godfathers",
+          "rank": 7,
+          "title": "New Dimension! Crayon Shinchan the Movie: Battle of Supernatural Powers ~Flying Sushi~",
           "tmdb": {
-            "id": 13398,
+            "id": 1059572,
             "media_type": "movie",
-            "release_date": "2003-12-05"
+            "release_date": "2023-08-04"
           }
         },
         {
-          "rank": 7,
+          "rank": 8,
+          "title": "Forgotten Island",
+          "tmdb": {
+            "id": 1465063,
+            "media_type": "movie",
+            "release_date": "2026-09-10"
+          }
+        },
+        {
+          "rank": 9,
           "title": "PAW Patrol: The Dino Movie",
           "tmdb": {
             "id": 1185806,
@@ -2545,40 +2555,22 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Detective Conan",
-          "tmdb": {
-            "id": 30983,
-            "media_type": "tv",
-            "release_date": "1996-01-08"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Ghost in the Shell",
-          "tmdb": {
-            "id": 315837,
-            "media_type": "movie",
-            "release_date": "2017-03-29"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Captain Sabertooth and the Countess of Grel",
+          "title": "Doraemon: Nobita and the Castle of the Undersea Devil",
           "tmdb": {
-            "id": 1342341,
+            "id": 147576,
             "media_type": "movie",
-            "release_date": "2025-02-07"
+            "release_date": "1983-03-12"
           }
         }
       ]
     },
     {
       "catalog_id": "friday.rental-movies",
-      "heading": "TOP Rental Movies on friDay in Taiwan on December 29, 2026",
+      "heading": "TOP Rental Movies on friDay in Taiwan on January 2, 2027",
       "category": "rental movies",
       "platform": "friDay",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -2592,60 +2584,33 @@
         },
         {
           "rank": 2,
-          "title": "Dead End",
+          "title": "Demon Hunters",
           "tmdb": {
-            "id": 85054,
-            "media_type": "tv",
-            "release_date": "2019-02-26"
+            "id": 1612923,
+            "media_type": "movie",
+            "release_date": "2026-01-06"
           }
         },
         {
           "rank": 3,
-          "title": "The Odyssey",
+          "title": "Street Fighter",
           "tmdb": {
-            "id": 1368337,
+            "id": 1153576,
             "media_type": "movie",
-            "release_date": "2026-07-15"
+            "release_date": "2026-10-13"
           }
         },
         {
           "rank": 4,
-          "title": "Emergency Interrogation Room: The Final",
+          "title": "Uranus 2324",
           "tmdb": {
-            "id": 1063020,
+            "id": 1167366,
             "media_type": "movie",
-            "release_date": "2025-12-26"
+            "release_date": "2024-07-04"
           }
         },
         {
           "rank": 5,
-          "title": "Wind Up: The Movie",
-          "tmdb": {
-            "id": 1617484,
-            "media_type": "movie",
-            "release_date": "2026-07-02"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Climbing for Life",
-          "tmdb": {
-            "id": 1532481,
-            "media_type": "movie",
-            "release_date": "2025-10-31"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Covet: Island of Desire",
-          "tmdb": {
-            "id": 458083,
-            "media_type": "movie",
-            "release_date": "2017-05-04"
-          }
-        },
-        {
-          "rank": 8,
           "title": "The Journey to Gyeong-ju",
           "tmdb": {
             "id": 1235769,
@@ -2654,44 +2619,62 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Heart of the Beast",
+          "rank": 6,
+          "title": "Dead End",
           "tmdb": {
-            "id": 1263337,
+            "id": 11427,
             "media_type": "movie",
-            "release_date": "2026-09-23"
+            "release_date": "2003-12-12"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Emergency Interrogation Room: The Final",
+          "tmdb": {
+            "id": 1063020,
+            "media_type": "movie",
+            "release_date": "2025-12-26"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Odyssey",
+          "tmdb": {
+            "id": 1368337,
+            "media_type": "movie",
+            "release_date": "2026-07-15"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "After-School Exorcism Club",
+          "tmdb": {
+            "id": 322054,
+            "media_type": "tv",
+            "release_date": "2026-05-22"
           }
         },
         {
           "rank": 10,
-          "title": "A Hard Day",
+          "title": "The Social Reckoning",
           "tmdb": {
-            "id": 269494,
+            "id": 1281331,
             "media_type": "movie",
-            "release_date": "2014-05-29"
+            "release_date": "2026-10-07"
           }
         }
       ]
     },
     {
       "catalog_id": "friday.anime",
-      "heading": "TOP Anime on friDay in Taiwan on December 29, 2026",
+      "heading": "TOP Anime on friDay in Taiwan on January 2, 2027",
       "category": "anime",
       "platform": "friDay",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Black Clover",
-          "tmdb": {
-            "id": 73223,
-            "media_type": "tv",
-            "release_date": "2017-10-03"
-          }
-        },
-        {
-          "rank": 2,
           "title": "KochiKame - The Movie: Save the Kachidoki Bridge!",
           "tmdb": {
             "id": 253407,
@@ -2700,43 +2683,7 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Even the Student Council Has Its Holes!",
-          "tmdb": {
-            "id": 283938,
-            "media_type": "tv",
-            "release_date": "2026-10-04"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "The Exiled Heavy Knight Knows How to Game the System",
-          "tmdb": {
-            "id": 270603,
-            "media_type": "tv",
-            "release_date": "2026-07-03"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Ace of Diamond",
-          "tmdb": {
-            "id": 60761,
-            "media_type": "tv",
-            "release_date": "2013-10-06"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-          "tmdb": {
-            "id": 313346,
-            "media_type": "tv",
-            "release_date": "2026-10-07"
-          }
-        },
-        {
-          "rank": 7,
+          "rank": 2,
           "title": "The Immortal Ascension",
           "tmdb": {
             "id": 243224,
@@ -2745,16 +2692,43 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Firefly Wedding",
+          "rank": 3,
+          "title": "The Exiled Heavy Knight Knows How to Game the System",
           "tmdb": {
-            "id": 320909,
+            "id": 270603,
             "media_type": "tv",
-            "release_date": "2026-10-09"
+            "release_date": "2026-07-03"
           }
         },
         {
-          "rank": 9,
+          "rank": 4,
+          "title": "Noragami",
+          "tmdb": {
+            "id": 64710,
+            "media_type": "tv",
+            "release_date": "2014-01-05"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Black Clover",
+          "tmdb": {
+            "id": 73223,
+            "media_type": "tv",
+            "release_date": "2017-10-03"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Detective Conan",
+          "tmdb": {
+            "id": 30983,
+            "media_type": "tv",
+            "release_date": "1996-01-08"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Full Clearing Another World Under a Goddess with Zero Believers",
           "tmdb": {
             "id": 288588,
@@ -2763,12 +2737,30 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 8,
+          "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+          "tmdb": {
+            "id": 313346,
+            "media_type": "tv",
+            "release_date": "2026-10-07"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
           "tmdb": {
             "id": 283692,
             "media_type": "tv",
             "release_date": "2026-10-04"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Ace of Diamond",
+          "tmdb": {
+            "id": 60761,
+            "media_type": "tv",
+            "release_date": "2013-10-06"
           }
         }
       ]

@@ -1,34 +1,34 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/jamaica/",
-  "page_title": "TOP 10 on Streaming in Jamaica on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Jamaica on January 2, 2027",
   "region": "jamaica",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:00:32.091653+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:23:32.874448+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Jamaica on December 29, 2026",
+      "heading": "TOP Movies on Netflix in Jamaica on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Give Me Some Sugah",
-          "tmdb": {
-            "id": 1559982,
-            "media_type": "movie",
-            "release_date": "2026-12-16"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Mission: Cross 2",
           "tmdb": {
             "id": 1579433,
             "media_type": "movie",
             "release_date": "2026-12-25"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Give Me Some Sugah",
+          "tmdb": {
+            "id": 1559982,
+            "media_type": "movie",
+            "release_date": "2026-12-16"
           }
         },
         {
@@ -42,6 +42,24 @@
         },
         {
           "rank": 4,
+          "title": "Sonic the Hedgehog 2",
+          "tmdb": {
+            "id": 675353,
+            "media_type": "movie",
+            "release_date": "2022-03-30"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Repentance",
+          "tmdb": {
+            "id": 80920,
+            "media_type": "movie",
+            "release_date": "2014-02-28"
+          }
+        },
+        {
+          "rank": 6,
           "title": "The Replacement Killers",
           "tmdb": {
             "id": 11702,
@@ -50,34 +68,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Ray Gunn",
-          "tmdb": {
-            "id": 940009,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Bad Day",
-          "tmdb": {
-            "id": 1515392,
-            "media_type": "movie",
-            "release_date": "2026-12-11"
-          }
-        },
-        {
           "rank": 7,
-          "title": "Proxies",
-          "tmdb": {
-            "id": 1623160,
-            "media_type": "movie",
-            "release_date": "2026-12-11"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Revenge",
           "tmdb": {
             "id": 1620334,
@@ -86,53 +77,44 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Another Disaster Holiday",
+          "rank": 8,
+          "title": "Surf's Up 2: WaveMania",
           "tmdb": {
-            "id": 1780021,
+            "id": 411840,
+            "media_type": "movie",
+            "release_date": "2017-01-26"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Bad Day",
+          "tmdb": {
+            "id": 1515392,
             "media_type": "movie",
             "release_date": "2026-12-11"
           }
         },
         {
           "rank": 10,
-          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "title": "Ray Gunn",
           "tmdb": {
-            "id": 1457866,
+            "id": 940009,
             "media_type": "movie",
-            "release_date": "2026-11-24"
+            "release_date": "2026-12-02"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Jamaica on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in Jamaica on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Raw",
-          "tmdb": {
-            "id": 4656,
-            "media_type": "tv",
-            "release_date": "1993-01-11"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Raising the Cannons",
-          "tmdb": {
-            "id": 342511,
-            "media_type": "tv",
-            "release_date": "2026-12-18"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Emily in Paris",
           "tmdb": {
             "id": 82596,
@@ -141,7 +123,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 2,
           "title": "From",
           "tmdb": {
             "id": 124364,
@@ -150,12 +132,30 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 3,
+          "title": "Rick and Morty",
+          "tmdb": {
+            "id": 60625,
+            "media_type": "tv",
+            "release_date": "2013-12-02"
+          }
+        },
+        {
+          "rank": 4,
           "title": "The Rookie",
           "tmdb": {
             "id": 79744,
             "media_type": "tv",
             "release_date": "2018-10-16"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Raising the Cannons",
+          "tmdb": {
+            "id": 342511,
+            "media_type": "tv",
+            "release_date": "2026-12-18"
           }
         },
         {
@@ -169,20 +169,20 @@
         },
         {
           "rank": 7,
+          "title": "The Åre Murders",
+          "tmdb": {
+            "id": 224021,
+            "media_type": "tv",
+            "release_date": "2025-02-06"
+          }
+        },
+        {
+          "rank": 8,
           "title": "The Patrick Star Show",
           "tmdb": {
             "id": 126824,
             "media_type": "tv",
             "release_date": "2021-07-09"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Sunshine Girls",
-          "tmdb": {
-            "id": 331822,
-            "media_type": "tv",
-            "release_date": "2026-12-15"
           }
         },
         {
@@ -207,10 +207,10 @@
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in Jamaica on December 29, 2026",
+      "heading": "TOP Movies on Disney+ in Jamaica on January 2, 2027",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -233,15 +233,6 @@
         },
         {
           "rank": 3,
-          "title": "The Avengers",
-          "tmdb": {
-            "id": 24428,
-            "media_type": "movie",
-            "release_date": "2012-04-25"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Avengers: Endgame",
           "tmdb": {
             "id": 299534,
@@ -250,25 +241,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Deadpool & Wolverine",
-          "tmdb": {
-            "id": 533535,
-            "media_type": "movie",
-            "release_date": "2024-07-24"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Fantastic 4: First Steps",
-          "tmdb": {
-            "id": 617126,
-            "media_type": "movie",
-            "release_date": "2025-07-23"
-          }
-        },
-        {
-          "rank": 7,
+          "rank": 4,
           "title": "Ratatouille",
           "tmdb": {
             "id": 2062,
@@ -277,16 +250,25 @@
           }
         },
         {
-          "rank": 8,
-          "title": "The Dog Stars",
+          "rank": 5,
+          "title": "The Avengers",
           "tmdb": {
-            "id": 1384216,
+            "id": 24428,
             "media_type": "movie",
-            "release_date": "2026-08-26"
+            "release_date": "2012-04-25"
           }
         },
         {
-          "rank": 9,
+          "rank": 6,
+          "title": "Deadpool & Wolverine",
+          "tmdb": {
+            "id": 533535,
+            "media_type": "movie",
+            "release_date": "2024-07-24"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Avengers: Age of Ultron",
           "tmdb": {
             "id": 99861,
@@ -295,22 +277,40 @@
           }
         },
         {
-          "rank": 10,
-          "title": "The Grinch",
+          "rank": 8,
+          "title": "Iron Man",
           "tmdb": {
-            "id": 360920,
+            "id": 1726,
             "media_type": "movie",
-            "release_date": "2018-11-08"
+            "release_date": "2008-04-30"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Fantastic 4: First Steps",
+          "tmdb": {
+            "id": 617126,
+            "media_type": "movie",
+            "release_date": "2025-07-23"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Captain America: Civil War",
+          "tmdb": {
+            "id": 271110,
+            "media_type": "movie",
+            "release_date": "2016-04-27"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in Jamaica on December 29, 2026",
+      "heading": "TOP TV Shows on Disney+ in Jamaica on January 2, 2027",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -333,33 +333,6 @@
         },
         {
           "rank": 3,
-          "title": "The Remarried Empress",
-          "tmdb": {
-            "id": 279246,
-            "media_type": "tv",
-            "release_date": "2026-11-03"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "VisionQuest",
-          "tmdb": {
-            "id": 213375,
-            "media_type": "tv",
-            "release_date": "2026-10-13"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Percy Jackson and the Olympians",
-          "tmdb": {
-            "id": 103540,
-            "media_type": "tv",
-            "release_date": "2023-12-19"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Bluey",
           "tmdb": {
             "id": 82728,
@@ -368,25 +341,34 @@
           }
         },
         {
+          "rank": 4,
+          "title": "The Remarried Empress",
+          "tmdb": {
+            "id": 279246,
+            "media_type": "tv",
+            "release_date": "2026-11-03"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Bluey Compilations",
+          "tmdb": {
+            "id": 328337,
+            "media_type": "tv",
+            "release_date": "2026-07-02"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "VisionQuest",
+          "tmdb": {
+            "id": 213375,
+            "media_type": "tv",
+            "release_date": "2026-10-13"
+          }
+        },
+        {
           "rank": 7,
-          "title": "Tokyo Revengers",
-          "tmdb": {
-            "id": 105009,
-            "media_type": "tv",
-            "release_date": "2021-04-11"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Malcolm in the Middle",
-          "tmdb": {
-            "id": 2004,
-            "media_type": "tv",
-            "release_date": "2000-01-09"
-          }
-        },
-        {
-          "rank": 9,
           "title": "The Simpsons",
           "tmdb": {
             "id": 456,
@@ -395,12 +377,30 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Bluey Compilations",
+          "rank": 8,
+          "title": "Percy Jackson and the Olympians",
           "tmdb": {
-            "id": 328337,
+            "id": 103540,
             "media_type": "tv",
-            "release_date": "2026-07-02"
+            "release_date": "2023-12-19"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Malcolm in the Middle",
+          "tmdb": {
+            "id": 2004,
+            "media_type": "tv",
+            "release_date": "2000-01-09"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Miraculous: Tales of Ladybug & Cat Noir",
+          "tmdb": {
+            "id": 65334,
+            "media_type": "tv",
+            "release_date": "2015-10-19"
           }
         }
       ]

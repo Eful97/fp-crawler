@@ -1,16 +1,16 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/uganda/",
-  "page_title": "TOP 10 on Streaming in Uganda on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Uganda on January 2, 2027",
   "region": "uganda",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:06:34.388842+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:25:28.978860+00:00",
   "charts": [
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Uganda on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Uganda on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -24,11 +24,11 @@
         },
         {
           "rank": 2,
-          "title": "Mayday",
+          "title": "Matchbox the Movie",
           "tmdb": {
-            "id": 1137844,
+            "id": 1148365,
             "media_type": "movie",
-            "release_date": "2026-09-03"
+            "release_date": "2026-10-05"
           }
         },
         {
@@ -42,42 +42,15 @@
         },
         {
           "rank": 4,
-          "title": "Matchbox the Movie",
+          "title": "Mayday",
           "tmdb": {
-            "id": 1148365,
+            "id": 1137844,
             "media_type": "movie",
-            "release_date": "2026-10-05"
+            "release_date": "2026-09-03"
           }
         },
         {
           "rank": 5,
-          "title": "The Family Plan",
-          "tmdb": {
-            "id": 1029575,
-            "media_type": "movie",
-            "release_date": "2023-12-14"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Instigators",
-          "tmdb": {
-            "id": 1059064,
-            "media_type": "movie",
-            "release_date": "2024-08-02"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Ghosted",
-          "tmdb": {
-            "id": 868759,
-            "media_type": "movie",
-            "release_date": "2023-04-18"
-          }
-        },
-        {
-          "rank": 8,
           "title": "F1",
           "tmdb": {
             "id": 911430,
@@ -86,7 +59,16 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 6,
+          "title": "The Family Plan 2",
+          "tmdb": {
+            "id": 1363123,
+            "media_type": "movie",
+            "release_date": "2025-11-11"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Wolfs",
           "tmdb": {
             "id": 877817,
@@ -95,22 +77,40 @@
           }
         },
         {
-          "rank": 10,
-          "title": "The Family Plan 2",
+          "rank": 8,
+          "title": "The Family Plan",
           "tmdb": {
-            "id": 1363123,
+            "id": 1029575,
             "media_type": "movie",
-            "release_date": "2025-11-11"
+            "release_date": "2023-12-14"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Instigators",
+          "tmdb": {
+            "id": 1059064,
+            "media_type": "movie",
+            "release_date": "2024-08-02"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Ghosted",
+          "tmdb": {
+            "id": 868759,
+            "media_type": "movie",
+            "release_date": "2023-04-18"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Uganda on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Uganda on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -133,20 +133,20 @@
         },
         {
           "rank": 3,
-          "title": "Silo",
-          "tmdb": {
-            "id": 125988,
-            "media_type": "tv",
-            "release_date": "2023-05-04"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Bad Monkey",
           "tmdb": {
             "id": 130853,
             "media_type": "tv",
             "release_date": "2024-08-13"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Silo",
+          "tmdb": {
+            "id": 125988,
+            "media_type": "tv",
+            "release_date": "2023-05-04"
           }
         },
         {
@@ -160,15 +160,6 @@
         },
         {
           "rank": 6,
-          "title": "Slow Horses",
-          "tmdb": {
-            "id": 95480,
-            "media_type": "tv",
-            "release_date": "2022-04-01"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Timberlake",
           "tmdb": {
             "id": 343253,
@@ -177,12 +168,21 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "Your Friends & Neighbors",
           "tmdb": {
             "id": 241609,
             "media_type": "tv",
             "release_date": "2025-04-10"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Foundation",
+          "tmdb": {
+            "id": 93740,
+            "media_type": "tv",
+            "release_date": "2021-09-23"
           }
         },
         {
@@ -196,52 +196,25 @@
         },
         {
           "rank": 10,
-          "title": "See",
+          "title": "Slow Horses",
           "tmdb": {
-            "id": 80752,
+            "id": 95480,
             "media_type": "tv",
-            "release_date": "2019-11-01"
+            "release_date": "2022-04-01"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Uganda on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Uganda on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Home Alone",
-          "tmdb": {
-            "id": 771,
-            "media_type": "movie",
-            "release_date": "1990-11-16"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Beyond the Lights",
-          "tmdb": {
-            "id": 241771,
-            "media_type": "movie",
-            "release_date": "2014-11-14"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Moana 2",
-          "tmdb": {
-            "id": 1241982,
-            "media_type": "movie",
-            "release_date": "2024-11-21"
-          }
-        },
-        {
-          "rank": 4,
           "title": "The Odyssey",
           "tmdb": {
             "id": 1368337,
@@ -250,34 +223,43 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Dune",
+          "rank": 2,
+          "title": "The Three Stooges",
           "tmdb": {
-            "id": 438631,
+            "id": 76489,
             "media_type": "movie",
-            "release_date": "2021-09-15"
+            "release_date": "2012-04-13"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Deadpool & Wolverine",
+          "tmdb": {
+            "id": 533535,
+            "media_type": "movie",
+            "release_date": "2024-07-24"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Saving Private Ryan",
+          "tmdb": {
+            "id": 857,
+            "media_type": "movie",
+            "release_date": "1998-07-24"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Mutiny",
+          "tmdb": {
+            "id": 1288445,
+            "media_type": "movie",
+            "release_date": "2026-08-19"
           }
         },
         {
           "rank": 6,
-          "title": "Shelter",
-          "tmdb": {
-            "id": 1290821,
-            "media_type": "movie",
-            "release_date": "2026-01-28"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Fifty Shades Freed",
-          "tmdb": {
-            "id": 337167,
-            "media_type": "movie",
-            "release_date": "2018-01-17"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
@@ -286,31 +268,49 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Fifty Shades Darker",
+          "rank": 7,
+          "title": "Taken 3",
           "tmdb": {
-            "id": 341174,
+            "id": 260346,
             "media_type": "movie",
-            "release_date": "2017-02-08"
+            "release_date": "2014-12-16"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Mrs. Doubtfire",
+          "tmdb": {
+            "id": 788,
+            "media_type": "movie",
+            "release_date": "1993-11-24"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Far from the Madding Crowd",
+          "tmdb": {
+            "id": 250734,
+            "media_type": "movie",
+            "release_date": "2015-04-23"
           }
         },
         {
           "rank": 10,
-          "title": "F9",
+          "title": "I, Robot",
           "tmdb": {
-            "id": 385128,
+            "id": 2048,
             "media_type": "movie",
-            "release_date": "2021-05-19"
+            "release_date": "2004-07-15"
           }
         }
       ]
     },
     {
       "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in Uganda on December 29, 2026",
+      "heading": "TOP Movies on Google in Uganda on January 2, 2027",
       "category": "movies",
       "platform": "Google",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -324,6 +324,15 @@
         },
         {
           "rank": 2,
+          "title": "Rango",
+          "tmdb": {
+            "id": 44896,
+            "media_type": "movie",
+            "release_date": "2011-03-02"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Home Alone",
           "tmdb": {
             "id": 771,
@@ -332,7 +341,39 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
+          "title": "The Perfect Guy",
+          "tmdb": {
+            "id": 304372,
+            "media_type": "movie",
+            "release_date": "2015-09-11"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Guardians of the Galaxy Volume 3",
+          "tmdb": null
+        },
+        {
+          "rank": 6,
+          "title": "Surf's Up",
+          "tmdb": {
+            "id": 9408,
+            "media_type": "movie",
+            "release_date": "2007-06-08"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Jumanji",
+          "tmdb": {
+            "id": 8844,
+            "media_type": "movie",
+            "release_date": "1995-12-15"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Mufasa: The Lion King",
           "tmdb": {
             "id": 762509,
@@ -341,66 +382,21 @@
           }
         },
         {
-          "rank": 4,
-          "title": "PAW Patrol: The Dino Movie",
-          "tmdb": {
-            "id": 1185806,
-            "media_type": "movie",
-            "release_date": "2026-07-23"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "The Odyssey",
-          "tmdb": {
-            "id": 1368337,
-            "media_type": "movie",
-            "release_date": "2026-07-15"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Grinch",
-          "tmdb": {
-            "id": 360920,
-            "media_type": "movie",
-            "release_date": "2018-11-08"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Home",
-          "tmdb": {
-            "id": 228161,
-            "media_type": "movie",
-            "release_date": "2015-03-18"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "The Star",
-          "tmdb": {
-            "id": 355547,
-            "media_type": "movie",
-            "release_date": "2017-11-15"
-          }
-        },
-        {
           "rank": 9,
-          "title": "Home Alone 3",
+          "title": "Dune: Part Two",
           "tmdb": {
-            "id": 9714,
+            "id": 693134,
             "media_type": "movie",
-            "release_date": "1997-12-12"
+            "release_date": "2024-02-27"
           }
         },
         {
           "rank": 10,
-          "title": "The Chronicles of Narnia: Prince Caspian",
+          "title": "Moana",
           "tmdb": {
-            "id": 2454,
+            "id": 1108427,
             "media_type": "movie",
-            "release_date": "2008-05-15"
+            "release_date": "2026-07-08"
           }
         }
       ]

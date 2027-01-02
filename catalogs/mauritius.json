@@ -1,16 +1,16 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/mauritius/",
-  "page_title": "TOP 10 on Streaming in Mauritius on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Mauritius on January 2, 2027",
   "region": "mauritius",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:02:05.401831+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:24:07.190202+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Mauritius on December 29, 2026",
+      "heading": "TOP Movies on Netflix in Mauritius on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -24,11 +24,11 @@
         },
         {
           "rank": 2,
-          "title": "Adhure Hum Adhure Tum",
+          "title": "One Last Shot",
           "tmdb": {
-            "id": 1395907,
+            "id": 1607127,
             "media_type": "movie",
-            "release_date": "2026-12-24"
+            "release_date": "2026-09-22"
           }
         },
         {
@@ -42,6 +42,15 @@
         },
         {
           "rank": 4,
+          "title": "Adhure Hum Adhure Tum",
+          "tmdb": {
+            "id": 1395907,
+            "media_type": "movie",
+            "release_date": "2026-12-24"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Nakhrewaalii",
           "tmdb": {
             "id": 1202167,
@@ -50,30 +59,21 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Give Me Some Sugah",
-          "tmdb": {
-            "id": 1559982,
-            "media_type": "movie",
-            "release_date": "2026-12-16"
-          }
-        },
-        {
           "rank": 6,
-          "title": "Hail Mary",
-          "tmdb": {
-            "id": 1704200,
-            "media_type": "movie",
-            "release_date": "2026-11-26"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Udta Teer",
           "tmdb": {
             "id": 1375156,
             "media_type": "movie",
             "release_date": "2026-10-23"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Hail Mary",
+          "tmdb": {
+            "id": 1704200,
+            "media_type": "movie",
+            "release_date": "2026-11-26"
           }
         },
         {
@@ -87,30 +87,30 @@
         },
         {
           "rank": 9,
+          "title": "Alias Rukmini",
+          "tmdb": {
+            "id": 1713050,
+            "media_type": "movie",
+            "release_date": "2026-12-03"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Chor Nikal Ke Bhaga 2",
           "tmdb": {
             "id": 1417487,
             "media_type": "movie",
             "release_date": "2026-12-16"
           }
-        },
-        {
-          "rank": 10,
-          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-          "tmdb": {
-            "id": 1457866,
-            "media_type": "movie",
-            "release_date": "2026-11-24"
-          }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Mauritius on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in Mauritius on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -133,15 +133,6 @@
         },
         {
           "rank": 3,
-          "title": "Grifters",
-          "tmdb": {
-            "id": 336108,
-            "media_type": "tv",
-            "release_date": "2026-12-09"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Ishk Dum aur Idli Rasam",
           "tmdb": {
             "id": 323297,
@@ -150,25 +141,16 @@
           }
         },
         {
+          "rank": 4,
+          "title": "Grifters",
+          "tmdb": {
+            "id": 336108,
+            "media_type": "tv",
+            "release_date": "2026-12-09"
+          }
+        },
+        {
           "rank": 5,
-          "title": "The Cage",
-          "tmdb": {
-            "id": 230003,
-            "media_type": "tv",
-            "release_date": "2024-11-08"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Between Lands",
-          "tmdb": {
-            "id": 233592,
-            "media_type": "tv",
-            "release_date": "2023-09-10"
-          }
-        },
-        {
-          "rank": 7,
           "title": "The Åre Murders",
           "tmdb": {
             "id": 224021,
@@ -177,7 +159,34 @@
           }
         },
         {
+          "rank": 6,
+          "title": "Rick and Morty",
+          "tmdb": {
+            "id": 60625,
+            "media_type": "tv",
+            "release_date": "2013-12-02"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Between Lands",
+          "tmdb": {
+            "id": 233592,
+            "media_type": "tv",
+            "release_date": "2023-09-10"
+          }
+        },
+        {
           "rank": 8,
+          "title": "The Cage",
+          "tmdb": {
+            "id": 230003,
+            "media_type": "tv",
+            "release_date": "2024-11-08"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Trinity",
           "tmdb": {
             "id": 294607,
@@ -186,35 +195,35 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 10,
           "title": "O Saathi Re",
           "tmdb": {
             "id": 281722,
             "media_type": "tv",
             "release_date": "2026-12-04"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Million Dollar Secret: Mexico",
-          "tmdb": {
-            "id": 344510,
-            "media_type": "tv",
-            "release_date": "2026-12-18"
-          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Mauritius on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Mauritius on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Catch Me If You Can",
+          "tmdb": {
+            "id": 640,
+            "media_type": "movie",
+            "release_date": "2002-12-16"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Matchbox the Movie",
           "tmdb": {
             "id": 1148365,
@@ -223,43 +232,16 @@
           }
         },
         {
-          "rank": 2,
-          "title": "Way of the Warrior Kid",
-          "tmdb": {
-            "id": 1280115,
-            "media_type": "movie",
-            "release_date": "2026-11-24"
-          }
-        },
-        {
           "rank": 3,
-          "title": "F1",
+          "title": "Luck",
           "tmdb": {
-            "id": 911430,
+            "id": 585511,
             "media_type": "movie",
-            "release_date": "2025-06-25"
+            "release_date": "2022-08-05"
           }
         },
         {
           "rank": 4,
-          "title": "Spider-Man: Far from Home",
-          "tmdb": {
-            "id": 429617,
-            "media_type": "movie",
-            "release_date": "2019-06-28"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "The Family Plan 2",
-          "tmdb": {
-            "id": 1363123,
-            "media_type": "movie",
-            "release_date": "2025-11-11"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Fountain of Youth",
           "tmdb": {
             "id": 1098006,
@@ -268,49 +250,67 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Men in Black",
+          "rank": 5,
+          "title": "Way of the Warrior Kid",
           "tmdb": {
-            "id": 607,
+            "id": 1280115,
             "media_type": "movie",
-            "release_date": "1997-07-02"
+            "release_date": "2026-11-24"
           }
         },
         {
-          "rank": 8,
-          "title": "Ghosted",
-          "tmdb": {
-            "id": 868759,
-            "media_type": "movie",
-            "release_date": "2023-04-18"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "The Instigators",
-          "tmdb": {
-            "id": 1059064,
-            "media_type": "movie",
-            "release_date": "2024-08-02"
-          }
-        },
-        {
-          "rank": 10,
+          "rank": 6,
           "title": "Mad Max: Fury Road",
           "tmdb": {
             "id": 76341,
             "media_type": "movie",
             "release_date": "2015-05-13"
           }
+        },
+        {
+          "rank": 7,
+          "title": "F1",
+          "tmdb": {
+            "id": 911430,
+            "media_type": "movie",
+            "release_date": "2025-06-25"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Family Plan 2",
+          "tmdb": {
+            "id": 1363123,
+            "media_type": "movie",
+            "release_date": "2025-11-11"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Sunshine",
+          "tmdb": {
+            "id": 1272,
+            "media_type": "movie",
+            "release_date": "2007-04-05"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "The Gorge",
+          "tmdb": {
+            "id": 950396,
+            "media_type": "movie",
+            "release_date": "2025-02-13"
+          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Mauritius on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Mauritius on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -324,11 +324,11 @@
         },
         {
           "rank": 2,
-          "title": "Nocturne",
+          "title": "Stick",
           "tmdb": {
-            "id": 292741,
+            "id": 248830,
             "media_type": "tv",
-            "release_date": "2026-10-29"
+            "release_date": "2025-06-03"
           }
         },
         {
@@ -342,33 +342,15 @@
         },
         {
           "rank": 4,
-          "title": "Ted Lasso",
+          "title": "Nocturne",
           "tmdb": {
-            "id": 97546,
+            "id": 292741,
             "media_type": "tv",
-            "release_date": "2020-08-14"
+            "release_date": "2026-10-29"
           }
         },
         {
           "rank": 5,
-          "title": "Stick",
-          "tmdb": {
-            "id": 248830,
-            "media_type": "tv",
-            "release_date": "2025-06-03"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Timberlake",
-          "tmdb": {
-            "id": 343253,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Silo",
           "tmdb": {
             "id": 125988,
@@ -377,7 +359,16 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 6,
+          "title": "Ted Lasso",
+          "tmdb": {
+            "id": 97546,
+            "media_type": "tv",
+            "release_date": "2020-08-14"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Slow Horses",
           "tmdb": {
             "id": 95480,
@@ -386,53 +377,44 @@
           }
         },
         {
+          "rank": 8,
+          "title": "Timberlake",
+          "tmdb": {
+            "id": 343253,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
+          }
+        },
+        {
           "rank": 9,
+          "title": "Hijack",
+          "tmdb": {
+            "id": 198102,
+            "media_type": "tv",
+            "release_date": "2023-06-28"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Monarch: Legacy of Monsters",
           "tmdb": {
             "id": 202411,
             "media_type": "tv",
             "release_date": "2023-11-16"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Foundation",
-          "tmdb": {
-            "id": 93740,
-            "media_type": "tv",
-            "release_date": "2021-09-23"
-          }
         }
       ]
     },
     {
       "catalog_id": "shahid.movies",
-      "heading": "TOP Movies on Shahid in Mauritius on December 29, 2026",
+      "heading": "TOP Movies on Shahid in Mauritius on January 2, 2027",
       "category": "movies",
       "platform": "Shahid",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Second Chance",
-          "tmdb": {
-            "id": 53010,
-            "media_type": "movie",
-            "release_date": "2011-01-05"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Love Like You",
-          "tmdb": {
-            "id": 320060,
-            "media_type": "movie",
-            "release_date": "2015-01-22"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Hadi Be Oglum",
           "tmdb": {
             "id": 499473,
@@ -441,66 +423,71 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 2,
           "title": "Ma Waraa' Anbar El Mout",
           "tmdb": null
         },
         {
-          "rank": 5,
+          "rank": 3,
           "title": "Rawa'e Al Moseqa Al Saudia Fi Tokyo",
           "tmdb": null
         },
         {
-          "rank": 6,
+          "rank": 4,
           "title": "Octave S2: Carmina Burana Epic",
           "tmdb": null
         },
         {
-          "rank": 7,
+          "rank": 5,
           "title": "Octave S2: Music By Paganini",
           "tmdb": null
         },
         {
-          "rank": 8,
+          "rank": 6,
           "title": "Octave S2: Music Of Adventure And Discovery",
           "tmdb": null
         },
         {
-          "rank": 9,
+          "rank": 7,
           "title": "Octave S2: Violin Compositions",
           "tmdb": null
         },
         {
-          "rank": 10,
+          "rank": 8,
           "title": "Seerat Al Saud",
+          "tmdb": null
+        },
+        {
+          "rank": 9,
+          "title": "Octave S2: Carmina Burana Epic",
+          "tmdb": null
+        },
+        {
+          "rank": 10,
+          "title": "Octave S2: Mozart & Rossini’s Works",
           "tmdb": null
         }
       ]
     },
     {
       "catalog_id": "shahid.series",
-      "heading": "TOP TV Shows on Shahid in Mauritius on December 29, 2026",
+      "heading": "TOP TV Shows on Shahid in Mauritius on January 2, 2027",
       "category": "tv shows",
       "platform": "Shahid",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Hob Aswad",
+          "title": "Master Omur",
           "tmdb": {
-            "id": 338385,
+            "id": 322280,
             "media_type": "tv",
-            "release_date": "2026-10-18"
+            "release_date": "2026-09-27"
           }
         },
         {
           "rank": 2,
-          "title": "The Best Match",
-          "tmdb": null
-        },
-        {
-          "rank": 3,
           "title": "Torn Apart",
           "tmdb": {
             "id": 317883,
@@ -509,43 +496,16 @@
           }
         },
         {
+          "rank": 3,
+          "title": "Far Away",
+          "tmdb": {
+            "id": 274556,
+            "media_type": "tv",
+            "release_date": "2024-11-11"
+          }
+        },
+        {
           "rank": 4,
-          "title": "Sins and Roses",
-          "tmdb": {
-            "id": 300388,
-            "media_type": "tv",
-            "release_date": "2025-10-11"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "The Pit",
-          "tmdb": {
-            "id": 74823,
-            "media_type": "tv",
-            "release_date": "2017-10-23"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Possible Love",
-          "tmdb": {
-            "id": 322499,
-            "media_type": "tv",
-            "release_date": "2026-06-18"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Dry Summer",
-          "tmdb": {
-            "id": 340591,
-            "media_type": "tv",
-            "release_date": "2026-12-01"
-          }
-        },
-        {
-          "rank": 8,
           "title": "You are the One I Love",
           "tmdb": {
             "id": 306215,
@@ -554,12 +514,40 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Master Omur",
+          "rank": 5,
+          "title": "Hob Aswad",
           "tmdb": {
-            "id": 322280,
+            "id": 338385,
             "media_type": "tv",
-            "release_date": "2026-09-27"
+            "release_date": "2026-10-18"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "The Best Match",
+          "tmdb": null
+        },
+        {
+          "rank": 7,
+          "title": "The Story of Nargis",
+          "tmdb": null
+        },
+        {
+          "rank": 8,
+          "title": "The Pit",
+          "tmdb": {
+            "id": 74823,
+            "media_type": "tv",
+            "release_date": "2017-10-23"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Sins and Roses",
+          "tmdb": {
+            "id": 300388,
+            "media_type": "tv",
+            "release_date": "2025-10-11"
           }
         },
         {

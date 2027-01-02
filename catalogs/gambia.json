@@ -1,56 +1,29 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/gambia/",
-  "page_title": "TOP 10 on Streaming in the Gambia on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in the Gambia on January 2, 2027",
   "region": "gambia",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T21:58:58.362397+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:23:04.801358+00:00",
   "charts": [
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in the Gambia on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in the Gambia on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Tragedy of Macbeth",
+          "title": "Wolfs",
           "tmdb": {
-            "id": 591538,
+            "id": 877817,
             "media_type": "movie",
-            "release_date": "2021-12-05"
+            "release_date": "2024-09-20"
           }
         },
         {
           "rank": 2,
-          "title": "Sherlock Holmes",
-          "tmdb": {
-            "id": 10528,
-            "media_type": "movie",
-            "release_date": "2009-12-23"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Minority Report",
-          "tmdb": {
-            "id": 180,
-            "media_type": "movie",
-            "release_date": "2002-06-20"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "All of You",
-          "tmdb": {
-            "id": 1319965,
-            "media_type": "movie",
-            "release_date": "2025-09-26"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Way of the Warrior Kid",
           "tmdb": {
             "id": 1280115,
@@ -59,34 +32,52 @@
           }
         },
         {
-          "rank": 6,
-          "title": "F1",
+          "rank": 3,
+          "title": "Sunshine",
           "tmdb": {
-            "id": 911430,
+            "id": 1272,
             "media_type": "movie",
-            "release_date": "2025-06-25"
+            "release_date": "2007-04-05"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Men in Black",
+          "tmdb": {
+            "id": 607,
+            "media_type": "movie",
+            "release_date": "1997-07-02"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Catch Me If You Can",
+          "tmdb": {
+            "id": 640,
+            "media_type": "movie",
+            "release_date": "2002-12-16"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "The Family Plan 2",
+          "tmdb": {
+            "id": 1363123,
+            "media_type": "movie",
+            "release_date": "2025-11-11"
           }
         },
         {
           "rank": 7,
-          "title": "Matchbox the Movie",
+          "title": "Blitz",
           "tmdb": {
-            "id": 1148365,
+            "id": 55846,
             "media_type": "movie",
-            "release_date": "2026-10-05"
+            "release_date": "2011-05-20"
           }
         },
         {
           "rank": 8,
-          "title": "Spider-Man: Far from Home",
-          "tmdb": {
-            "id": 429617,
-            "media_type": "movie",
-            "release_date": "2019-06-28"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Mad Max: Fury Road",
           "tmdb": {
             "id": 76341,
@@ -95,22 +86,31 @@
           }
         },
         {
-          "rank": 10,
-          "title": "A Charlie Brown Christmas",
+          "rank": 9,
+          "title": "F1",
           "tmdb": {
-            "id": 13187,
+            "id": 911430,
             "media_type": "movie",
-            "release_date": "1965-12-09"
+            "release_date": "2025-06-25"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Matchbox the Movie",
+          "tmdb": {
+            "id": 1148365,
+            "media_type": "movie",
+            "release_date": "2026-10-05"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in the Gambia on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in the Gambia on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -142,20 +142,20 @@
         },
         {
           "rank": 4,
-          "title": "Silo",
+          "title": "The Mosquito Coast",
           "tmdb": {
-            "id": 125988,
+            "id": 93716,
             "media_type": "tv",
-            "release_date": "2023-05-04"
+            "release_date": "2021-04-30"
           }
         },
         {
           "rank": 5,
-          "title": "Invasion",
+          "title": "Severance",
           "tmdb": {
-            "id": 127235,
+            "id": 95396,
             "media_type": "tv",
-            "release_date": "2021-10-21"
+            "release_date": "2022-02-17"
           }
         },
         {
@@ -169,6 +169,24 @@
         },
         {
           "rank": 7,
+          "title": "Criminal Record",
+          "tmdb": {
+            "id": 204490,
+            "media_type": "tv",
+            "release_date": "2024-01-10"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Ted Lasso",
+          "tmdb": {
+            "id": 97546,
+            "media_type": "tv",
+            "release_date": "2020-08-14"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Lucky",
           "tmdb": {
             "id": 278624,
@@ -177,30 +195,12 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Timberlake",
-          "tmdb": {
-            "id": 343253,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Last Seen",
-          "tmdb": {
-            "id": 258230,
-            "media_type": "tv",
-            "release_date": "2026-09-09"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Bad Monkey",
+          "title": "Foundation",
           "tmdb": {
-            "id": 130853,
+            "id": 93740,
             "media_type": "tv",
-            "release_date": "2024-08-13"
+            "release_date": "2021-09-23"
           }
         }
       ]

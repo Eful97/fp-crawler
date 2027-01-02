@@ -1,34 +1,34 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/germany/",
-  "page_title": "TOP 10 on Streaming in Germany on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Germany on January 2, 2027",
   "region": "germany",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T21:59:06.829295+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:23:09.905137+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Germany on December 29, 2026",
+      "heading": "TOP Movies on Netflix in Germany on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "One Last Shot",
+          "tmdb": {
+            "id": 1607127,
+            "media_type": "movie",
+            "release_date": "2026-09-22"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Trust",
           "tmdb": {
             "id": 44945,
             "media_type": "movie",
             "release_date": "2010-09-10"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-          "tmdb": {
-            "id": 1457866,
-            "media_type": "movie",
-            "release_date": "2026-11-24"
           }
         },
         {
@@ -42,6 +42,24 @@
         },
         {
           "rank": 4,
+          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "tmdb": {
+            "id": 1457866,
+            "media_type": "movie",
+            "release_date": "2026-11-24"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Repentance",
+          "tmdb": {
+            "id": 80920,
+            "media_type": "movie",
+            "release_date": "2014-02-28"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Revenge",
           "tmdb": {
             "id": 1620334,
@@ -50,7 +68,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 7,
           "title": "Bad Day",
           "tmdb": {
             "id": 1515392,
@@ -59,7 +77,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 8,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
@@ -68,16 +86,7 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Give Me Some Sugah",
-          "tmdb": {
-            "id": 1559982,
-            "media_type": "movie",
-            "release_date": "2026-12-16"
-          }
-        },
-        {
-          "rank": 8,
+          "rank": 9,
           "title": "The Grinch",
           "tmdb": {
             "id": 360920,
@@ -86,31 +95,22 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Ray Gunn",
-          "tmdb": {
-            "id": 940009,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Mission: Cross 2",
+          "title": "Give Me Some Sugah",
           "tmdb": {
-            "id": 1579433,
+            "id": 1559982,
             "media_type": "movie",
-            "release_date": "2026-12-25"
+            "release_date": "2026-12-16"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Germany on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in Germany on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -133,20 +133,20 @@
         },
         {
           "rank": 3,
-          "title": "Six Kings Slam",
+          "title": "Too Hot to Handle: Germany",
           "tmdb": {
-            "id": 303214,
+            "id": 219053,
             "media_type": "tv",
-            "release_date": "2025-10-15"
+            "release_date": "2023-02-28"
           }
         },
         {
           "rank": 4,
-          "title": "The Murder of JonBenét Ramsey",
+          "title": "Rick and Morty",
           "tmdb": {
-            "id": 270596,
+            "id": 60625,
             "media_type": "tv",
-            "release_date": "2026-12-10"
+            "release_date": "2013-12-02"
           }
         },
         {
@@ -160,6 +160,24 @@
         },
         {
           "rank": 6,
+          "title": "The Murder of JonBenét Ramsey",
+          "tmdb": {
+            "id": 270596,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Patrick Star Show",
+          "tmdb": {
+            "id": 126824,
+            "media_type": "tv",
+            "release_date": "2021-07-09"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Trinity",
           "tmdb": {
             "id": 294607,
@@ -168,7 +186,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 9,
           "title": "Pride and Prejudice",
           "tmdb": {
             "id": 1457,
@@ -177,250 +195,28 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 10,
           "title": "Hide and See!",
           "tmdb": {
             "id": 320759,
             "media_type": "tv",
             "release_date": "2026-12-17"
           }
-        },
-        {
-          "rank": 9,
-          "title": "The Cage",
-          "tmdb": {
-            "id": 230003,
-            "media_type": "tv",
-            "release_date": "2024-11-08"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "The Patrick Star Show",
-          "tmdb": {
-            "id": 126824,
-            "media_type": "tv",
-            "release_date": "2021-07-09"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "netflix.kids-movies",
-      "heading": "TOP Kids Movies on Netflix in Germany on December 29, 2026",
-      "category": "kids movies",
-      "platform": "Netflix",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "The Grinch",
-          "tmdb": {
-            "id": 360920,
-            "media_type": "movie",
-            "release_date": "2018-11-08"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "March of the Jaguars",
-          "tmdb": {
-            "id": 1487852,
-            "media_type": "movie",
-            "release_date": "2026-10-16"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Steps",
-          "tmdb": {
-            "id": 1595124,
-            "media_type": "movie",
-            "release_date": "2026-11-20"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Dolphins: My Close Encounters",
-          "tmdb": {
-            "id": 1766439,
-            "media_type": "movie",
-            "release_date": "2026-09-28"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "PAW Patrol: The Movie",
-          "tmdb": {
-            "id": 675445,
-            "media_type": "movie",
-            "release_date": "2021-08-09"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Three Wishes for Cinderella",
-          "tmdb": {
-            "id": 8703,
-            "media_type": "movie",
-            "release_date": "1973-11-16"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Ice Age",
-          "tmdb": {
-            "id": 425,
-            "media_type": "movie",
-            "release_date": "2002-03-14"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Ice Age: Dawn of the Dinosaurs",
-          "tmdb": {
-            "id": 8355,
-            "media_type": "movie",
-            "release_date": "2009-06-26"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "How the Grinch Stole Christmas",
-          "tmdb": {
-            "id": 8871,
-            "media_type": "movie",
-            "release_date": "2000-11-17"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "That Christmas",
-          "tmdb": {
-            "id": 645757,
-            "media_type": "movie",
-            "release_date": "2024-11-27"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "netflix.kids-tv-shows",
-      "heading": "TOP Kids TV Shows on Netflix in Germany on December 29, 2026",
-      "category": "kids tv shows",
-      "platform": "Netflix",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "The Patrick Star Show",
-          "tmdb": {
-            "id": 126824,
-            "media_type": "tv",
-            "release_date": "2021-07-09"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Salish's 12 Games of Christmas",
-          "tmdb": {
-            "id": 341600,
-            "media_type": "tv",
-            "release_date": "2026-11-28"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Miraculous World: London, At the Edge of Time",
-          "tmdb": {
-            "id": 1147416,
-            "media_type": "movie",
-            "release_date": "2024-11-14"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Bobo Siebenschläfer",
-          "tmdb": {
-            "id": 69389,
-            "media_type": "tv",
-            "release_date": "2014-09-27"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Peppa Pig",
-          "tmdb": {
-            "id": 12225,
-            "media_type": "tv",
-            "release_date": "2004-05-31"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Bibi Blocksberg",
-          "tmdb": {
-            "id": 63361,
-            "media_type": "tv",
-            "release_date": "1997-12-22"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Pettsson und Findus",
-          "tmdb": {
-            "id": 262682,
-            "media_type": "movie",
-            "release_date": "2014-03-13"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Salish & Jordan Matter",
-          "tmdb": {
-            "id": 318906,
-            "media_type": "tv",
-            "release_date": "2026-04-11"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Mermaid Magic",
-          "tmdb": {
-            "id": 231725,
-            "media_type": "tv",
-            "release_date": "2024-08-22"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Hot Wheels Let's Race: Attack of the T-Rex",
-          "tmdb": {
-            "id": 1802674,
-            "media_type": "movie",
-            "release_date": "2026-10-20"
-          }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in Germany on December 29, 2026",
+      "heading": "TOP Movies on HBO Max in Germany on January 2, 2027",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 2,
@@ -442,20 +238,20 @@
         },
         {
           "rank": 4,
-          "title": "Practical Magic 2",
-          "tmdb": {
-            "id": 1302904,
-            "media_type": "movie",
-            "release_date": "2026-09-09"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Harry Potter and the Goblet of Fire",
           "tmdb": {
             "id": 674,
             "media_type": "movie",
             "release_date": "2005-11-16"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Mutiny",
+          "tmdb": {
+            "id": 1288445,
+            "media_type": "movie",
+            "release_date": "2026-08-19"
           }
         },
         {
@@ -469,20 +265,20 @@
         },
         {
           "rank": 7,
-          "title": "The Death of Robin Hood",
-          "tmdb": {
-            "id": 1284465,
-            "media_type": "movie",
-            "release_date": "2026-06-18"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Harry Potter and the Half-Blood Prince",
           "tmdb": {
             "id": 767,
             "media_type": "movie",
             "release_date": "2009-07-15"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Practical Magic 2",
+          "tmdb": {
+            "id": 1302904,
+            "media_type": "movie",
+            "release_date": "2026-09-09"
           }
         },
         {
@@ -496,21 +292,21 @@
         },
         {
           "rank": 10,
-          "title": "Finding Harry: The Craft Behind the Magic",
+          "title": "Harry Potter and the Deathly Hallows: Part 2",
           "tmdb": {
-            "id": 1662432,
+            "id": 12445,
             "media_type": "movie",
-            "release_date": "2026-04-05"
+            "release_date": "2011-07-12"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in Germany on December 29, 2026",
+      "heading": "TOP TV Shows on HBO Max in Germany on January 2, 2027",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -551,6 +347,15 @@
         },
         {
           "rank": 5,
+          "title": "Making Magic",
+          "tmdb": {
+            "id": 346891,
+            "media_type": "tv",
+            "release_date": "2026-12-28"
+          }
+        },
+        {
+          "rank": 6,
           "title": "A Knight of the Seven Kingdoms",
           "tmdb": {
             "id": 224372,
@@ -559,34 +364,16 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Silent Night",
-          "tmdb": {
-            "id": 305245,
-            "media_type": "tv",
-            "release_date": "2026-11-13"
-          }
-        },
-        {
           "rank": 7,
-          "title": "Euphoria",
+          "title": "The White Lotus",
           "tmdb": {
-            "id": 85552,
+            "id": 111803,
             "media_type": "tv",
-            "release_date": "2019-06-16"
+            "release_date": "2021-07-11"
           }
         },
         {
           "rank": 8,
-          "title": "Heated Rivalry",
-          "tmdb": {
-            "id": 301507,
-            "media_type": "tv",
-            "release_date": "2025-11-28"
-          }
-        },
-        {
-          "rank": 9,
           "title": "The Last of Us",
           "tmdb": {
             "id": 100088,
@@ -595,22 +382,31 @@
           }
         },
         {
-          "rank": 10,
-          "title": "The White Lotus",
+          "rank": 9,
+          "title": "Silent Night",
           "tmdb": {
-            "id": 111803,
+            "id": 305245,
             "media_type": "tv",
-            "release_date": "2021-07-11"
+            "release_date": "2026-11-13"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Euphoria",
+          "tmdb": {
+            "id": 85552,
+            "media_type": "tv",
+            "release_date": "2019-06-16"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.overall",
-      "heading": "TOP Overall (from Amazon Channels) on HBO Max in Germany on December 29, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on HBO Max in Germany on January 2, 2027",
       "category": "overall",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -633,6 +429,15 @@
         },
         {
           "rank": 3,
+          "title": "Mutiny",
+          "tmdb": {
+            "id": 1288445,
+            "media_type": "movie",
+            "release_date": "2026-08-19"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Practical Magic 2",
           "tmdb": {
             "id": 1302904,
@@ -641,21 +446,12 @@
           }
         },
         {
-          "rank": 4,
-          "title": "The Death of Robin Hood",
-          "tmdb": {
-            "id": 1284465,
-            "media_type": "movie",
-            "release_date": "2026-06-18"
-          }
-        },
-        {
           "rank": 5,
-          "title": "Harry Potter and the Philosopher's Stone",
+          "title": "A Knight of the Seven Kingdoms",
           "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
+            "id": 224372,
+            "media_type": "tv",
+            "release_date": "2026-01-18"
           }
         },
         {
@@ -669,12 +465,8 @@
         },
         {
           "rank": 7,
-          "title": "A Knight of the Seven Kingdoms",
-          "tmdb": {
-            "id": 224372,
-            "media_type": "tv",
-            "release_date": "2026-01-18"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 8,
@@ -687,30 +479,30 @@
         },
         {
           "rank": 9,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
-        },
-        {
-          "rank": 10,
           "title": "House of the Dragon",
           "tmdb": {
             "id": 94997,
             "media_type": "tv",
             "release_date": "2022-08-21"
           }
+        },
+        {
+          "rank": 10,
+          "title": "The Death of Robin Hood",
+          "tmdb": {
+            "id": 1284465,
+            "media_type": "movie",
+            "release_date": "2026-06-18"
+          }
         }
       ]
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in Germany on December 29, 2026",
+      "heading": "TOP Movies on Disney+ in Germany on January 2, 2027",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -742,6 +534,15 @@
         },
         {
           "rank": 4,
+          "title": "Top Gun: Maverick",
+          "tmdb": {
+            "id": 361743,
+            "media_type": "movie",
+            "release_date": "2022-05-21"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Moana",
           "tmdb": {
             "id": 1108427,
@@ -750,21 +551,12 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Avengers: Infinity War",
-          "tmdb": {
-            "id": 299536,
-            "media_type": "movie",
-            "release_date": "2018-04-25"
-          }
-        },
-        {
           "rank": 6,
-          "title": "The Avengers",
+          "title": "Gemini Man",
           "tmdb": {
-            "id": 24428,
+            "id": 453405,
             "media_type": "movie",
-            "release_date": "2012-04-25"
+            "release_date": "2019-10-02"
           }
         },
         {
@@ -778,48 +570,48 @@
         },
         {
           "rank": 8,
+          "title": "The Avengers",
+          "tmdb": {
+            "id": 24428,
+            "media_type": "movie",
+            "release_date": "2012-04-25"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Avengers: Infinity War",
+          "tmdb": {
+            "id": 299536,
+            "media_type": "movie",
+            "release_date": "2018-04-25"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Jumanji: Welcome to the Jungle",
           "tmdb": {
             "id": 353486,
             "media_type": "movie",
             "release_date": "2017-12-20"
           }
-        },
-        {
-          "rank": 9,
-          "title": "Frozen II",
-          "tmdb": {
-            "id": 330457,
-            "media_type": "movie",
-            "release_date": "2019-11-20"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Avengers: Endgame",
-          "tmdb": {
-            "id": 299534,
-            "media_type": "movie",
-            "release_date": "2019-04-24"
-          }
         }
       ]
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in Germany on December 29, 2026",
+      "heading": "TOP TV Shows on Disney+ in Germany on January 2, 2027",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Rookie",
+          "title": "Tracker",
           "tmdb": {
-            "id": 79744,
+            "id": 211288,
             "media_type": "tv",
-            "release_date": "2018-10-16"
+            "release_date": "2024-02-11"
           }
         },
         {
@@ -833,6 +625,15 @@
         },
         {
           "rank": 3,
+          "title": "The Rookie",
+          "tmdb": {
+            "id": 79744,
+            "media_type": "tv",
+            "release_date": "2018-10-16"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Only Murders in the Building",
           "tmdb": {
             "id": 107113,
@@ -841,34 +642,7 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Tracker",
-          "tmdb": {
-            "id": 211288,
-            "media_type": "tv",
-            "release_date": "2024-02-11"
-          }
-        },
-        {
           "rank": 5,
-          "title": "American Horror Story",
-          "tmdb": {
-            "id": 1413,
-            "media_type": "tv",
-            "release_date": "2011-10-05"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Percy Jackson and the Olympians",
-          "tmdb": {
-            "id": 103540,
-            "media_type": "tv",
-            "release_date": "2023-12-19"
-          }
-        },
-        {
-          "rank": 7,
           "title": "9-1-1: Nashville",
           "tmdb": {
             "id": 284838,
@@ -877,7 +651,34 @@
           }
         },
         {
+          "rank": 6,
+          "title": "Animal Oddballs",
+          "tmdb": {
+            "id": 343816,
+            "media_type": "tv",
+            "release_date": "2026-12-26"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Percy Jackson and the Olympians",
+          "tmdb": {
+            "id": 103540,
+            "media_type": "tv",
+            "release_date": "2023-12-19"
+          }
+        },
+        {
           "rank": 8,
+          "title": "Bluey Compilations",
+          "tmdb": {
+            "id": 328337,
+            "media_type": "tv",
+            "release_date": "2026-07-02"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Loki",
           "tmdb": {
             "id": 84958,
@@ -886,35 +687,53 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Soy Luna: Let's Roll Again",
-          "tmdb": {
-            "id": 324434,
-            "media_type": "tv",
-            "release_date": "2026-07-24"
-          }
-        },
-        {
           "rank": 10,
-          "title": "VisionQuest",
+          "title": "Family Guy",
           "tmdb": {
-            "id": 213375,
+            "id": 1434,
             "media_type": "tv",
-            "release_date": "2026-10-13"
+            "release_date": "1999-01-31"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.overall",
-      "heading": "TOP Overall on Amazon Prime in Germany on December 29, 2026",
+      "heading": "TOP Overall on Amazon Prime in Germany on January 2, 2027",
       "category": "overall",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Jurassic World Rebirth",
+          "tmdb": {
+            "id": 1234821,
+            "media_type": "movie",
+            "release_date": "2025-06-23"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Verity",
+          "tmdb": {
+            "id": 1283515,
+            "media_type": "movie",
+            "release_date": "2026-09-30"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Afterburn",
+          "tmdb": {
+            "id": 507244,
+            "media_type": "movie",
+            "release_date": "2025-08-20"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Maxton Hall - The World Between Us",
           "tmdb": {
             "id": 250670,
@@ -923,25 +742,7 @@
           }
         },
         {
-          "rank": 2,
-          "title": "Verity",
-          "tmdb": {
-            "id": 1283515,
-            "media_type": "movie",
-            "release_date": "2026-09-30"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Afterburn",
-          "tmdb": {
-            "id": 507244,
-            "media_type": "movie",
-            "release_date": "2025-08-20"
-          }
-        },
-        {
-          "rank": 4,
+          "rank": 5,
           "title": "The Lord of the Rings: The Rings of Power",
           "tmdb": {
             "id": 84773,
@@ -950,167 +751,150 @@
           }
         },
         {
-          "rank": 5,
-          "title": "The Man with the Bag",
-          "tmdb": {
-            "id": 1137888,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
           "rank": 6,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 7,
-          "title": "The Fix",
-          "tmdb": {
-            "id": 1228834,
-            "media_type": "movie",
-            "release_date": "2026-09-10"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Harry Potter and the Chamber of Secrets",
-          "tmdb": {
-            "id": 672,
-            "media_type": "movie",
-            "release_date": "2002-11-13"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "The 12 Dates of Christmas",
-          "tmdb": {
-            "id": 1600653,
-            "media_type": "movie",
-            "release_date": "2026-12-31"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "How to Train Your Dragon",
-          "tmdb": {
-            "id": 1087192,
-            "media_type": "movie",
-            "release_date": "2025-06-06"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in Germany on December 29, 2026",
-      "category": "movies",
-      "platform": "Amazon Prime",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "Verity",
-          "tmdb": {
-            "id": 1283515,
-            "media_type": "movie",
-            "release_date": "2026-09-30"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Afterburn",
-          "tmdb": {
-            "id": 507244,
-            "media_type": "movie",
-            "release_date": "2025-08-20"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "The Man with the Bag",
-          "tmdb": {
-            "id": 1137888,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "The Fix",
-          "tmdb": {
-            "id": 1228834,
-            "media_type": "movie",
-            "release_date": "2026-09-10"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Harry Potter and the Chamber of Secrets",
-          "tmdb": {
-            "id": 672,
-            "media_type": "movie",
-            "release_date": "2002-11-13"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The 12 Dates of Christmas",
-          "tmdb": {
-            "id": 1600653,
-            "media_type": "movie",
-            "release_date": "2026-12-31"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "How to Train Your Dragon",
-          "tmdb": {
-            "id": 1087192,
-            "media_type": "movie",
-            "release_date": "2025-06-06"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Harry Potter and the Prisoner of Azkaban",
-          "tmdb": {
-            "id": 673,
-            "media_type": "movie",
-            "release_date": "2004-05-31"
-          }
-        },
-        {
-          "rank": 10,
           "title": "65",
           "tmdb": {
             "id": 700391,
             "media_type": "movie",
             "release_date": "2023-03-02"
           }
+        },
+        {
+          "rank": 8,
+          "title": "How to Train Your Dragon",
+          "tmdb": {
+            "id": 1087192,
+            "media_type": "movie",
+            "release_date": "2025-06-06"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Fix",
+          "tmdb": {
+            "id": 1228834,
+            "media_type": "movie",
+            "release_date": "2026-09-10"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Jumanji: Welcome to the Jungle",
+          "tmdb": {
+            "id": 353486,
+            "media_type": "movie",
+            "release_date": "2017-12-20"
+          }
+        }
+      ]
+    },
+    {
+      "catalog_id": "amazon-prime.movies",
+      "heading": "TOP Movies on Amazon Prime in Germany on January 2, 2027",
+      "category": "movies",
+      "platform": "Amazon Prime",
+      "date": "January 2, 2027",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
+          "title": "Jurassic World Rebirth",
+          "tmdb": {
+            "id": 1234821,
+            "media_type": "movie",
+            "release_date": "2025-06-23"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Verity",
+          "tmdb": {
+            "id": 1283515,
+            "media_type": "movie",
+            "release_date": "2026-09-30"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Afterburn",
+          "tmdb": {
+            "id": 507244,
+            "media_type": "movie",
+            "release_date": "2025-08-20"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
+        },
+        {
+          "rank": 5,
+          "title": "65",
+          "tmdb": {
+            "id": 700391,
+            "media_type": "movie",
+            "release_date": "2023-03-02"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "How to Train Your Dragon",
+          "tmdb": {
+            "id": 1087192,
+            "media_type": "movie",
+            "release_date": "2025-06-06"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Fix",
+          "tmdb": {
+            "id": 1228834,
+            "media_type": "movie",
+            "release_date": "2026-09-10"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Jumanji: Welcome to the Jungle",
+          "tmdb": {
+            "id": 353486,
+            "media_type": "movie",
+            "release_date": "2017-12-20"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Harry Potter and the Chamber of Secrets",
+          "tmdb": {
+            "id": 672,
+            "media_type": "movie",
+            "release_date": "2002-11-13"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Harry Potter and the Prisoner of Azkaban",
+          "tmdb": {
+            "id": 673,
+            "media_type": "movie",
+            "release_date": "2004-05-31"
+          }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in Germany on December 29, 2026",
+      "heading": "TOP TV Shows on Amazon Prime in Germany on January 2, 2027",
       "category": "tv shows",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1133,15 +917,6 @@
         },
         {
           "rank": 3,
-          "title": "Off Campus",
-          "tmdb": {
-            "id": 273240,
-            "media_type": "tv",
-            "release_date": "2026-05-13"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Sphinx",
           "tmdb": {
             "id": 242953,
@@ -1150,16 +925,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Campus Drivers",
-          "tmdb": {
-            "id": 303044,
-            "media_type": "tv",
-            "release_date": "2026-11-06"
-          }
-        },
-        {
-          "rank": 6,
+          "rank": 4,
           "title": "Beast Games",
           "tmdb": {
             "id": 249522,
@@ -1168,16 +934,25 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Blade Runner 2099",
+          "rank": 5,
+          "title": "Off Campus",
           "tmdb": {
-            "id": 171802,
+            "id": 273240,
             "media_type": "tv",
-            "release_date": "2026-11-24"
+            "release_date": "2026-05-13"
           }
         },
         {
-          "rank": 8,
+          "rank": 6,
+          "title": "Campus Drivers",
+          "tmdb": {
+            "id": 303044,
+            "media_type": "tv",
+            "release_date": "2026-11-06"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Reacher",
           "tmdb": {
             "id": 108978,
@@ -1186,49 +961,58 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Sacred Jewel",
+          "rank": 8,
+          "title": "Esref Tek",
           "tmdb": {
-            "id": 258862,
+            "id": 337372,
             "media_type": "tv",
-            "release_date": "2026-12-05"
+            "release_date": "2026-12-15"
           }
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "Neagley",
           "tmdb": {
             "id": 273207,
             "media_type": "tv",
             "release_date": "2026-09-16"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Blade Runner 2099",
+          "tmdb": {
+            "id": 171802,
+            "media_type": "tv",
+            "release_date": "2026-11-24"
+          }
         }
       ]
     },
     {
       "catalog_id": "paramount.movies",
-      "heading": "TOP Movies on Paramount+ in Germany on December 29, 2026",
+      "heading": "TOP Movies on Paramount+ in Germany on January 2, 2027",
       "category": "movies",
       "platform": "Paramount+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Jackass: Best and Last",
-          "tmdb": {
-            "id": 1612018,
-            "media_type": "movie",
-            "release_date": "2026-06-25"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Scary Movie",
           "tmdb": {
             "id": 1273221,
             "media_type": "movie",
             "release_date": "2026-06-03"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Jackass: Best and Last",
+          "tmdb": {
+            "id": 1612018,
+            "media_type": "movie",
+            "release_date": "2026-06-25"
           }
         },
         {
@@ -1260,24 +1044,15 @@
         },
         {
           "rank": 6,
-          "title": "Tom Clancy's Without Remorse",
+          "title": "Legend",
           "tmdb": {
-            "id": 567189,
+            "id": 276907,
             "media_type": "movie",
-            "release_date": "2021-04-30"
+            "release_date": "2015-09-09"
           }
         },
         {
           "rank": 7,
-          "title": "The Thicket",
-          "tmdb": {
-            "id": 395817,
-            "media_type": "movie",
-            "release_date": "2024-09-05"
-          }
-        },
-        {
-          "rank": 8,
           "title": "One Mile: Chapter One",
           "tmdb": {
             "id": 1327688,
@@ -1286,31 +1061,40 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Tomorrow War",
+          "rank": 8,
+          "title": "Alarum",
           "tmdb": {
-            "id": 588228,
+            "id": 1249289,
             "media_type": "movie",
-            "release_date": "2021-09-03"
+            "release_date": "2025-01-16"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Thicket",
+          "tmdb": {
+            "id": 395817,
+            "media_type": "movie",
+            "release_date": "2024-09-05"
           }
         },
         {
           "rank": 10,
-          "title": "Legend",
+          "title": "Tom Clancy's Without Remorse",
           "tmdb": {
-            "id": 276907,
+            "id": 567189,
             "media_type": "movie",
-            "release_date": "2015-09-09"
+            "release_date": "2021-04-30"
           }
         }
       ]
     },
     {
       "catalog_id": "paramount.series",
-      "heading": "TOP TV Shows on Paramount+ in Germany on December 29, 2026",
+      "heading": "TOP TV Shows on Paramount+ in Germany on January 2, 2027",
       "category": "tv shows",
       "platform": "Paramount+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1324,15 +1108,6 @@
         },
         {
           "rank": 2,
-          "title": "South Park",
-          "tmdb": {
-            "id": 2190,
-            "media_type": "tv",
-            "release_date": "1997-08-13"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Germany Shore",
           "tmdb": {
             "id": 153246,
@@ -1341,25 +1116,7 @@
           }
         },
         {
-          "rank": 4,
-          "title": "From",
-          "tmdb": {
-            "id": 124364,
-            "media_type": "tv",
-            "release_date": "2022-02-20"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Dexter",
-          "tmdb": {
-            "id": 1405,
-            "media_type": "tv",
-            "release_date": "2006-10-01"
-          }
-        },
-        {
-          "rank": 6,
+          "rank": 3,
           "title": "Dexter: Resurrection",
           "tmdb": {
             "id": 259909,
@@ -1368,7 +1125,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 4,
           "title": "Frisco King",
           "tmdb": {
             "id": 296244,
@@ -1377,7 +1134,25 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 5,
+          "title": "South Park",
+          "tmdb": {
+            "id": 2190,
+            "media_type": "tv",
+            "release_date": "1997-08-13"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "From",
+          "tmdb": {
+            "id": 124364,
+            "media_type": "tv",
+            "release_date": "2022-02-20"
+          }
+        },
+        {
+          "rank": 7,
           "title": "MobLand",
           "tmdb": {
             "id": 247718,
@@ -1386,31 +1161,40 @@
           }
         },
         {
+          "rank": 8,
+          "title": "Dexter",
+          "tmdb": {
+            "id": 1405,
+            "media_type": "tv",
+            "release_date": "2006-10-01"
+          }
+        },
+        {
           "rank": 9,
+          "title": "Yellowjackets",
+          "tmdb": {
+            "id": 117488,
+            "media_type": "tv",
+            "release_date": "2021-11-14"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Yellowstone",
           "tmdb": {
             "id": 73586,
             "media_type": "tv",
             "release_date": "2018-06-20"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Married... with Children",
-          "tmdb": {
-            "id": 4239,
-            "media_type": "tv",
-            "release_date": "1987-04-05"
-          }
         }
       ]
     },
     {
       "catalog_id": "paramount.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Paramount+ in Germany on December 29, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Paramount+ in Germany on January 2, 2027",
       "category": "overall",
       "platform": "Paramount+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1433,15 +1217,6 @@
         },
         {
           "rank": 3,
-          "title": "Tulsa King",
-          "tmdb": {
-            "id": 153312,
-            "media_type": "tv",
-            "release_date": "2022-11-13"
-          }
-        },
-        {
-          "rank": 4,
           "title": "From",
           "tmdb": {
             "id": 124364,
@@ -1450,16 +1225,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "MobLand",
-          "tmdb": {
-            "id": 247718,
-            "media_type": "tv",
-            "release_date": "2025-03-30"
-          }
-        },
-        {
-          "rank": 6,
+          "rank": 4,
           "title": "Reality Shore",
           "tmdb": {
             "id": 712573,
@@ -1468,7 +1234,43 @@
           }
         },
         {
+          "rank": 5,
+          "title": "Tulsa King",
+          "tmdb": {
+            "id": 153312,
+            "media_type": "tv",
+            "release_date": "2022-11-13"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "MobLand",
+          "tmdb": {
+            "id": 247718,
+            "media_type": "tv",
+            "release_date": "2025-03-30"
+          }
+        },
+        {
           "rank": 7,
+          "title": "Yellowjackets",
+          "tmdb": {
+            "id": 117488,
+            "media_type": "tv",
+            "release_date": "2021-11-14"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "NCIS: New York",
+          "tmdb": {
+            "id": 319800,
+            "media_type": "tv",
+            "release_date": "2026-10-06"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Scary Movie",
           "tmdb": {
             "id": 1273221,
@@ -1477,40 +1279,22 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Marshals",
-          "tmdb": {
-            "id": 290856,
-            "media_type": "tv",
-            "release_date": "2026-03-01"
-          }
-        },
-        {
-          "rank": 9,
+          "rank": 10,
           "title": "Who the Hell Is Hamish?",
           "tmdb": {
             "id": 331480,
             "media_type": "tv",
             "release_date": "2026-12-10"
           }
-        },
-        {
-          "rank": 10,
-          "title": "NCIS: New York",
-          "tmdb": {
-            "id": 319800,
-            "media_type": "tv",
-            "release_date": "2026-10-06"
-          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Germany on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Germany on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1578,11 +1362,11 @@
         },
         {
           "rank": 8,
-          "title": "Spirited",
+          "title": "The Instigators",
           "tmdb": {
-            "id": 632856,
+            "id": 1059064,
             "media_type": "movie",
-            "release_date": "2022-11-10"
+            "release_date": "2024-08-02"
           }
         },
         {
@@ -1596,70 +1380,25 @@
         },
         {
           "rank": 10,
-          "title": "Snoopy Presents: 12 Days of Snoopy",
+          "title": "Luck",
           "tmdb": {
-            "id": 1780407,
+            "id": 585511,
             "media_type": "movie",
-            "release_date": "2026-11-12"
+            "release_date": "2022-08-05"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Germany on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Germany on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Nocturne",
-          "tmdb": {
-            "id": 292741,
-            "media_type": "tv",
-            "release_date": "2026-10-29"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Ted Lasso",
-          "tmdb": {
-            "id": 97546,
-            "media_type": "tv",
-            "release_date": "2020-08-14"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "12 12 12",
-          "tmdb": {
-            "id": 254630,
-            "media_type": "tv",
-            "release_date": "2026-11-12"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Bad Monkey",
-          "tmdb": {
-            "id": 130853,
-            "media_type": "tv",
-            "release_date": "2024-08-13"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Timberlake",
-          "tmdb": {
-            "id": 343253,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Stick",
           "tmdb": {
             "id": 248830,
@@ -1668,21 +1407,66 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Silo",
+          "rank": 2,
+          "title": "Bad Monkey",
           "tmdb": {
-            "id": 125988,
+            "id": 130853,
             "media_type": "tv",
-            "release_date": "2023-05-04"
+            "release_date": "2024-08-13"
           }
         },
         {
-          "rank": 8,
+          "rank": 3,
+          "title": "Ted Lasso",
+          "tmdb": {
+            "id": 97546,
+            "media_type": "tv",
+            "release_date": "2020-08-14"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Nocturne",
+          "tmdb": {
+            "id": 292741,
+            "media_type": "tv",
+            "release_date": "2026-10-29"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "12 12 12",
+          "tmdb": {
+            "id": 254630,
+            "media_type": "tv",
+            "release_date": "2026-11-12"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Timberlake",
+          "tmdb": {
+            "id": 343253,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Slow Horses",
           "tmdb": {
             "id": 95480,
             "media_type": "tv",
             "release_date": "2022-04-01"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Silo",
+          "tmdb": {
+            "id": 125988,
+            "media_type": "tv",
+            "release_date": "2023-05-04"
           }
         },
         {
@@ -1707,10 +1491,10 @@
     },
     {
       "catalog_id": "amazon.movies",
-      "heading": "TOP Movies on Amazon in Germany on December 29, 2026",
+      "heading": "TOP Movies on Amazon in Germany on January 2, 2027",
       "category": "movies",
       "platform": "Amazon",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1733,15 +1517,6 @@
         },
         {
           "rank": 3,
-          "title": "Home Alone 2: Lost in New York",
-          "tmdb": {
-            "id": 772,
-            "media_type": "movie",
-            "release_date": "1992-11-15"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Mutiny",
           "tmdb": {
             "id": 1288445,
@@ -1750,7 +1525,25 @@
           }
         },
         {
+          "rank": 4,
+          "title": "Home Alone",
+          "tmdb": {
+            "id": 771,
+            "media_type": "movie",
+            "release_date": "1990-11-16"
+          }
+        },
+        {
           "rank": 5,
+          "title": "Dinner for One",
+          "tmdb": {
+            "id": 6166,
+            "media_type": "movie",
+            "release_date": "1963-06-08"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Runner",
           "tmdb": {
             "id": 1377237,
@@ -1759,7 +1552,25 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
+          "title": "Resident Evil",
+          "tmdb": {
+            "id": 1423191,
+            "media_type": "movie",
+            "release_date": "2026-09-16"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Home Alone 2: Lost in New York",
+          "tmdb": {
+            "id": 772,
+            "media_type": "movie",
+            "release_date": "1992-11-15"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Steckerlfischfiasko",
           "tmdb": {
             "id": 1328335,
@@ -1768,58 +1579,31 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Devil Wears Prada 2",
-          "tmdb": {
-            "id": 1314481,
-            "media_type": "movie",
-            "release_date": "2026-04-29"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Sidelined 3: End Game",
-          "tmdb": {
-            "id": 1690098,
-            "media_type": "movie",
-            "release_date": "2026-11-26"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
-          "tmdb": {
-            "id": 695721,
-            "media_type": "movie",
-            "release_date": "2023-11-15"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Resident Evil",
+          "title": "Ghost Soldier",
           "tmdb": {
-            "id": 1423191,
+            "id": 1562642,
             "media_type": "movie",
-            "release_date": "2026-09-16"
+            "release_date": "2026-11-04"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Germany on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Germany on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Super Mario Galaxy Movie",
+          "title": "The End of Oak Street",
           "tmdb": {
-            "id": 1226863,
+            "id": 1101383,
             "media_type": "movie",
-            "release_date": "2026-04-01"
+            "release_date": "2026-08-12"
           }
         },
         {
@@ -1833,15 +1617,24 @@
         },
         {
           "rank": 3,
-          "title": "Shelter",
+          "title": "Ghost Soldier",
           "tmdb": {
-            "id": 1290821,
+            "id": 1562642,
             "media_type": "movie",
-            "release_date": "2026-01-28"
+            "release_date": "2026-11-04"
           }
         },
         {
           "rank": 4,
+          "title": "Resident Evil",
+          "tmdb": {
+            "id": 1423191,
+            "media_type": "movie",
+            "release_date": "2026-09-16"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Heart of the Beast",
           "tmdb": {
             "id": 1263337,
@@ -1850,21 +1643,12 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Ebenezer",
-          "tmdb": {
-            "id": 1567605,
-            "media_type": "movie",
-            "release_date": "2026-11-11"
-          }
-        },
-        {
           "rank": 6,
-          "title": "Dirty Harry",
+          "title": "Obsession",
           "tmdb": {
-            "id": 984,
+            "id": 1339713,
             "media_type": "movie",
-            "release_date": "1971-12-23"
+            "release_date": "2026-05-13"
           }
         },
         {
@@ -1878,20 +1662,20 @@
         },
         {
           "rank": 8,
-          "title": "Michael",
+          "title": "Hope",
           "tmdb": {
-            "id": 936075,
+            "id": 1058424,
             "media_type": "movie",
-            "release_date": "2026-04-22"
+            "release_date": "2026-07-15"
           }
         },
         {
           "rank": 9,
-          "title": "The Super Mario Galaxy Movie",
+          "title": "Ebenezer",
           "tmdb": {
-            "id": 1226863,
+            "id": 1567605,
             "media_type": "movie",
-            "release_date": "2026-04-01"
+            "release_date": "2026-11-11"
           }
         },
         {
@@ -1907,14 +1691,32 @@
     },
     {
       "catalog_id": "apple-tv-store.series",
-      "heading": "TOP TV Shows on Apple TV Store in Germany on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV Store in Germany on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Dinner for One",
+          "tmdb": {
+            "id": 6166,
+            "media_type": "movie",
+            "release_date": "1963-06-08"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Animal Kingdom",
+          "tmdb": {
+            "id": 66025,
+            "media_type": "tv",
+            "release_date": "2016-06-14"
+          }
+        },
+        {
+          "rank": 3,
           "title": "The Big Bang Theory",
           "tmdb": {
             "id": 1418,
@@ -1923,39 +1725,21 @@
           }
         },
         {
-          "rank": 2,
-          "title": "Game of Thrones",
-          "tmdb": {
-            "id": 1399,
-            "media_type": "tv",
-            "release_date": "2011-04-17"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "The Other Bennet Sister",
-          "tmdb": {
-            "id": 273866,
-            "media_type": "tv",
-            "release_date": "2026-03-15"
-          }
-        },
-        {
           "rank": 4,
+          "title": "Animal Kingdom",
+          "tmdb": {
+            "id": 66025,
+            "media_type": "tv",
+            "release_date": "2016-06-14"
+          }
+        },
+        {
+          "rank": 5,
           "title": "MobLand",
           "tmdb": {
             "id": 247718,
             "media_type": "tv",
             "release_date": "2025-03-30"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Tulsa King",
-          "tmdb": {
-            "id": 153312,
-            "media_type": "tv",
-            "release_date": "2022-11-13"
           }
         },
         {
@@ -1969,48 +1753,48 @@
         },
         {
           "rank": 7,
-          "title": "MobLand",
+          "title": "The Other Bennet Sister",
           "tmdb": {
-            "id": 247718,
+            "id": 273866,
             "media_type": "tv",
-            "release_date": "2025-03-30"
+            "release_date": "2026-03-15"
           }
         },
         {
           "rank": 8,
-          "title": "Gilmore Girls: A Year in the Life",
+          "title": "Game of Thrones",
           "tmdb": {
-            "id": 68799,
+            "id": 1399,
             "media_type": "tv",
-            "release_date": "2016-11-25"
+            "release_date": "2011-04-17"
           }
         },
         {
           "rank": 9,
-          "title": "4 Blocks",
+          "title": "Strike",
           "tmdb": {
-            "id": 71641,
+            "id": 72748,
             "media_type": "tv",
-            "release_date": "2017-05-08"
+            "release_date": "2017-08-27"
           }
         },
         {
           "rank": 10,
-          "title": "ALF",
+          "title": "House of the Dragon",
           "tmdb": {
-            "id": 4658,
+            "id": 94997,
             "media_type": "tv",
-            "release_date": "1986-09-22"
+            "release_date": "2022-08-21"
           }
         }
       ]
     },
     {
       "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in Germany on December 29, 2026",
+      "heading": "TOP Movies on Google in Germany on January 2, 2027",
       "category": "movies",
       "platform": "Google",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -2042,6 +1826,15 @@
         },
         {
           "rank": 4,
+          "title": "Ebenezer",
+          "tmdb": {
+            "id": 1567605,
+            "media_type": "movie",
+            "release_date": "2026-11-11"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Heart of the Beast",
           "tmdb": {
             "id": 1263337,
@@ -2050,7 +1843,16 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
+          "title": "Resident Evil",
+          "tmdb": {
+            "id": 1423191,
+            "media_type": "movie",
+            "release_date": "2026-09-16"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Other Mommy",
           "tmdb": {
             "id": 1400837,
@@ -2059,7 +1861,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 8,
           "title": "Obsession",
           "tmdb": {
             "id": 1339713,
@@ -2068,16 +1870,7 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Mutiny",
-          "tmdb": {
-            "id": 1288445,
-            "media_type": "movie",
-            "release_date": "2026-08-19"
-          }
-        },
-        {
-          "rank": 8,
+          "rank": 9,
           "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
           "tmdb": {
             "id": 695721,
@@ -2086,44 +1879,26 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Runner",
-          "tmdb": {
-            "id": 1377237,
-            "media_type": "movie",
-            "release_date": "2026-09-07"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Backrooms",
+          "title": "Mutiny",
           "tmdb": {
-            "id": 1083381,
+            "id": 1288445,
             "media_type": "movie",
-            "release_date": "2026-05-27"
+            "release_date": "2026-08-19"
           }
         }
       ]
     },
     {
       "catalog_id": "rakuten-tv.movies",
-      "heading": "TOP Movies on Rakuten TV in Germany on December 29, 2026",
+      "heading": "TOP Movies on Rakuten TV in Germany on January 2, 2027",
       "category": "movies",
       "platform": "Rakuten TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Last Unicorn",
-          "tmdb": {
-            "id": 10150,
-            "media_type": "movie",
-            "release_date": "1982-11-19"
-          }
-        },
-        {
-          "rank": 2,
           "title": "The Odyssey",
           "tmdb": {
             "id": 1368337,
@@ -2132,7 +1907,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 2,
           "title": "Heart of the Beast",
           "tmdb": {
             "id": 1263337,
@@ -2141,7 +1916,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Runner",
           "tmdb": {
             "id": 1377237,
@@ -2150,16 +1925,16 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Home Alone",
+          "rank": 4,
+          "title": "The Last Unicorn",
           "tmdb": {
-            "id": 771,
+            "id": 10150,
             "media_type": "movie",
-            "release_date": "1990-11-16"
+            "release_date": "1982-11-19"
           }
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "Steckerlfischfiasko",
           "tmdb": {
             "id": 1328335,
@@ -2168,21 +1943,30 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Home Alone 2: Lost in New York",
-          "tmdb": {
-            "id": 772,
-            "media_type": "movie",
-            "release_date": "1992-11-15"
-          }
-        },
-        {
-          "rank": 8,
+          "rank": 6,
           "title": "Resident Evil",
           "tmdb": {
             "id": 1423191,
             "media_type": "movie",
             "release_date": "2026-09-16"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Ebenezer",
+          "tmdb": {
+            "id": 1567605,
+            "media_type": "movie",
+            "release_date": "2026-11-11"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Home Alone",
+          "tmdb": {
+            "id": 771,
+            "media_type": "movie",
+            "release_date": "1990-11-16"
           }
         },
         {
@@ -2196,21 +1980,21 @@
         },
         {
           "rank": 10,
-          "title": "Other Mommy",
+          "title": "Mutiny",
           "tmdb": {
-            "id": 1400837,
+            "id": 1288445,
             "media_type": "movie",
-            "release_date": "2026-10-07"
+            "release_date": "2026-08-19"
           }
         }
       ]
     },
     {
       "catalog_id": "chili.movies",
-      "heading": "TOP Movies on Chili in Germany on December 29, 2026",
+      "heading": "TOP Movies on Chili in Germany on January 2, 2027",
       "category": "movies",
       "platform": "Chili",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -2233,15 +2017,6 @@
         },
         {
           "rank": 3,
-          "title": "Gran Torino",
-          "tmdb": {
-            "id": 13223,
-            "media_type": "movie",
-            "release_date": "2008-12-12"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Heart of the Beast",
           "tmdb": {
             "id": 1263337,
@@ -2250,7 +2025,34 @@
           }
         },
         {
+          "rank": 4,
+          "title": "Dune: Part Two",
+          "tmdb": {
+            "id": 693134,
+            "media_type": "movie",
+            "release_date": "2024-02-27"
+          }
+        },
+        {
           "rank": 5,
+          "title": "Gran Torino",
+          "tmdb": {
+            "id": 13223,
+            "media_type": "movie",
+            "release_date": "2008-12-12"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Ebenezer",
+          "tmdb": {
+            "id": 1567605,
+            "media_type": "movie",
+            "release_date": "2026-11-11"
+          }
+        },
+        {
+          "rank": 7,
           "title": "The Bridges of Madison County",
           "tmdb": {
             "id": 688,
@@ -2259,7 +2061,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 8,
           "title": "Runner",
           "tmdb": {
             "id": 1377237,
@@ -2268,7 +2070,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 9,
           "title": "The Hunters",
           "tmdb": {
             "id": 231474,
@@ -2277,40 +2079,22 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 10,
           "title": "Bridget Jones's Diary",
           "tmdb": {
             "id": 634,
             "media_type": "movie",
             "release_date": "2001-04-13"
           }
-        },
-        {
-          "rank": 9,
-          "title": "Masters of the Universe",
-          "tmdb": {
-            "id": 454639,
-            "media_type": "movie",
-            "release_date": "2026-06-03"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Mamma Mia!",
-          "tmdb": {
-            "id": 11631,
-            "media_type": "movie",
-            "release_date": "2008-07-03"
-          }
         }
       ]
     },
     {
       "catalog_id": "viaplay.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Viaplay in Germany on December 29, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Viaplay in Germany on January 2, 2027",
       "category": "overall",
       "platform": "Viaplay",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -2333,11 +2117,11 @@
         },
         {
           "rank": 3,
-          "title": "Darkness: Those Who Kill",
+          "title": "The Girl Who Played with Fire",
           "tmdb": {
-            "id": 87542,
-            "media_type": "tv",
-            "release_date": "2019-03-01"
+            "id": 24253,
+            "media_type": "movie",
+            "release_date": "2009-09-18"
           }
         },
         {
@@ -2351,6 +2135,15 @@
         },
         {
           "rank": 5,
+          "title": "Darkness: Those Who Kill",
+          "tmdb": {
+            "id": 87542,
+            "media_type": "tv",
+            "release_date": "2019-03-01"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Snow Angels",
           "tmdb": {
             "id": 121950,
@@ -2359,30 +2152,21 @@
           }
         },
         {
-          "rank": 6,
-          "title": "The Girl Who Played with Fire",
-          "tmdb": {
-            "id": 24253,
-            "media_type": "movie",
-            "release_date": "2009-09-18"
-          }
-        },
-        {
           "rank": 7,
-          "title": "Threesome",
+          "title": "Stockholm Requiem",
           "tmdb": {
-            "id": 130467,
+            "id": 82855,
             "media_type": "tv",
-            "release_date": "2021-08-29"
+            "release_date": "2018-10-03"
           }
         },
         {
           "rank": 8,
-          "title": "The North Sea",
+          "title": "Catch and Release",
           "tmdb": {
-            "id": 833730,
+            "id": 13668,
             "media_type": "movie",
-            "release_date": "2022-02-24"
+            "release_date": "2006-10-20"
           }
         },
         {
@@ -2396,30 +2180,30 @@
         },
         {
           "rank": 10,
-          "title": "Fenris",
+          "title": "Seizure",
           "tmdb": {
-            "id": 209577,
-            "media_type": "tv",
-            "release_date": "2022-09-25"
+            "id": 29854,
+            "media_type": "movie",
+            "release_date": "1974-11-15"
           }
         }
       ]
     },
     {
       "catalog_id": "wow.movies",
-      "heading": "TOP Movies on WOW in Germany on December 29, 2026",
+      "heading": "TOP Movies on WOW in Germany on January 2, 2027",
       "category": "movies",
       "platform": "WOW",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Obsession",
+          "title": "Minions & Monsters",
           "tmdb": {
-            "id": 1339713,
+            "id": 1315772,
             "media_type": "movie",
-            "release_date": "2026-05-13"
+            "release_date": "2026-06-24"
           }
         },
         {
@@ -2433,6 +2217,15 @@
         },
         {
           "rank": 3,
+          "title": "Obsession",
+          "tmdb": {
+            "id": 1339713,
+            "media_type": "movie",
+            "release_date": "2026-05-13"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Jackass: Best and Last",
           "tmdb": {
             "id": 1612018,
@@ -2441,21 +2234,12 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "Passenger",
           "tmdb": {
             "id": 1368314,
             "media_type": "movie",
             "release_date": "2026-05-20"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Elyas",
-          "tmdb": {
-            "id": 1154215,
-            "media_type": "movie",
-            "release_date": "2024-07-03"
           }
         },
         {
@@ -2469,24 +2253,6 @@
         },
         {
           "rank": 7,
-          "title": "Amsterdamned II",
-          "tmdb": {
-            "id": 1179684,
-            "media_type": "movie",
-            "release_date": "2025-11-30"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "The Hobbit: The Battle of the Five Armies",
-          "tmdb": {
-            "id": 122917,
-            "media_type": "movie",
-            "release_date": "2014-12-10"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Land of Bad",
           "tmdb": {
             "id": 969492,
@@ -2495,22 +2261,40 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 8,
+          "title": "Elyas",
+          "tmdb": {
+            "id": 1154215,
+            "media_type": "movie",
+            "release_date": "2024-07-03"
+          }
+        },
+        {
+          "rank": 9,
           "title": "The Hobbit: The Desolation of Smaug",
           "tmdb": {
             "id": 57158,
             "media_type": "movie",
             "release_date": "2013-12-11"
           }
+        },
+        {
+          "rank": 10,
+          "title": "The Hobbit: The Battle of the Five Armies",
+          "tmdb": {
+            "id": 122917,
+            "media_type": "movie",
+            "release_date": "2014-12-10"
+          }
         }
       ]
     },
     {
       "catalog_id": "wow.series",
-      "heading": "TOP TV Shows on WOW in Germany on December 29, 2026",
+      "heading": "TOP TV Shows on WOW in Germany on January 2, 2027",
       "category": "tv shows",
       "platform": "WOW",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -2524,6 +2308,15 @@
         },
         {
           "rank": 2,
+          "title": "Law & Order: Special Victims Unit",
+          "tmdb": {
+            "id": 2734,
+            "media_type": "tv",
+            "release_date": "1999-09-20"
+          }
+        },
+        {
+          "rank": 3,
           "title": "NCIS",
           "tmdb": {
             "id": 4614,
@@ -2532,7 +2325,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "Murdoch Mysteries",
           "tmdb": {
             "id": 12786,
@@ -2541,7 +2334,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "Blue Lights",
           "tmdb": {
             "id": 218344,
@@ -2550,7 +2343,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "The Gilded Age",
           "tmdb": {
             "id": 81723,
@@ -2559,7 +2352,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "This City Is Ours",
           "tmdb": {
             "id": 255570,
@@ -2568,21 +2361,12 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "Strike",
           "tmdb": {
             "id": 72748,
             "media_type": "tv",
             "release_date": "2017-08-27"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "S.W.A.T. Exiles",
-          "tmdb": {
-            "id": 292742,
-            "media_type": "tv",
-            "release_date": "2026-09-25"
           }
         },
         {
@@ -2596,57 +2380,57 @@
         },
         {
           "rank": 10,
-          "title": "The Mind of a Murderer",
+          "title": "Unknown Serial Killers of America",
           "tmdb": {
-            "id": 80099,
+            "id": 290760,
             "media_type": "tv",
-            "release_date": "2015-02-20"
+            "release_date": "2025-05-18"
           }
         }
       ]
     },
     {
       "catalog_id": "rtl.movies",
-      "heading": "TOP Movies on RTL+ in Germany on December 29, 2026",
+      "heading": "TOP Movies on RTL+ in Germany on January 2, 2027",
       "category": "movies",
       "platform": "RTL+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Sissi: The Fateful Years of an Empress",
+          "title": "Long Story Short",
           "tmdb": {
-            "id": 459,
+            "id": 763532,
             "media_type": "movie",
-            "release_date": "1957-12-18"
+            "release_date": "2021-02-11"
           }
         },
         {
           "rank": 2,
-          "title": "Der Vierer",
+          "title": "Murder at the Gallop",
           "tmdb": {
-            "id": 1336399,
+            "id": 751,
             "media_type": "movie",
-            "release_date": "2024-11-28"
+            "release_date": "1963-05-09"
           }
         },
         {
           "rank": 3,
-          "title": "Sissi: The Young Empress",
+          "title": "Murder She Said",
           "tmdb": {
-            "id": 458,
+            "id": 750,
             "media_type": "movie",
-            "release_date": "1956-12-01"
+            "release_date": "1961-09-26"
           }
         },
         {
           "rank": 4,
-          "title": "Sissi",
+          "title": "Murder Ahoy",
           "tmdb": {
-            "id": 457,
+            "id": 758,
             "media_type": "movie",
-            "release_date": "1955-12-22"
+            "release_date": "1964-09-22"
           }
         },
         {
@@ -2660,79 +2444,70 @@
         },
         {
           "rank": 6,
-          "title": "How About Adolf?",
+          "title": "Sissi: The Fateful Years of an Empress",
           "tmdb": {
-            "id": 514124,
+            "id": 459,
             "media_type": "movie",
-            "release_date": "2018-10-18"
+            "release_date": "1957-12-18"
           }
         },
         {
           "rank": 7,
-          "title": "Materialists",
+          "title": "We Were Soldiers",
           "tmdb": {
-            "id": 1136867,
+            "id": 10590,
             "media_type": "movie",
-            "release_date": "2025-06-12"
+            "release_date": "2002-03-01"
           }
         },
         {
           "rank": 8,
-          "title": "Fifty Shades of Grey",
+          "title": "Knowing",
           "tmdb": {
-            "id": 216015,
+            "id": 13811,
             "media_type": "movie",
-            "release_date": "2015-02-11"
+            "release_date": "2009-03-19"
           }
         },
         {
           "rank": 9,
-          "title": "Dune: Part Two",
+          "title": "Sissi",
           "tmdb": {
-            "id": 693134,
+            "id": 457,
             "media_type": "movie",
-            "release_date": "2024-02-27"
+            "release_date": "1955-12-22"
           }
         },
         {
           "rank": 10,
-          "title": "Mistletoe Ranch",
+          "title": "Sissi: The Young Empress",
           "tmdb": {
-            "id": 1012679,
+            "id": 458,
             "media_type": "movie",
-            "release_date": "2022-11-17"
+            "release_date": "1956-12-01"
           }
         }
       ]
     },
     {
       "catalog_id": "rtl.series",
-      "heading": "TOP TV Shows on RTL+ in Germany on December 29, 2026",
+      "heading": "TOP TV Shows on RTL+ in Germany on January 2, 2027",
       "category": "tv shows",
       "platform": "RTL+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Club der roten Bänder - Die neue Generation",
+          "title": "Yesterday We Were Still Children",
           "tmdb": {
-            "id": 330490,
+            "id": 217340,
             "media_type": "tv",
-            "release_date": "2026-08-25"
+            "release_date": "2023-01-09"
           }
         },
         {
           "rank": 2,
-          "title": "The Day of the Jackal",
-          "tmdb": {
-            "id": 222766,
-            "media_type": "tv",
-            "release_date": "2024-11-07"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Sisi",
           "tmdb": {
             "id": 153282,
@@ -2741,7 +2516,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "A Discovery of Witches",
           "tmdb": {
             "id": 77236,
@@ -2750,7 +2525,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Two and a Half Men",
           "tmdb": {
             "id": 2691,
@@ -2759,12 +2534,21 @@
           }
         },
         {
-          "rank": 6,
-          "title": "War",
+          "rank": 5,
+          "title": "Club der roten Bänder - Die neue Generation",
           "tmdb": {
-            "id": 298852,
+            "id": 330490,
             "media_type": "tv",
-            "release_date": "2026-10-02"
+            "release_date": "2026-08-25"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "The Day of the Jackal",
+          "tmdb": {
+            "id": 222766,
+            "media_type": "tv",
+            "release_date": "2024-11-07"
           }
         },
         {
@@ -2778,48 +2562,48 @@
         },
         {
           "rank": 8,
-          "title": "Yesterday We Were Still Children",
+          "title": "Hogan's Heroes",
           "tmdb": {
-            "id": 217340,
+            "id": 4068,
             "media_type": "tv",
-            "release_date": "2023-01-09"
+            "release_date": "1965-09-17"
           }
         },
         {
           "rank": 9,
-          "title": "The White Princess",
+          "title": "War",
           "tmdb": {
-            "id": 70215,
+            "id": 298852,
             "media_type": "tv",
-            "release_date": "2017-04-16"
+            "release_date": "2026-10-02"
           }
         },
         {
           "rank": 10,
-          "title": "The White Queen",
+          "title": "Mr. Bean",
           "tmdb": {
-            "id": 57092,
+            "id": 4327,
             "media_type": "tv",
-            "release_date": "2013-06-16"
+            "release_date": "1990-01-01"
           }
         }
       ]
     },
     {
       "catalog_id": "rtl.overall",
-      "heading": "TOP Overall (from Amazon Channels) on RTL+ in Germany on December 29, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on RTL+ in Germany on January 2, 2027",
       "category": "overall",
       "platform": "RTL+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Day of the Jackal",
+          "title": "Gute Zeiten, schlechte Zeiten",
           "tmdb": {
-            "id": 222766,
+            "id": 13945,
             "media_type": "tv",
-            "release_date": "2024-11-07"
+            "release_date": "1992-05-11"
           }
         },
         {
@@ -2833,24 +2617,33 @@
         },
         {
           "rank": 3,
-          "title": "Dune",
+          "title": "The Day of the Jackal",
           "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
+            "id": 222766,
+            "media_type": "tv",
+            "release_date": "2024-11-07"
           }
         },
         {
           "rank": 4,
-          "title": "Dune: Part Two",
+          "title": "Alles was zählt",
           "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
+            "id": 14686,
+            "media_type": "tv",
+            "release_date": "2006-09-04"
           }
         },
         {
           "rank": 5,
+          "title": "Pumuckl und das große Missverständnis",
+          "tmdb": {
+            "id": 1290937,
+            "media_type": "movie",
+            "release_date": "2025-10-30"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Attack on Titan",
           "tmdb": {
             "id": 1429,
@@ -2859,54 +2652,49 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Jumper",
-          "tmdb": {
-            "id": 8247,
-            "media_type": "movie",
-            "release_date": "2008-02-13"
-          }
-        },
-        {
           "rank": 7,
-          "title": "Gute Zeiten, schlechte Zeiten",
+          "title": "Dune",
           "tmdb": {
-            "id": 13945,
-            "media_type": "tv",
-            "release_date": "1992-05-11"
+            "id": 438631,
+            "media_type": "movie",
+            "release_date": "2021-09-15"
           }
         },
         {
           "rank": 8,
-          "title": "The Polar Express",
+          "title": "Der Promihof",
           "tmdb": {
-            "id": 5255,
-            "media_type": "movie",
-            "release_date": "2004-11-10"
+            "id": 301951,
+            "media_type": "tv",
+            "release_date": "2025-10-15"
           }
         },
         {
           "rank": 9,
-          "title": "stern TV Reportage Spezial - Die Geschichte der Familie Ritter",
-          "tmdb": null
+          "title": "PAW Patrol: The Mighty Movie",
+          "tmdb": {
+            "id": 893723,
+            "media_type": "movie",
+            "release_date": "2023-09-21"
+          }
         },
         {
           "rank": 10,
-          "title": "Pumuckl und das große Missverständnis",
+          "title": "Dune: Part Two",
           "tmdb": {
-            "id": 1290937,
+            "id": 693134,
             "media_type": "movie",
-            "release_date": "2025-10-30"
+            "release_date": "2024-02-27"
           }
         }
       ]
     },
     {
       "catalog_id": "mgm.overall",
-      "heading": "TOP Overall (from Amazon Channels) on MGM in Germany on December 29, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on MGM in Germany on January 2, 2027",
       "category": "overall",
       "platform": "MGM",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -2920,20 +2708,20 @@
         },
         {
           "rank": 2,
-          "title": "The Institute",
-          "tmdb": {
-            "id": 253372,
-            "media_type": "tv",
-            "release_date": "2025-07-13"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Power Book II: Ghost",
           "tmdb": {
             "id": 97890,
             "media_type": "tv",
             "release_date": "2020-09-06"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "The Institute",
+          "tmdb": {
+            "id": 253372,
+            "media_type": "tv",
+            "release_date": "2025-07-13"
           }
         },
         {
@@ -2956,15 +2744,6 @@
         },
         {
           "rank": 6,
-          "title": "The Good, the Bad and the Ugly",
-          "tmdb": {
-            "id": 429,
-            "media_type": "movie",
-            "release_date": "1966-12-23"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Treasure Island",
           "tmdb": {
             "id": 333101,
@@ -2973,21 +2752,30 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Your Mother Your Mother Your Mother",
+          "rank": 7,
+          "title": "The Good, the Bad and the Ugly",
           "tmdb": {
-            "id": 1437396,
+            "id": 429,
             "media_type": "movie",
-            "release_date": "2026-09-25"
+            "release_date": "1966-12-23"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Project Hail Mary",
+          "tmdb": {
+            "id": 687163,
+            "media_type": "movie",
+            "release_date": "2026-03-15"
           }
         },
         {
           "rank": 9,
-          "title": "Earth Abides",
+          "title": "Clarice",
           "tmdb": {
-            "id": 250308,
+            "id": 103302,
             "media_type": "tv",
-            "release_date": "2024-12-01"
+            "release_date": "2021-02-11"
           }
         },
         {
@@ -3003,10 +2791,10 @@
     },
     {
       "catalog_id": "amazon-channels.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Amazon Channels in Germany on December 29, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Amazon Channels in Germany on January 2, 2027",
       "category": "overall",
       "platform": "Amazon Channels",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -3038,15 +2826,6 @@
         },
         {
           "rank": 4,
-          "title": "Finding Harry: The Craft Behind the Magic",
-          "tmdb": {
-            "id": 1662432,
-            "media_type": "movie",
-            "release_date": "2026-04-05"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Reality Shore",
           "tmdb": {
             "id": 712573,
@@ -3055,39 +2834,44 @@
           }
         },
         {
-          "rank": 6,
-          "title": "The Death of Robin Hood",
+          "rank": 5,
+          "title": "Finding Harry: The Craft Behind the Magic",
           "tmdb": {
-            "id": 1284465,
+            "id": 1662432,
             "media_type": "movie",
-            "release_date": "2026-06-18"
+            "release_date": "2026-04-05"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "NCIS: New York",
+          "tmdb": {
+            "id": 319800,
+            "media_type": "tv",
+            "release_date": "2026-10-06"
           }
         },
         {
           "rank": 7,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 8,
-          "title": "Heated Rivalry",
+          "title": "Yellowjackets",
           "tmdb": {
-            "id": 301507,
+            "id": 117488,
             "media_type": "tv",
-            "release_date": "2025-11-28"
+            "release_date": "2021-11-14"
           }
         },
         {
           "rank": 9,
-          "title": "Marshals",
+          "title": "Who the Hell Is Hamish?",
           "tmdb": {
-            "id": 290856,
+            "id": 331480,
             "media_type": "tv",
-            "release_date": "2026-03-01"
+            "release_date": "2026-12-10"
           }
         },
         {
@@ -3103,19 +2887,19 @@
     },
     {
       "catalog_id": "crunchyroll.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Crunchyroll in Germany on December 29, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Crunchyroll in Germany on January 2, 2027",
       "category": "overall",
       "platform": "Crunchyroll",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+          "title": "The Apothecary Diaries",
           "tmdb": {
-            "id": 283692,
+            "id": 220542,
             "media_type": "tv",
-            "release_date": "2026-10-04"
+            "release_date": "2023-10-22"
           }
         },
         {
@@ -3129,33 +2913,6 @@
         },
         {
           "rank": 3,
-          "title": "The Apothecary Diaries",
-          "tmdb": {
-            "id": 220542,
-            "media_type": "tv",
-            "release_date": "2023-10-22"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Full Clearing Another World Under a Goddess with Zero Believers",
-          "tmdb": {
-            "id": 288588,
-            "media_type": "tv",
-            "release_date": "2026-10-11"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Firefly Wedding",
-          "tmdb": {
-            "id": 320909,
-            "media_type": "tv",
-            "release_date": "2026-10-09"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Attack on Titan",
           "tmdb": {
             "id": 1429,
@@ -3164,7 +2921,16 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 4,
+          "title": "Firefly Wedding",
+          "tmdb": {
+            "id": 320909,
+            "media_type": "tv",
+            "release_date": "2026-10-09"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Solo Leveling",
           "tmdb": {
             "id": 127532,
@@ -3173,7 +2939,30 @@
           }
         },
         {
+          "rank": 6,
+          "title": "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
+          "tmdb": {
+            "id": 306120,
+            "media_type": "tv",
+            "release_date": "2027-01-07"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+          "tmdb": {
+            "id": 283692,
+            "media_type": "tv",
+            "release_date": "2026-10-04"
+          }
+        },
+        {
           "rank": 8,
+          "title": "The Fledgling Demon Lord&#39;s Starter Shop",
+          "tmdb": null
+        },
+        {
+          "rank": 9,
           "title": "Overgeared",
           "tmdb": {
             "id": 324502,
@@ -3182,35 +2971,35 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Dragon Ball Super: Beerus",
-          "tmdb": {
-            "id": 312359,
-            "media_type": "tv",
-            "release_date": "2026-10-11"
-          }
-        },
-        {
           "rank": 10,
-          "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
+          "title": "That Time I Got Reincarnated as a Slime the Movie: Scarlet Bond",
           "tmdb": {
-            "id": 237150,
-            "media_type": "tv",
-            "release_date": "2024-04-07"
+            "id": 876792,
+            "media_type": "movie",
+            "release_date": "2022-11-25"
           }
         }
       ]
     },
     {
       "catalog_id": "mubi.overall",
-      "heading": "TOP Overall (from Amazon Channels) on MUBI in Germany on December 29, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on MUBI in Germany on January 2, 2027",
       "category": "overall",
       "platform": "MUBI",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Hope",
+          "tmdb": {
+            "id": 1058424,
+            "media_type": "movie",
+            "release_date": "2026-07-15"
+          }
+        },
+        {
+          "rank": 2,
           "title": "The Curse",
           "tmdb": {
             "id": 114655,
@@ -3219,34 +3008,7 @@
           }
         },
         {
-          "rank": 2,
-          "title": "Twin Peaks",
-          "tmdb": {
-            "id": 1920,
-            "media_type": "tv",
-            "release_date": "1990-04-08"
-          }
-        },
-        {
           "rank": 3,
-          "title": "Teenage Sex and Death at Camp Miasma",
-          "tmdb": {
-            "id": 1240889,
-            "media_type": "movie",
-            "release_date": "2026-08-06"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Rose",
-          "tmdb": {
-            "id": 1176962,
-            "media_type": "movie",
-            "release_date": "2026-04-17"
-          }
-        },
-        {
-          "rank": 5,
           "title": "The Lighthouse",
           "tmdb": {
             "id": 503919,
@@ -3255,30 +3017,48 @@
           }
         },
         {
+          "rank": 4,
+          "title": "Teenage Sex and Death at Camp Miasma",
+          "tmdb": {
+            "id": 1240889,
+            "media_type": "movie",
+            "release_date": "2026-08-06"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Rose",
+          "tmdb": {
+            "id": 1176962,
+            "media_type": "movie",
+            "release_date": "2026-04-17"
+          }
+        },
+        {
           "rank": 6,
+          "title": "Twin Peaks",
+          "tmdb": {
+            "id": 1920,
+            "media_type": "tv",
+            "release_date": "1990-04-08"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Thing",
+          "tmdb": {
+            "id": 1091,
+            "media_type": "movie",
+            "release_date": "1982-06-25"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Pleasure",
           "tmdb": {
             "id": 592695,
             "media_type": "movie",
             "release_date": "2021-10-08"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Irreversible",
-          "tmdb": {
-            "id": 979,
-            "media_type": "movie",
-            "release_date": "2002-05-22"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Destroy All Monsters",
-          "tmdb": {
-            "id": 3107,
-            "media_type": "movie",
-            "release_date": "1968-08-01"
           }
         },
         {
@@ -3292,21 +3072,21 @@
         },
         {
           "rank": 10,
-          "title": "Rosebush Pruning",
+          "title": "Soul Kitchen",
           "tmdb": {
-            "id": 1130948,
+            "id": 31175,
             "media_type": "movie",
-            "release_date": "2026-04-23"
+            "release_date": "2009-09-09"
           }
         }
       ]
     },
     {
       "catalog_id": "lionsgate.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Lionsgate+ in Germany on December 29, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Lionsgate+ in Germany on January 2, 2027",
       "category": "overall",
       "platform": "Lionsgate+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -3329,20 +3109,20 @@
         },
         {
           "rank": 3,
-          "title": "1408",
-          "tmdb": {
-            "id": 3021,
-            "media_type": "movie",
-            "release_date": "2007-06-22"
-          }
-        },
-        {
-          "rank": 4,
           "title": "We Were Soldiers",
           "tmdb": {
             "id": 10590,
             "media_type": "movie",
             "release_date": "2002-03-01"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "1408",
+          "tmdb": {
+            "id": 3021,
+            "media_type": "movie",
+            "release_date": "2007-06-22"
           }
         },
         {
@@ -3374,115 +3154,43 @@
         },
         {
           "rank": 8,
-          "title": "P.S. I Love You",
+          "title": "Death Proof",
           "tmdb": {
-            "id": 6023,
+            "id": 1991,
             "media_type": "movie",
-            "release_date": "2007-11-15"
+            "release_date": "2007-05-22"
           }
         },
         {
           "rank": 9,
-          "title": "Power",
+          "title": "Dune",
           "tmdb": {
-            "id": 54650,
-            "media_type": "tv",
-            "release_date": "2014-06-07"
+            "id": 438631,
+            "media_type": "movie",
+            "release_date": "2021-09-15"
           }
         },
         {
           "rank": 10,
-          "title": "P2",
+          "title": "Saw III",
           "tmdb": {
-            "id": 13474,
+            "id": 214,
             "media_type": "movie",
-            "release_date": "2007-11-09"
+            "release_date": "2006-10-26"
           }
         }
       ]
     },
     {
       "catalog_id": "joyn.movies",
-      "heading": "TOP Movies on Joyn in Germany on December 29, 2026",
+      "heading": "TOP Movies on Joyn in Germany on January 2, 2027",
       "category": "movies",
       "platform": "Joyn",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Wicked",
-          "tmdb": {
-            "id": 402431,
-            "media_type": "movie",
-            "release_date": "2024-11-20"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Indiana Jones and the Dial of Destiny",
-          "tmdb": {
-            "id": 335977,
-            "media_type": "movie",
-            "release_date": "2023-06-25"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Uncharted",
-          "tmdb": {
-            "id": 335787,
-            "media_type": "movie",
-            "release_date": "2022-02-10"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Mission: Impossible - The Final Reckoning",
-          "tmdb": {
-            "id": 575265,
-            "media_type": "movie",
-            "release_date": "2025-05-17"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Red One",
-          "tmdb": {
-            "id": 845781,
-            "media_type": "movie",
-            "release_date": "2024-10-31"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Love Actually",
-          "tmdb": {
-            "id": 508,
-            "media_type": "movie",
-            "release_date": "2003-09-07"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Jumanji: The Next Level",
-          "tmdb": {
-            "id": 512200,
-            "media_type": "movie",
-            "release_date": "2019-12-04"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Miss Peregrine's Home for Peculiar Children",
-          "tmdb": {
-            "id": 283366,
-            "media_type": "movie",
-            "release_date": "2016-09-28"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Despicable Me 4",
           "tmdb": {
             "id": 519182,
@@ -3491,26 +3199,103 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Scrooged",
+          "rank": 2,
+          "title": "Silvester für Eins",
           "tmdb": {
-            "id": 9647,
+            "id": 922421,
             "media_type": "movie",
-            "release_date": "1988-11-22"
+            "release_date": "2021-12-31"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Wicked",
+          "tmdb": {
+            "id": 402431,
+            "media_type": "movie",
+            "release_date": "2024-11-20"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Fabian and the Deadly Wedding",
+          "tmdb": {
+            "id": 1436061,
+            "media_type": "movie",
+            "release_date": "2026-02-06"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Jumanji: The Next Level",
+          "tmdb": {
+            "id": 512200,
+            "media_type": "movie",
+            "release_date": "2019-12-04"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Uncharted",
+          "tmdb": {
+            "id": 335787,
+            "media_type": "movie",
+            "release_date": "2022-02-10"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Galileo Big Pictures: Die Bilder des Jahres 2026",
+          "tmdb": null
+        },
+        {
+          "rank": 8,
+          "title": "Mission: Impossible - The Final Reckoning",
+          "tmdb": {
+            "id": 575265,
+            "media_type": "movie",
+            "release_date": "2025-05-17"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Pillars of the Earth",
+          "tmdb": {
+            "id": 33234,
+            "media_type": "tv",
+            "release_date": "2010-07-23"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "The Pillars of the Earth",
+          "tmdb": {
+            "id": 33234,
+            "media_type": "tv",
+            "release_date": "2010-07-23"
           }
         }
       ]
     },
     {
       "catalog_id": "joyn.series",
-      "heading": "TOP TV Shows on Joyn in Germany on December 29, 2026",
+      "heading": "TOP TV Shows on Joyn in Germany on January 2, 2027",
       "category": "tv shows",
       "platform": "Joyn",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Forsthaus Rampensau Germany",
+          "tmdb": {
+            "id": 240204,
+            "media_type": "tv",
+            "release_date": "2023-12-08"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Das große Promi-Büßen",
           "tmdb": {
             "id": 205586,
@@ -3519,7 +3304,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "NCIS",
           "tmdb": {
             "id": 4614,
@@ -3528,7 +3313,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "Joko & Klaas gegen ProSieben",
           "tmdb": {
             "id": 89719,
@@ -3537,7 +3322,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "The Power",
           "tmdb": {
             "id": 95558,
@@ -3546,21 +3331,12 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "The Taste",
           "tmdb": {
             "id": 68259,
             "media_type": "tv",
             "release_date": "2013-11-13"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Wer stiehlt mir die Show?",
-          "tmdb": {
-            "id": 117057,
-            "media_type": "tv",
-            "release_date": "2021-01-05"
           }
         },
         {
@@ -3574,6 +3350,15 @@
         },
         {
           "rank": 8,
+          "title": "Wer stiehlt mir die Show?",
+          "tmdb": {
+            "id": 117057,
+            "media_type": "tv",
+            "release_date": "2021-01-05"
+          }
+        },
+        {
+          "rank": 9,
           "title": "The Mentalist",
           "tmdb": {
             "id": 5920,
@@ -3582,21 +3367,12 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Forsthaus Rampensau Germany",
-          "tmdb": {
-            "id": 240204,
-            "media_type": "tv",
-            "release_date": "2023-12-08"
-          }
-        },
-        {
           "rank": 10,
-          "title": "NCIS: Los Angeles",
+          "title": "Monk",
           "tmdb": {
-            "id": 17610,
+            "id": 1695,
             "media_type": "tv",
-            "release_date": "2009-09-22"
+            "release_date": "2002-07-12"
           }
         }
       ]

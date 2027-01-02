@@ -1,83 +1,20 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/new-zealand/",
-  "page_title": "TOP 10 on Streaming in New Zealand on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in New Zealand on January 2, 2027",
   "region": "new-zealand",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:03:01.965044+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:24:25.232650+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in New Zealand on December 29, 2026",
+      "heading": "TOP Movies on Netflix in New Zealand on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-          "tmdb": {
-            "id": 1457866,
-            "media_type": "movie",
-            "release_date": "2026-11-24"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Give Me Some Sugah",
-          "tmdb": {
-            "id": 1559982,
-            "media_type": "movie",
-            "release_date": "2026-12-16"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Top Gun: Maverick",
-          "tmdb": {
-            "id": 361743,
-            "media_type": "movie",
-            "release_date": "2022-05-21"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Ray Gunn",
-          "tmdb": {
-            "id": 940009,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Day of Reckoning",
-          "tmdb": {
-            "id": 1414048,
-            "media_type": "movie",
-            "release_date": "2025-03-28"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Grinch",
-          "tmdb": {
-            "id": 360920,
-            "media_type": "movie",
-            "release_date": "2018-11-08"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Paradise Highway",
           "tmdb": {
             "id": 939979,
@@ -86,49 +23,112 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Trust",
+          "rank": 2,
+          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
           "tmdb": {
-            "id": 1843733,
+            "id": 1457866,
             "media_type": "movie",
-            "release_date": "2026-12-26"
+            "release_date": "2026-11-24"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Sonic the Hedgehog 2",
+          "tmdb": {
+            "id": 675353,
+            "media_type": "movie",
+            "release_date": "2022-03-30"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Top Gun: Maverick",
+          "tmdb": {
+            "id": 361743,
+            "media_type": "movie",
+            "release_date": "2022-05-21"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Ray Gunn",
+          "tmdb": {
+            "id": 940009,
+            "media_type": "movie",
+            "release_date": "2026-12-02"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Give Me Some Sugah",
+          "tmdb": {
+            "id": 1559982,
+            "media_type": "movie",
+            "release_date": "2026-12-16"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Repentance",
+          "tmdb": {
+            "id": 80920,
+            "media_type": "movie",
+            "release_date": "2014-02-28"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Grinch",
+          "tmdb": {
+            "id": 360920,
+            "media_type": "movie",
+            "release_date": "2018-11-08"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Super Mario Galaxy Movie",
+          "tmdb": {
+            "id": 1226863,
+            "media_type": "movie",
+            "release_date": "2026-04-01"
           }
         },
         {
           "rank": 10,
-          "title": "Bad Day",
+          "title": "Day of Reckoning",
           "tmdb": {
-            "id": 1515392,
+            "id": 1414048,
             "media_type": "movie",
-            "release_date": "2026-12-11"
+            "release_date": "2025-03-28"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in New Zealand on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in New Zealand on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Emily in Paris",
-          "tmdb": {
-            "id": 82596,
-            "media_type": "tv",
-            "release_date": "2020-10-02"
-          }
-        },
-        {
-          "rank": 2,
           "title": "He Said, She Said: Till Death Do Us Part",
           "tmdb": {
             "id": 339407,
             "media_type": "tv",
             "release_date": "2026-11-17"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Emily in Paris",
+          "tmdb": {
+            "id": 82596,
+            "media_type": "tv",
+            "release_date": "2020-10-02"
           }
         },
         {
@@ -142,24 +142,15 @@
         },
         {
           "rank": 4,
-          "title": "Raising the Cannons",
+          "title": "Rick and Morty",
           "tmdb": {
-            "id": 342511,
+            "id": 60625,
             "media_type": "tv",
-            "release_date": "2026-12-18"
+            "release_date": "2013-12-02"
           }
         },
         {
           "rank": 5,
-          "title": "The Murder of JonBenét Ramsey",
-          "tmdb": {
-            "id": 270596,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 6,
           "title": "The Åre Murders",
           "tmdb": {
             "id": 224021,
@@ -168,12 +159,21 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Hunting Wives",
+          "rank": 6,
+          "title": "Raising the Cannons",
           "tmdb": {
-            "id": 244447,
+            "id": 342511,
             "media_type": "tv",
-            "release_date": "2025-07-21"
+            "release_date": "2026-12-18"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "SAS Rogue Heroes",
+          "tmdb": {
+            "id": 93870,
+            "media_type": "tv",
+            "release_date": "2022-10-30"
           }
         },
         {
@@ -187,257 +187,57 @@
         },
         {
           "rank": 9,
-          "title": "SAS Rogue Heroes",
+          "title": "The Hunting Wives",
           "tmdb": {
-            "id": 93870,
+            "id": 244447,
             "media_type": "tv",
-            "release_date": "2022-10-30"
+            "release_date": "2025-07-21"
           }
         },
         {
           "rank": 10,
-          "title": "Trinity",
+          "title": "Henry Danger",
           "tmdb": {
-            "id": 294607,
+            "id": 61852,
             "media_type": "tv",
-            "release_date": "2026-12-01"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "netflix.kids-movies",
-      "heading": "TOP Kids Movies on Netflix in New Zealand on December 29, 2026",
-      "category": "kids movies",
-      "platform": "Netflix",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "Ray Gunn",
-          "tmdb": {
-            "id": 940009,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "The Grinch",
-          "tmdb": {
-            "id": 360920,
-            "media_type": "movie",
-            "release_date": "2018-11-08"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "The Super Mario Galaxy Movie",
-          "tmdb": {
-            "id": 1226863,
-            "media_type": "movie",
-            "release_date": "2026-04-01"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "PAW Patrol: The Movie",
-          "tmdb": {
-            "id": 675445,
-            "media_type": "movie",
-            "release_date": "2021-08-09"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Steps",
-          "tmdb": {
-            "id": 1595124,
-            "media_type": "movie",
-            "release_date": "2026-11-20"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "March of the Jaguars",
-          "tmdb": {
-            "id": 1487852,
-            "media_type": "movie",
-            "release_date": "2026-10-16"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Kung Fu Panda 3",
-          "tmdb": {
-            "id": 140300,
-            "media_type": "movie",
-            "release_date": "2016-01-23"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Sing 2",
-          "tmdb": {
-            "id": 438695,
-            "media_type": "movie",
-            "release_date": "2021-12-01"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Kung Fu Panda",
-          "tmdb": {
-            "id": 9502,
-            "media_type": "movie",
-            "release_date": "2008-06-04"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "KPop Demon Hunters",
-          "tmdb": {
-            "id": 803796,
-            "media_type": "movie",
-            "release_date": "2025-06-20"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "netflix.kids-tv-shows",
-      "heading": "TOP Kids TV Shows on Netflix in New Zealand on December 29, 2026",
-      "category": "kids tv shows",
-      "platform": "Netflix",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "Danny Go!",
-          "tmdb": {
-            "id": 258124,
-            "media_type": "tv",
-            "release_date": "2019-08-21"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Ms. Rachel",
-          "tmdb": {
-            "id": 282238,
-            "media_type": "tv",
-            "release_date": "2025-01-27"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Salish's 12 Games of Christmas",
-          "tmdb": {
-            "id": 341600,
-            "media_type": "tv",
-            "release_date": "2026-11-28"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Miraculous World: London, At the Edge of Time",
-          "tmdb": {
-            "id": 1147416,
-            "media_type": "movie",
-            "release_date": "2024-11-14"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Peppa Pig",
-          "tmdb": {
-            "id": 12225,
-            "media_type": "tv",
-            "release_date": "2004-05-31"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Oz Pearlman: Magic of the Mind",
-          "tmdb": {
-            "id": 1888314,
-            "media_type": "movie",
-            "release_date": "2026-12-22"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Boss Baby: Christmas Bonus",
-          "tmdb": {
-            "id": 1045944,
-            "media_type": "movie",
-            "release_date": "2022-12-06"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Hot Wheels Let's Race: Attack of the T-Rex",
-          "tmdb": {
-            "id": 1802674,
-            "media_type": "movie",
-            "release_date": "2026-10-20"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Little Lunch",
-          "tmdb": {
-            "id": 68472,
-            "media_type": "tv",
-            "release_date": "2015-07-20"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Paw Patrol",
-          "tmdb": {
-            "id": 57532,
-            "media_type": "tv",
-            "release_date": "2013-08-12"
+            "release_date": "2014-07-26"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in New Zealand on December 29, 2026",
+      "heading": "TOP Movies on Disney+ in New Zealand on January 2, 2027",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Home Alone",
+          "title": "20/20",
           "tmdb": {
-            "id": 771,
+            "id": 818766,
             "media_type": "movie",
-            "release_date": "1990-11-16"
+            "release_date": "2001-10-14"
           }
         },
         {
           "rank": 2,
-          "title": "Home Alone 2: Lost in New York",
+          "title": "Top Gun: Maverick",
           "tmdb": {
-            "id": 772,
+            "id": 361743,
             "media_type": "movie",
-            "release_date": "1992-11-15"
+            "release_date": "2022-05-21"
           }
         },
         {
           "rank": 3,
-          "title": "Avengers: Infinity War",
+          "title": "Minions",
           "tmdb": {
-            "id": 299536,
+            "id": 211672,
             "media_type": "movie",
-            "release_date": "2018-04-25"
+            "release_date": "2015-06-17"
           }
         },
         {
@@ -460,11 +260,11 @@
         },
         {
           "rank": 6,
-          "title": "Avengers: Endgame",
+          "title": "Avengers: Infinity War",
           "tmdb": {
-            "id": 299534,
+            "id": 299536,
             "media_type": "movie",
-            "release_date": "2019-04-24"
+            "release_date": "2018-04-25"
           }
         },
         {
@@ -478,20 +278,20 @@
         },
         {
           "rank": 8,
-          "title": "Shang-Chi and the Legend of the Ten Rings",
+          "title": "Gemini Man",
           "tmdb": {
-            "id": 566525,
+            "id": 453405,
             "media_type": "movie",
-            "release_date": "2021-09-01"
+            "release_date": "2019-10-02"
           }
         },
         {
           "rank": 9,
-          "title": "Avengers: Age of Ultron",
+          "title": "Home Alone",
           "tmdb": {
-            "id": 99861,
+            "id": 771,
             "media_type": "movie",
-            "release_date": "2015-04-22"
+            "release_date": "1990-11-16"
           }
         },
         {
@@ -507,10 +307,10 @@
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in New Zealand on December 29, 2026",
+      "heading": "TOP TV Shows on Disney+ in New Zealand on January 2, 2027",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -533,51 +333,6 @@
         },
         {
           "rank": 3,
-          "title": "Loki",
-          "tmdb": {
-            "id": 84958,
-            "media_type": "tv",
-            "release_date": "2021-06-09"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Percy Jackson and the Olympians",
-          "tmdb": {
-            "id": 103540,
-            "media_type": "tv",
-            "release_date": "2023-12-19"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "VisionQuest",
-          "tmdb": {
-            "id": 213375,
-            "media_type": "tv",
-            "release_date": "2026-10-13"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Kardashians",
-          "tmdb": {
-            "id": 154521,
-            "media_type": "tv",
-            "release_date": "2022-04-14"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Overkill: What Happened to Todd Stermer?",
-          "tmdb": {
-            "id": 345210,
-            "media_type": "tv",
-            "release_date": "2026-12-09"
-          }
-        },
-        {
-          "rank": 8,
           "title": "The Simpsons",
           "tmdb": {
             "id": 456,
@@ -586,31 +341,76 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Marvel Recap",
+          "rank": 4,
+          "title": "Law & Order: Special Victims Unit",
           "tmdb": {
-            "id": 346404,
+            "id": 2734,
             "media_type": "tv",
-            "release_date": "2026-12-19"
+            "release_date": "1999-09-20"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Percy Jackson and the Olympians",
+          "tmdb": {
+            "id": 103540,
+            "media_type": "tv",
+            "release_date": "2023-12-19"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Loki",
+          "tmdb": {
+            "id": 84958,
+            "media_type": "tv",
+            "release_date": "2021-06-09"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "VisionQuest",
+          "tmdb": {
+            "id": 213375,
+            "media_type": "tv",
+            "release_date": "2026-10-13"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Overkill: What Happened to Todd Stermer?",
+          "tmdb": {
+            "id": 345210,
+            "media_type": "tv",
+            "release_date": "2026-12-09"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Kardashians",
+          "tmdb": {
+            "id": 154521,
+            "media_type": "tv",
+            "release_date": "2022-04-14"
           }
         },
         {
           "rank": 10,
-          "title": "The Walking Dead",
+          "title": "Charmed",
           "tmdb": {
-            "id": 1402,
+            "id": 1981,
             "media_type": "tv",
-            "release_date": "2010-10-31"
+            "release_date": "1998-10-07"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in New Zealand on December 29, 2026",
+      "heading": "TOP Movies on Amazon Prime in New Zealand on January 2, 2027",
       "category": "movies",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -651,12 +451,8 @@
         },
         {
           "rank": 5,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 6,
@@ -669,15 +465,24 @@
         },
         {
           "rank": 7,
-          "title": "Gran Torino",
+          "title": "Signal One",
           "tmdb": {
-            "id": 13223,
+            "id": 1083884,
             "media_type": "movie",
-            "release_date": "2008-12-12"
+            "release_date": "2026-06-05"
           }
         },
         {
           "rank": 8,
+          "title": "In the Grey",
+          "tmdb": {
+            "id": 1122573,
+            "media_type": "movie",
+            "release_date": "2026-05-13"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
             "id": 673,
@@ -686,44 +491,26 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Beast",
-          "tmdb": {
-            "id": 1185344,
-            "media_type": "movie",
-            "release_date": "2026-10-08"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Red One",
+          "title": "Harry Potter and the Goblet of Fire",
           "tmdb": {
-            "id": 845781,
+            "id": 674,
             "media_type": "movie",
-            "release_date": "2024-10-31"
+            "release_date": "2005-11-16"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in New Zealand on December 29, 2026",
+      "heading": "TOP TV Shows on Amazon Prime in New Zealand on January 2, 2027",
       "category": "tv shows",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "MobLand",
-          "tmdb": {
-            "id": 247718,
-            "media_type": "tv",
-            "release_date": "2025-03-30"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Beast Games",
           "tmdb": {
             "id": 249522,
@@ -732,16 +519,16 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Maxton Hall - The World Between Us",
+          "rank": 2,
+          "title": "MobLand",
           "tmdb": {
-            "id": 250670,
+            "id": 247718,
             "media_type": "tv",
-            "release_date": "2024-05-09"
+            "release_date": "2025-03-30"
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "The Lord of the Rings: The Rings of Power",
           "tmdb": {
             "id": 84773,
@@ -750,7 +537,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Blade Runner 2099",
           "tmdb": {
             "id": 171802,
@@ -759,7 +546,25 @@
           }
         },
         {
+          "rank": 5,
+          "title": "Maxton Hall - The World Between Us",
+          "tmdb": {
+            "id": 250670,
+            "media_type": "tv",
+            "release_date": "2024-05-09"
+          }
+        },
+        {
           "rank": 6,
+          "title": "One Night in Idaho: The College Murders",
+          "tmdb": {
+            "id": 293691,
+            "media_type": "tv",
+            "release_date": "2025-07-11"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Reacher",
           "tmdb": {
             "id": 108978,
@@ -768,7 +573,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "Off Campus",
           "tmdb": {
             "id": 273240,
@@ -777,44 +582,44 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Sacred Jewel",
-          "tmdb": {
-            "id": 258862,
-            "media_type": "tv",
-            "release_date": "2026-12-05"
-          }
-        },
-        {
           "rank": 9,
-          "title": "Neagley",
-          "tmdb": {
-            "id": 273207,
-            "media_type": "tv",
-            "release_date": "2026-09-16"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Landman",
           "tmdb": {
             "id": 157741,
             "media_type": "tv",
             "release_date": "2024-11-17"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Neagley",
+          "tmdb": {
+            "id": 273207,
+            "media_type": "tv",
+            "release_date": "2026-09-16"
+          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in New Zealand on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in New Zealand on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Star Trek",
+          "tmdb": {
+            "id": 13475,
+            "media_type": "movie",
+            "release_date": "2009-05-06"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Tenzing",
           "tmdb": {
             "id": 1288069,
@@ -823,7 +628,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "Mayday",
           "tmdb": {
             "id": 1137844,
@@ -832,7 +637,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "Way of the Warrior Kid",
           "tmdb": {
             "id": 1280115,
@@ -841,7 +646,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "F1",
           "tmdb": {
             "id": 911430,
@@ -850,7 +655,16 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
+          "title": "Wolfs",
+          "tmdb": {
+            "id": 877817,
+            "media_type": "movie",
+            "release_date": "2024-09-20"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Matchbox the Movie",
           "tmdb": {
             "id": 1148365,
@@ -859,16 +673,7 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Jaws",
-          "tmdb": {
-            "id": 578,
-            "media_type": "movie",
-            "release_date": "1975-06-20"
-          }
-        },
-        {
-          "rank": 7,
+          "rank": 8,
           "title": "The Town",
           "tmdb": {
             "id": 23168,
@@ -877,7 +682,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "Eternity",
           "tmdb": {
             "id": 1259102,
@@ -886,53 +691,35 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Spider-Man: Far from Home",
-          "tmdb": {
-            "id": 429617,
-            "media_type": "movie",
-            "release_date": "2019-06-28"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Wolfs",
+          "title": "The Proposal",
           "tmdb": {
-            "id": 877817,
+            "id": 18240,
             "media_type": "movie",
-            "release_date": "2024-09-20"
+            "release_date": "2009-06-02"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in New Zealand on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in New Zealand on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Nocturne",
+          "title": "Stick",
           "tmdb": {
-            "id": 292741,
+            "id": 248830,
             "media_type": "tv",
-            "release_date": "2026-10-29"
+            "release_date": "2025-06-03"
           }
         },
         {
           "rank": 2,
-          "title": "Timberlake",
-          "tmdb": {
-            "id": 343253,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Bad Monkey",
           "tmdb": {
             "id": 130853,
@@ -941,16 +728,16 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Slow Horses",
+          "rank": 3,
+          "title": "Nocturne",
           "tmdb": {
-            "id": 95480,
+            "id": 292741,
             "media_type": "tv",
-            "release_date": "2022-04-01"
+            "release_date": "2026-10-29"
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Ted Lasso",
           "tmdb": {
             "id": 97546,
@@ -959,12 +746,21 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Stick",
+          "rank": 5,
+          "title": "Slow Horses",
           "tmdb": {
-            "id": 248830,
+            "id": 95480,
             "media_type": "tv",
-            "release_date": "2025-06-03"
+            "release_date": "2022-04-01"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Timberlake",
+          "tmdb": {
+            "id": 343253,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
           }
         },
         {
@@ -1007,41 +803,14 @@
     },
     {
       "catalog_id": "apple-tv.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Apple TV in New Zealand on December 29, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Apple TV in New Zealand on January 2, 2027",
       "category": "overall",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Nocturne",
-          "tmdb": {
-            "id": 292741,
-            "media_type": "tv",
-            "release_date": "2026-10-29"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Timberlake",
-          "tmdb": {
-            "id": 343253,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "12-12-12",
-          "tmdb": {
-            "id": 254630,
-            "media_type": "tv",
-            "release_date": "2026-11-12"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Stick",
           "tmdb": {
             "id": 248830,
@@ -1050,25 +819,16 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Way of the Warrior Kid",
+          "rank": 2,
+          "title": "Nocturne",
           "tmdb": {
-            "id": 1280115,
-            "media_type": "movie",
-            "release_date": "2026-11-24"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Ted Lasso",
-          "tmdb": {
-            "id": 97546,
+            "id": 292741,
             "media_type": "tv",
-            "release_date": "2020-08-14"
+            "release_date": "2026-10-29"
           }
         },
         {
-          "rank": 7,
+          "rank": 3,
           "title": "Bad Monkey",
           "tmdb": {
             "id": 130853,
@@ -1077,7 +837,52 @@
           }
         },
         {
+          "rank": 4,
+          "title": "Way of the Warrior Kid",
+          "tmdb": {
+            "id": 1280115,
+            "media_type": "movie",
+            "release_date": "2026-11-24"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "12-12-12",
+          "tmdb": {
+            "id": 254630,
+            "media_type": "tv",
+            "release_date": "2026-11-12"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Timberlake",
+          "tmdb": {
+            "id": 343253,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Mayday",
+          "tmdb": {
+            "id": 90,
+            "media_type": "tv",
+            "release_date": "2003-09-03"
+          }
+        },
+        {
           "rank": 8,
+          "title": "Ted Lasso",
+          "tmdb": {
+            "id": 97546,
+            "media_type": "tv",
+            "release_date": "2020-08-14"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Fountain of Youth",
           "tmdb": {
             "id": 1098006,
@@ -1086,31 +891,22 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Gorge",
-          "tmdb": {
-            "id": 950396,
-            "media_type": "movie",
-            "release_date": "2025-02-13"
-          }
-        },
-        {
           "rank": 10,
-          "title": "The Last Frontier",
+          "title": "The Family Plan",
           "tmdb": {
-            "id": 221079,
-            "media_type": "tv",
-            "release_date": "2025-10-09"
+            "id": 1029575,
+            "media_type": "movie",
+            "release_date": "2023-12-14"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in New Zealand on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in New Zealand on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1124,51 +920,6 @@
         },
         {
           "rank": 2,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Spider-Man: Brand New Day",
-          "tmdb": {
-            "id": 969681,
-            "media_type": "movie",
-            "release_date": "2026-07-29"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "You Can See Everything",
-          "tmdb": {
-            "id": 1765072,
-            "media_type": "movie",
-            "release_date": "2026-10-16"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Heart of the Beast",
-          "tmdb": {
-            "id": 1263337,
-            "media_type": "movie",
-            "release_date": "2026-09-23"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Wicker",
-          "tmdb": {
-            "id": 1195803,
-            "media_type": "movie",
-            "release_date": "2026-10-21"
-          }
-        },
-        {
-          "rank": 7,
           "title": "The Hunger Games: Sunrise on the Reaping",
           "tmdb": {
             "id": 1300968,
@@ -1177,67 +928,12 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Resident Evil",
-          "tmdb": {
-            "id": 1423191,
-            "media_type": "movie",
-            "release_date": "2026-09-16"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Ebenezer",
-          "tmdb": {
-            "id": 1567605,
-            "media_type": "movie",
-            "release_date": "2026-11-11"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Project Hail Mary",
-          "tmdb": {
-            "id": 687163,
-            "media_type": "movie",
-            "release_date": "2026-03-15"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in New Zealand on December 29, 2026",
-      "category": "movies",
-      "platform": "Google",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "The Odyssey",
-          "tmdb": {
-            "id": 1368337,
-            "media_type": "movie",
-            "release_date": "2026-07-15"
-          }
-        },
-        {
-          "rank": 2,
+          "rank": 3,
           "title": "Dune: Part Two",
           "tmdb": {
             "id": 693134,
             "media_type": "movie",
             "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "You Can See Everything",
-          "tmdb": {
-            "id": 1765072,
-            "media_type": "movie",
-            "release_date": "2026-10-16"
           }
         },
         {
@@ -1251,6 +947,15 @@
         },
         {
           "rank": 5,
+          "title": "You Can See Everything",
+          "tmdb": {
+            "id": 1765072,
+            "media_type": "movie",
+            "release_date": "2026-10-16"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Heart of the Beast",
           "tmdb": {
             "id": 1263337,
@@ -1259,16 +964,16 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Home Alone",
+          "rank": 7,
+          "title": "The Invite",
           "tmdb": {
-            "id": 771,
+            "id": 950028,
             "media_type": "movie",
-            "release_date": "1990-11-16"
+            "release_date": "2026-06-25"
           }
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "Wicker",
           "tmdb": {
             "id": 1195803,
@@ -1277,7 +982,89 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
+          "title": "Digger",
+          "tmdb": {
+            "id": 1248832,
+            "media_type": "movie",
+            "release_date": "2026-09-28"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Pressure",
+          "tmdb": {
+            "id": 1318413,
+            "media_type": "movie",
+            "release_date": "2026-05-28"
+          }
+        }
+      ]
+    },
+    {
+      "catalog_id": "google.movies",
+      "heading": "TOP Movies on Google in New Zealand on January 2, 2027",
+      "category": "movies",
+      "platform": "Google",
+      "date": "January 2, 2027",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "tmdb": {
+            "id": 1300968,
+            "media_type": "movie",
+            "release_date": "2026-11-18"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "The Odyssey",
+          "tmdb": {
+            "id": 1368337,
+            "media_type": "movie",
+            "release_date": "2026-07-15"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Dune: Part Two",
+          "tmdb": {
+            "id": 693134,
+            "media_type": "movie",
+            "release_date": "2024-02-27"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "You Can See Everything",
+          "tmdb": {
+            "id": 1765072,
+            "media_type": "movie",
+            "release_date": "2026-10-16"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Spider-Man: Brand New Day",
+          "tmdb": {
+            "id": 969681,
+            "media_type": "movie",
+            "release_date": "2026-07-29"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Heart of the Beast",
+          "tmdb": {
+            "id": 1263337,
+            "media_type": "movie",
+            "release_date": "2026-09-23"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Street Fighter",
           "tmdb": {
             "id": 1153576,
@@ -1286,44 +1073,44 @@
           }
         },
         {
+          "rank": 8,
+          "title": "Home Alone",
+          "tmdb": {
+            "id": 771,
+            "media_type": "movie",
+            "release_date": "1990-11-16"
+          }
+        },
+        {
           "rank": 9,
+          "title": "Wicker",
+          "tmdb": {
+            "id": 1195803,
+            "media_type": "movie",
+            "release_date": "2026-10-21"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Wildwood",
           "tmdb": {
             "id": 791523,
             "media_type": "movie",
             "release_date": "2026-10-22"
           }
-        },
-        {
-          "rank": 10,
-          "title": "PAW Patrol: The Dino Movie",
-          "tmdb": {
-            "id": 1185806,
-            "media_type": "movie",
-            "release_date": "2026-07-23"
-          }
         }
       ]
     },
     {
       "catalog_id": "mgm.overall",
-      "heading": "TOP Overall (from Amazon Channels) on MGM in New Zealand on December 29, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on MGM in New Zealand on January 2, 2027",
       "category": "overall",
       "platform": "MGM",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Good, the Bad and the Ugly",
-          "tmdb": {
-            "id": 429,
-            "media_type": "movie",
-            "release_date": "1966-12-23"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Stargate Atlantis",
           "tmdb": {
             "id": 2290,
@@ -1332,34 +1119,52 @@
           }
         },
         {
-          "rank": 3,
-          "title": "A Fistful of Dollars",
+          "rank": 2,
+          "title": "Hang em High",
           "tmdb": {
-            "id": 391,
+            "id": 4929,
             "media_type": "movie",
-            "release_date": "1964-09-12"
+            "release_date": "1968-04-12"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "The Good, the Bad and the Ugly",
+          "tmdb": {
+            "id": 429,
+            "media_type": "movie",
+            "release_date": "1966-12-23"
           }
         },
         {
           "rank": 4,
-          "title": "Per qualche dollaro in piu",
+          "title": "Hot Tub Time Machine",
           "tmdb": {
-            "id": 938,
+            "id": 23048,
             "media_type": "movie",
-            "release_date": "1965-12-18"
+            "release_date": "2010-03-26"
           }
         },
         {
           "rank": 5,
-          "title": "Fighting with My Family",
+          "title": "Quantum of Solace",
           "tmdb": {
-            "id": 445629,
+            "id": 10764,
             "media_type": "movie",
-            "release_date": "2019-02-14"
+            "release_date": "2008-10-29"
           }
         },
         {
           "rank": 6,
+          "title": "Casino Royale",
+          "tmdb": {
+            "id": 36557,
+            "media_type": "movie",
+            "release_date": "2006-11-14"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Stargate SG-1",
           "tmdb": {
             "id": 4629,
@@ -1368,7 +1173,16 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 8,
+          "title": "Tomorrow Never Dies",
+          "tmdb": {
+            "id": 714,
+            "media_type": "movie",
+            "release_date": "1997-12-11"
+          }
+        },
+        {
+          "rank": 9,
           "title": "The Terminator",
           "tmdb": {
             "id": 218,
@@ -1377,40 +1191,22 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Stargate Universe",
-          "tmdb": {
-            "id": 5148,
-            "media_type": "tv",
-            "release_date": "2009-10-02"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Legally Blonde",
-          "tmdb": {
-            "id": 8835,
-            "media_type": "movie",
-            "release_date": "2001-07-13"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Dirty Rotten Scoundrels",
+          "title": "When Harry Met Sally...",
           "tmdb": {
-            "id": 10141,
+            "id": 639,
             "media_type": "movie",
-            "release_date": "1988-12-14"
+            "release_date": "1989-07-12"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-channels.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Amazon Channels in New Zealand on December 29, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Amazon Channels in New Zealand on January 2, 2027",
       "category": "overall",
       "platform": "Amazon Channels",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1433,60 +1229,6 @@
         },
         {
           "rank": 3,
-          "title": "Nocturne",
-          "tmdb": {
-            "id": 292741,
-            "media_type": "tv",
-            "release_date": "2026-10-29"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Strike",
-          "tmdb": {
-            "id": 72748,
-            "media_type": "tv",
-            "release_date": "2017-08-27"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Timberlake",
-          "tmdb": {
-            "id": 343253,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "12 12 12",
-          "tmdb": {
-            "id": 254630,
-            "media_type": "tv",
-            "release_date": "2026-11-12"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Pitt",
-          "tmdb": {
-            "id": 250307,
-            "media_type": "tv",
-            "release_date": "2025-01-09"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Finding Harry: The Craft Behind the Magic",
-          "tmdb": {
-            "id": 1662432,
-            "media_type": "movie",
-            "release_date": "2026-04-05"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Gold Rush",
           "tmdb": {
             "id": 34634,
@@ -1495,22 +1237,76 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 4,
           "title": "Stick",
           "tmdb": {
             "id": 248830,
             "media_type": "tv",
             "release_date": "2025-06-03"
           }
+        },
+        {
+          "rank": 5,
+          "title": "Below Deck",
+          "tmdb": {
+            "id": 50042,
+            "media_type": "tv",
+            "release_date": "2013-07-01"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Obsession",
+          "tmdb": {
+            "id": 1339713,
+            "media_type": "movie",
+            "release_date": "2026-05-13"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Strike",
+          "tmdb": {
+            "id": 72748,
+            "media_type": "tv",
+            "release_date": "2017-08-27"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Nocturne",
+          "tmdb": {
+            "id": 292741,
+            "media_type": "tv",
+            "release_date": "2026-10-29"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Pitt",
+          "tmdb": {
+            "id": 250307,
+            "media_type": "tv",
+            "release_date": "2025-01-09"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Bad Monkey",
+          "tmdb": {
+            "id": 130853,
+            "media_type": "tv",
+            "release_date": "2024-08-13"
+          }
         }
       ]
     },
     {
       "catalog_id": "crunchyroll.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Crunchyroll in New Zealand on December 29, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Crunchyroll in New Zealand on January 2, 2027",
       "category": "overall",
       "platform": "Crunchyroll",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1533,51 +1329,6 @@
         },
         {
           "rank": 3,
-          "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-          "tmdb": {
-            "id": 283692,
-            "media_type": "tv",
-            "release_date": "2026-10-04"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Full Clearing Another World Under a Goddess with Zero Believers",
-          "tmdb": {
-            "id": 288588,
-            "media_type": "tv",
-            "release_date": "2026-10-11"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "The Exiled Heavy Knight Knows How to Game the System",
-          "tmdb": {
-            "id": 270603,
-            "media_type": "tv",
-            "release_date": "2026-07-03"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Apothecary Diaries",
-          "tmdb": {
-            "id": 220542,
-            "media_type": "tv",
-            "release_date": "2023-10-22"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Firefly Wedding",
-          "tmdb": {
-            "id": 320909,
-            "media_type": "tv",
-            "release_date": "2026-10-09"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Solo Leveling",
           "tmdb": {
             "id": 127532,
@@ -1586,7 +1337,25 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 4,
+          "title": "The Apothecary Diaries",
+          "tmdb": {
+            "id": 220542,
+            "media_type": "tv",
+            "release_date": "2023-10-22"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Attack on Titan",
+          "tmdb": {
+            "id": 1429,
+            "media_type": "tv",
+            "release_date": "2013-04-07"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Overgeared",
           "tmdb": {
             "id": 324502,
@@ -1595,35 +1364,71 @@
           }
         },
         {
-          "rank": 10,
-          "title": "That Time I Got Reincarnated as a Slime",
+          "rank": 7,
+          "title": "The Exiled Heavy Knight Knows How to Game the System",
           "tmdb": {
-            "id": 82684,
+            "id": 270603,
             "media_type": "tv",
-            "release_date": "2018-10-02"
+            "release_date": "2026-07-03"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Firefly Wedding",
+          "tmdb": {
+            "id": 320909,
+            "media_type": "tv",
+            "release_date": "2026-10-09"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+          "tmdb": {
+            "id": 283692,
+            "media_type": "tv",
+            "release_date": "2026-10-04"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Full Clearing Another World Under a Goddess with Zero Believers",
+          "tmdb": {
+            "id": 288588,
+            "media_type": "tv",
+            "release_date": "2026-10-11"
           }
         }
       ]
     },
     {
       "catalog_id": "neon-tv.overall",
-      "heading": "TOP Overall on Neon TV in New Zealand on December 29, 2026",
+      "heading": "TOP Overall on Neon TV in New Zealand on January 2, 2027",
       "category": "overall",
       "platform": "Neon TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Yellowjackets",
+          "title": "S.W.A.T. Exiles",
           "tmdb": {
-            "id": 117488,
+            "id": 292742,
             "media_type": "tv",
-            "release_date": "2021-11-14"
+            "release_date": "2026-09-25"
           }
         },
         {
           "rank": 2,
+          "title": "Pike River",
+          "tmdb": {
+            "id": 1287063,
+            "media_type": "movie",
+            "release_date": "2025-10-30"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Scary Movie",
           "tmdb": {
             "id": 1273221,
@@ -1632,52 +1437,7 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Bookish",
-          "tmdb": {
-            "id": 251597,
-            "media_type": "tv",
-            "release_date": "2025-07-16"
-          }
-        },
-        {
           "rank": 4,
-          "title": "Frisco King",
-          "tmdb": {
-            "id": 296244,
-            "media_type": "tv",
-            "release_date": "2026-12-18"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Dexter: Resurrection",
-          "tmdb": {
-            "id": 259909,
-            "media_type": "tv",
-            "release_date": "2025-07-13"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "South Park",
-          "tmdb": {
-            "id": 2190,
-            "media_type": "tv",
-            "release_date": "1997-08-13"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Death of Robin Hood",
-          "tmdb": {
-            "id": 1284465,
-            "media_type": "movie",
-            "release_date": "2026-06-18"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Time",
           "tmdb": {
             "id": 126116,
@@ -1686,35 +1446,80 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Brooklyn's Finest",
+          "rank": 5,
+          "title": "The Ministry of Ungentlemanly Warfare",
           "tmdb": {
-            "id": 26390,
+            "id": 799583,
             "media_type": "movie",
-            "release_date": "2010-03-04"
+            "release_date": "2024-04-18"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "The Good Daughter",
+          "tmdb": {
+            "id": 249565,
+            "media_type": "tv",
+            "release_date": "2026-11-12"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "100 Nights of Hero",
+          "tmdb": {
+            "id": 1354518,
+            "media_type": "movie",
+            "release_date": "2025-12-05"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "South Park",
+          "tmdb": {
+            "id": 2190,
+            "media_type": "tv",
+            "release_date": "1997-08-13"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Blue Bloods",
+          "tmdb": {
+            "id": 32692,
+            "media_type": "tv",
+            "release_date": "2010-09-24"
           }
         },
         {
           "rank": 10,
-          "title": "Harry Wild",
+          "title": "The Black Dahlia",
           "tmdb": {
-            "id": 156993,
-            "media_type": "tv",
-            "release_date": "2022-04-04"
+            "id": 9676,
+            "media_type": "movie",
+            "release_date": "2006-09-15"
           }
         }
       ]
     },
     {
       "catalog_id": "lionsgate.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Lionsgate+ in New Zealand on December 29, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Lionsgate+ in New Zealand on January 2, 2027",
       "category": "overall",
       "platform": "Lionsgate+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "The Hunger Games: Catching Fire",
+          "tmdb": {
+            "id": 101299,
+            "media_type": "movie",
+            "release_date": "2013-11-15"
+          }
+        },
+        {
+          "rank": 2,
           "title": "P-Valley",
           "tmdb": {
             "id": 87017,
@@ -1723,34 +1528,7 @@
           }
         },
         {
-          "rank": 2,
-          "title": "Borderline",
-          "tmdb": {
-            "id": 1727780,
-            "media_type": "movie",
-            "release_date": "2026-07-17"
-          }
-        },
-        {
           "rank": 3,
-          "title": "Dirty Angels",
-          "tmdb": {
-            "id": 1043905,
-            "media_type": "movie",
-            "release_date": "2024-12-11"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Mistletoe Murders",
-          "tmdb": {
-            "id": 261317,
-            "media_type": "tv",
-            "release_date": "2024-10-31"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Divergent",
           "tmdb": {
             "id": 157350,
@@ -1759,16 +1537,43 @@
           }
         },
         {
-          "rank": 6,
-          "title": "The Rainmaker",
+          "rank": 4,
+          "title": "Borderline",
           "tmdb": {
-            "id": 256711,
-            "media_type": "tv",
-            "release_date": "2025-08-15"
+            "id": 1727780,
+            "media_type": "movie",
+            "release_date": "2026-07-17"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Dirty Angels",
+          "tmdb": {
+            "id": 1043905,
+            "media_type": "movie",
+            "release_date": "2024-12-11"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "The Hunger Games: Mockingjay - Part 1",
+          "tmdb": {
+            "id": 131631,
+            "media_type": "movie",
+            "release_date": "2014-11-19"
           }
         },
         {
           "rank": 7,
+          "title": "Madea's Witness Protection",
+          "tmdb": {
+            "id": 103370,
+            "media_type": "movie",
+            "release_date": "2012-06-29"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Alice, Darling",
           "tmdb": {
             "id": 850028,
@@ -1777,40 +1582,31 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
+          "title": "Boneyard",
+          "tmdb": {
+            "id": 1114738,
+            "media_type": "movie",
+            "release_date": "2024-07-05"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Gray",
           "tmdb": {
             "id": 235727,
             "media_type": "tv",
             "release_date": "2023-09-22"
           }
-        },
-        {
-          "rank": 9,
-          "title": "Nude",
-          "tmdb": {
-            "id": 79102,
-            "media_type": "tv",
-            "release_date": "2018-06-07"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "The Hunger Games: Catching Fire",
-          "tmdb": {
-            "id": 101299,
-            "media_type": "movie",
-            "release_date": "2013-11-15"
-          }
         }
       ]
     },
     {
       "catalog_id": "hayu.overall",
-      "heading": "TOP Overall (from Amazon Channels) on hayu in New Zealand on December 29, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on hayu in New Zealand on January 2, 2027",
       "category": "overall",
       "platform": "hayu",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1824,42 +1620,6 @@
         },
         {
           "rank": 2,
-          "title": "The Real Housewives of Salt Lake City",
-          "tmdb": {
-            "id": 110381,
-            "media_type": "tv",
-            "release_date": "2020-11-11"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "War",
-          "tmdb": {
-            "id": 298852,
-            "media_type": "tv",
-            "release_date": "2026-10-02"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "The Golden Life",
-          "tmdb": {
-            "id": 313137,
-            "media_type": "tv",
-            "release_date": "2026-10-20"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Small Town Trouble: Texas",
-          "tmdb": {
-            "id": 332205,
-            "media_type": "tv",
-            "release_date": "2026-11-18"
-          }
-        },
-        {
-          "rank": 6,
           "title": "The Real Housewives of New York City",
           "tmdb": {
             "id": 14808,
@@ -1868,7 +1628,25 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 3,
+          "title": "Wife Swap: The Real Housewives Edition",
+          "tmdb": {
+            "id": 290885,
+            "media_type": "tv",
+            "release_date": "2025-10-21"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "War",
+          "tmdb": {
+            "id": 298852,
+            "media_type": "tv",
+            "release_date": "2026-10-02"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Law & Order: Special Victims Unit",
           "tmdb": {
             "id": 2734,
@@ -1877,16 +1655,16 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Chicago Fire",
+          "rank": 6,
+          "title": "The Real Housewives of Salt Lake City",
           "tmdb": {
-            "id": 44006,
+            "id": 110381,
             "media_type": "tv",
-            "release_date": "2012-10-10"
+            "release_date": "2020-11-11"
           }
         },
         {
-          "rank": 9,
+          "rank": 7,
           "title": "Chicago P.D.",
           "tmdb": {
             "id": 58841,
@@ -1895,12 +1673,30 @@
           }
         },
         {
-          "rank": 10,
-          "title": "The Holiday",
+          "rank": 8,
+          "title": "Small Town Trouble: Texas",
           "tmdb": {
-            "id": 1581,
-            "media_type": "movie",
-            "release_date": "2006-12-05"
+            "id": 332205,
+            "media_type": "tv",
+            "release_date": "2026-11-18"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Chicago Fire",
+          "tmdb": {
+            "id": 44006,
+            "media_type": "tv",
+            "release_date": "2012-10-10"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "The Five Star Weekend",
+          "tmdb": {
+            "id": 283151,
+            "media_type": "tv",
+            "release_date": "2026-07-09"
           }
         }
       ]

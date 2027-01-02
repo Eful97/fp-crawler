@@ -1,20 +1,38 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/chile/",
-  "page_title": "TOP 10 on Streaming in Chile on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Chile on January 2, 2027",
   "region": "chile",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T21:57:31.054275+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:22:38.611362+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Chile on December 29, 2026",
+      "heading": "TOP Movies on Netflix in Chile on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Sonic the Hedgehog 2",
+          "tmdb": {
+            "id": 675353,
+            "media_type": "movie",
+            "release_date": "2022-03-30"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Repentance",
+          "tmdb": {
+            "id": 80920,
+            "media_type": "movie",
+            "release_date": "2014-02-28"
+          }
+        },
+        {
+          "rank": 3,
           "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
           "tmdb": {
             "id": 1457866,
@@ -23,16 +41,7 @@
           }
         },
         {
-          "rank": 2,
-          "title": "Give Me Some Sugah",
-          "tmdb": {
-            "id": 1559982,
-            "media_type": "movie",
-            "release_date": "2026-12-16"
-          }
-        },
-        {
-          "rank": 3,
+          "rank": 4,
           "title": "Revenge",
           "tmdb": {
             "id": 1620334,
@@ -41,34 +50,16 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Superman",
-          "tmdb": {
-            "id": 1061474,
-            "media_type": "movie",
-            "release_date": "2025-07-09"
-          }
-        },
-        {
           "rank": 5,
-          "title": "Mission: Cross 2",
+          "title": "Give Me Some Sugah",
           "tmdb": {
-            "id": 1579433,
+            "id": 1559982,
             "media_type": "movie",
-            "release_date": "2026-12-25"
+            "release_date": "2026-12-16"
           }
         },
         {
           "rank": 6,
-          "title": "Proxies",
-          "tmdb": {
-            "id": 1623160,
-            "media_type": "movie",
-            "release_date": "2026-12-11"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Top Gun: Maverick",
           "tmdb": {
             "id": 361743,
@@ -77,16 +68,16 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Ray Gunn",
+          "rank": 7,
+          "title": "Superman",
           "tmdb": {
-            "id": 940009,
+            "id": 1061474,
             "media_type": "movie",
-            "release_date": "2026-12-02"
+            "release_date": "2025-07-09"
           }
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "The Grinch",
           "tmdb": {
             "id": 360920,
@@ -95,22 +86,31 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "Bad Day",
           "tmdb": {
             "id": 1515392,
             "media_type": "movie",
             "release_date": "2026-12-11"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Surf's Up 2: WaveMania",
+          "tmdb": {
+            "id": 411840,
+            "media_type": "movie",
+            "release_date": "2017-01-26"
+          }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Chile on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in Chile on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -133,24 +133,15 @@
         },
         {
           "rank": 3,
-          "title": "Raw",
+          "title": "Rick and Morty",
           "tmdb": {
-            "id": 4656,
+            "id": 60625,
             "media_type": "tv",
-            "release_date": "1993-01-11"
+            "release_date": "2013-12-02"
           }
         },
         {
           "rank": 4,
-          "title": "Grifters",
-          "tmdb": {
-            "id": 336108,
-            "media_type": "tv",
-            "release_date": "2026-12-09"
-          }
-        },
-        {
-          "rank": 5,
           "title": "The Åre Murders",
           "tmdb": {
             "id": 224021,
@@ -159,12 +150,21 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Million Dollar Secret: Mexico",
+          "rank": 5,
+          "title": "Grifters",
           "tmdb": {
-            "id": 344510,
+            "id": 336108,
             "media_type": "tv",
-            "release_date": "2026-12-18"
+            "release_date": "2026-12-09"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Between Lands",
+          "tmdb": {
+            "id": 233592,
+            "media_type": "tv",
+            "release_date": "2023-09-10"
           }
         },
         {
@@ -178,11 +178,11 @@
         },
         {
           "rank": 8,
-          "title": "Between Lands",
+          "title": "The Rookie",
           "tmdb": {
-            "id": 233592,
+            "id": 79744,
             "media_type": "tv",
-            "release_date": "2023-09-10"
+            "release_date": "2018-10-16"
           }
         },
         {
@@ -206,211 +206,11 @@
       ]
     },
     {
-      "catalog_id": "netflix.kids-movies",
-      "heading": "TOP Kids Movies on Netflix in Chile on December 29, 2026",
-      "category": "kids movies",
-      "platform": "Netflix",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "Ray Gunn",
-          "tmdb": {
-            "id": 940009,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "The Grinch",
-          "tmdb": {
-            "id": 360920,
-            "media_type": "movie",
-            "release_date": "2018-11-08"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Despicable Me 4",
-          "tmdb": {
-            "id": 519182,
-            "media_type": "movie",
-            "release_date": "2024-06-20"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "How the Grinch Stole Christmas",
-          "tmdb": {
-            "id": 8871,
-            "media_type": "movie",
-            "release_date": "2000-11-17"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Steps",
-          "tmdb": {
-            "id": 1595124,
-            "media_type": "movie",
-            "release_date": "2026-11-20"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Shrek",
-          "tmdb": {
-            "id": 808,
-            "media_type": "movie",
-            "release_date": "2001-05-18"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Dolphins: My Close Encounters",
-          "tmdb": {
-            "id": 1766439,
-            "media_type": "movie",
-            "release_date": "2026-09-28"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Shrek 2",
-          "tmdb": {
-            "id": 809,
-            "media_type": "movie",
-            "release_date": "2004-05-19"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "March of the Jaguars",
-          "tmdb": {
-            "id": 1487852,
-            "media_type": "movie",
-            "release_date": "2026-10-16"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Sing 2",
-          "tmdb": {
-            "id": 438695,
-            "media_type": "movie",
-            "release_date": "2021-12-01"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "netflix.kids-tv-shows",
-      "heading": "TOP Kids TV Shows on Netflix in Chile on December 29, 2026",
-      "category": "kids tv shows",
-      "platform": "Netflix",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "The Patrick Star Show",
-          "tmdb": {
-            "id": 126824,
-            "media_type": "tv",
-            "release_date": "2021-07-09"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Salish's 12 Games of Christmas",
-          "tmdb": {
-            "id": 341600,
-            "media_type": "tv",
-            "release_date": "2026-11-28"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Danny Go!",
-          "tmdb": {
-            "id": 258124,
-            "media_type": "tv",
-            "release_date": "2019-08-21"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Peppa Pig",
-          "tmdb": {
-            "id": 12225,
-            "media_type": "tv",
-            "release_date": "2004-05-31"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Sheriff Labrador",
-          "tmdb": {
-            "id": 219799,
-            "media_type": "tv",
-            "release_date": "2022-10-20"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Amazing World of Gumball",
-          "tmdb": {
-            "id": 37606,
-            "media_type": "tv",
-            "release_date": "2011-05-03"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Salish & Jordan Matter",
-          "tmdb": {
-            "id": 318906,
-            "media_type": "tv",
-            "release_date": "2026-04-11"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Doozie's Doghouse",
-          "tmdb": {
-            "id": 336478,
-            "media_type": "tv",
-            "release_date": "2026-11-09"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Masha and the Bear",
-          "tmdb": {
-            "id": 46080,
-            "media_type": "tv",
-            "release_date": "2009-01-07"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Plim Plim, A Hero's heart",
-          "tmdb": {
-            "id": 59172,
-            "media_type": "tv",
-            "release_date": "2011-09-21"
-          }
-        }
-      ]
-    },
-    {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in Chile on December 29, 2026",
+      "heading": "TOP Movies on HBO Max in Chile on January 2, 2027",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -424,24 +224,6 @@
         },
         {
           "rank": 2,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Resident Evil",
-          "tmdb": {
-            "id": 1423191,
-            "media_type": "movie",
-            "release_date": "2026-09-16"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
@@ -450,16 +232,21 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Practical Magic 2",
+          "rank": 3,
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
+        },
+        {
+          "rank": 4,
+          "title": "Resident Evil",
           "tmdb": {
-            "id": 1302904,
+            "id": 1423191,
             "media_type": "movie",
-            "release_date": "2026-09-09"
+            "release_date": "2026-09-16"
           }
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
             "id": 672,
@@ -468,7 +255,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
             "id": 673,
@@ -477,40 +264,45 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 10,
+          "rank": 7,
           "title": "Harry Potter and the Goblet of Fire",
           "tmdb": {
             "id": 674,
             "media_type": "movie",
             "release_date": "2005-11-16"
           }
+        },
+        {
+          "rank": 8,
+          "title": "New Year&#39;s Eve",
+          "tmdb": null
+        },
+        {
+          "rank": 9,
+          "title": "Harry Potter and the Order of the Phoenix",
+          "tmdb": {
+            "id": 675,
+            "media_type": "movie",
+            "release_date": "2007-07-08"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Harry Potter and the Half-Blood Prince",
+          "tmdb": {
+            "id": 767,
+            "media_type": "movie",
+            "release_date": "2009-07-15"
+          }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in Chile on December 29, 2026",
+      "heading": "TOP TV Shows on HBO Max in Chile on January 2, 2027",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -542,42 +334,6 @@
         },
         {
           "rank": 4,
-          "title": "MasterChef Chile",
-          "tmdb": {
-            "id": 236720,
-            "media_type": "tv",
-            "release_date": "2014-10-26"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "The Gilded Age",
-          "tmdb": {
-            "id": 81723,
-            "media_type": "tv",
-            "release_date": "2022-01-24"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Georgie & Mandy's First Marriage",
-          "tmdb": {
-            "id": 243875,
-            "media_type": "tv",
-            "release_date": "2024-10-17"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Dragon Ball Super: Beerus",
-          "tmdb": {
-            "id": 312359,
-            "media_type": "tv",
-            "release_date": "2026-10-11"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Leyla",
           "tmdb": {
             "id": 259812,
@@ -586,7 +342,7 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 5,
           "title": "Wild Heart",
           "tmdb": {
             "id": 231503,
@@ -595,22 +351,58 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Harry Potter: Wizards of Baking",
+          "rank": 6,
+          "title": "Making Magic",
           "tmdb": {
-            "id": 254514,
+            "id": 346891,
             "media_type": "tv",
-            "release_date": "2024-11-14"
+            "release_date": "2026-12-28"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "MasterChef Chile",
+          "tmdb": {
+            "id": 236720,
+            "media_type": "tv",
+            "release_date": "2014-10-26"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Georgie & Mandy's First Marriage",
+          "tmdb": {
+            "id": 243875,
+            "media_type": "tv",
+            "release_date": "2024-10-17"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Gilded Age",
+          "tmdb": {
+            "id": 81723,
+            "media_type": "tv",
+            "release_date": "2022-01-24"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Line of Fire",
+          "tmdb": {
+            "id": 321958,
+            "media_type": "tv",
+            "release_date": "2026-09-21"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in Chile on December 29, 2026",
+      "heading": "TOP Movies on Disney+ in Chile on January 2, 2027",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -633,15 +425,6 @@
         },
         {
           "rank": 3,
-          "title": "Avengers: Endgame",
-          "tmdb": {
-            "id": 299534,
-            "media_type": "movie",
-            "release_date": "2019-04-24"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Avengers: Infinity War",
           "tmdb": {
             "id": 299536,
@@ -650,43 +433,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "The Dog Stars",
-          "tmdb": {
-            "id": 1384216,
-            "media_type": "movie",
-            "release_date": "2026-08-26"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Avengers",
-          "tmdb": {
-            "id": 24428,
-            "media_type": "movie",
-            "release_date": "2012-04-25"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Deadpool & Wolverine",
-          "tmdb": {
-            "id": 533535,
-            "media_type": "movie",
-            "release_date": "2024-07-24"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "The Fantastic 4: First Steps",
-          "tmdb": {
-            "id": 617126,
-            "media_type": "movie",
-            "release_date": "2025-07-23"
-          }
-        },
-        {
-          "rank": 9,
+          "rank": 4,
           "title": "Avengers: Endgame",
           "tmdb": {
             "id": 299534,
@@ -695,22 +442,67 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Moana",
+          "rank": 5,
+          "title": "Top Gun: Maverick",
           "tmdb": {
-            "id": 1108427,
+            "id": 361743,
             "media_type": "movie",
-            "release_date": "2026-07-08"
+            "release_date": "2022-05-21"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Avengers: Endgame",
+          "tmdb": {
+            "id": 299534,
+            "media_type": "movie",
+            "release_date": "2019-04-24"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Avengers",
+          "tmdb": {
+            "id": 24428,
+            "media_type": "movie",
+            "release_date": "2012-04-25"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Deadpool & Wolverine",
+          "tmdb": {
+            "id": 533535,
+            "media_type": "movie",
+            "release_date": "2024-07-24"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Avengers: Age of Ultron",
+          "tmdb": {
+            "id": 99861,
+            "media_type": "movie",
+            "release_date": "2015-04-22"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Iron Man",
+          "tmdb": {
+            "id": 1726,
+            "media_type": "movie",
+            "release_date": "2008-04-30"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in Chile on December 29, 2026",
+      "heading": "TOP TV Shows on Disney+ in Chile on January 2, 2027",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -724,6 +516,15 @@
         },
         {
           "rank": 2,
+          "title": "We'll Be Fine",
+          "tmdb": {
+            "id": 314172,
+            "media_type": "tv",
+            "release_date": "2026-03-25"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Sin senos sí hay paraíso",
           "tmdb": {
             "id": 67335,
@@ -732,7 +533,25 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
+          "title": "Bluey",
+          "tmdb": {
+            "id": 82728,
+            "media_type": "tv",
+            "release_date": "2018-10-01"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Bluey Compilations",
+          "tmdb": {
+            "id": 328337,
+            "media_type": "tv",
+            "release_date": "2026-07-02"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Loki",
           "tmdb": {
             "id": 84958,
@@ -741,25 +560,7 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Tokyo Revengers",
-          "tmdb": {
-            "id": 105009,
-            "media_type": "tv",
-            "release_date": "2021-04-11"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "VisionQuest",
-          "tmdb": {
-            "id": 213375,
-            "media_type": "tv",
-            "release_date": "2026-10-13"
-          }
-        },
-        {
-          "rank": 6,
+          "rank": 7,
           "title": "The Remarried Empress",
           "tmdb": {
             "id": 279246,
@@ -768,16 +569,16 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Percy Jackson and the Olympians",
+          "rank": 8,
+          "title": "VisionQuest",
           "tmdb": {
-            "id": 103540,
+            "id": 213375,
             "media_type": "tv",
-            "release_date": "2023-12-19"
+            "release_date": "2026-10-13"
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "The Simpsons",
           "tmdb": {
             "id": 456,
@@ -786,31 +587,22 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Love Overboard",
-          "tmdb": {
-            "id": 296052,
-            "media_type": "tv",
-            "release_date": "2026-03-26"
-          }
-        },
-        {
           "rank": 10,
-          "title": "The Real Housewives of Atlanta",
+          "title": "Dragon Ball Super: Beerus",
           "tmdb": {
-            "id": 17380,
+            "id": 312359,
             "media_type": "tv",
-            "release_date": "2008-10-07"
+            "release_date": "2026-10-11"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in Chile on December 29, 2026",
+      "heading": "TOP Movies on Amazon Prime in Chile on January 2, 2027",
       "category": "movies",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -824,6 +616,15 @@
         },
         {
           "rank": 2,
+          "title": "Weekend in Taipei",
+          "tmdb": {
+            "id": 1167271,
+            "media_type": "movie",
+            "release_date": "2024-09-19"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Runner",
           "tmdb": {
             "id": 1377237,
@@ -832,7 +633,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "57 Seconds",
           "tmdb": {
             "id": 937249,
@@ -841,7 +642,16 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
+          "title": "Materialists",
+          "tmdb": {
+            "id": 1136867,
+            "media_type": "movie",
+            "release_date": "2025-06-12"
+          }
+        },
+        {
+          "rank": 6,
           "title": "The Invite",
           "tmdb": {
             "id": 950028,
@@ -850,7 +660,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 7,
           "title": "The Man with the Bag",
           "tmdb": {
             "id": 1137888,
@@ -859,40 +669,18 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Sacrifice",
-          "tmdb": {
-            "id": 1284186,
-            "media_type": "movie",
-            "release_date": "2026-08-12"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Spa Weekend",
-          "tmdb": {
-            "id": 1341138,
-            "media_type": "movie",
-            "release_date": "2026-08-20"
-          }
-        },
-        {
           "rank": 8,
-          "title": "The Magic Faraway Tree",
+          "title": "Project Hail Mary",
           "tmdb": {
-            "id": 1140521,
+            "id": 687163,
             "media_type": "movie",
-            "release_date": "2026-03-26"
+            "release_date": "2026-03-15"
           }
         },
         {
           "rank": 9,
-          "title": "Bight",
-          "tmdb": {
-            "id": 1351772,
-            "media_type": "movie",
-            "release_date": "2026-01-28"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 10,
@@ -907,10 +695,10 @@
     },
     {
       "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in Chile on December 29, 2026",
+      "heading": "TOP TV Shows on Amazon Prime in Chile on January 2, 2027",
       "category": "tv shows",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -924,20 +712,20 @@
         },
         {
           "rank": 2,
-          "title": "Maxton Hall - The World Between Us",
-          "tmdb": {
-            "id": 250670,
-            "media_type": "tv",
-            "release_date": "2024-05-09"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Yo soy Betty, la fea",
           "tmdb": {
             "id": 16286,
             "media_type": "tv",
             "release_date": "1999-10-25"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Beast Games",
+          "tmdb": {
+            "id": 249522,
+            "media_type": "tv",
+            "release_date": "2024-12-19"
           }
         },
         {
@@ -951,29 +739,29 @@
         },
         {
           "rank": 5,
-          "title": "Beast Games",
+          "title": "Maxton Hall - The World Between Us",
           "tmdb": {
-            "id": 249522,
+            "id": 250670,
             "media_type": "tv",
-            "release_date": "2024-12-19"
+            "release_date": "2024-05-09"
           }
         },
         {
           "rank": 6,
-          "title": "Generación 98'",
-          "tmdb": {
-            "id": 227938,
-            "media_type": "tv",
-            "release_date": "2023-06-05"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Avenida Brasil",
           "tmdb": {
             "id": 45815,
             "media_type": "tv",
             "release_date": "2012-03-26"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Generación 98'",
+          "tmdb": {
+            "id": 227938,
+            "media_type": "tv",
+            "release_date": "2023-06-05"
           }
         },
         {
@@ -987,30 +775,30 @@
         },
         {
           "rank": 9,
-          "title": "Tranquilo Papá",
-          "tmdb": {
-            "id": 290465,
-            "media_type": "tv",
-            "release_date": "2017-04-10"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Pobre Gallo",
           "tmdb": {
             "id": 107215,
             "media_type": "tv",
             "release_date": "2016-01-06"
           }
+        },
+        {
+          "rank": 10,
+          "title": "The Five Star Weekend",
+          "tmdb": {
+            "id": 283151,
+            "media_type": "tv",
+            "release_date": "2026-07-09"
+          }
         }
       ]
     },
     {
       "catalog_id": "paramount.movies",
-      "heading": "TOP Movies on Paramount+ in Chile on December 29, 2026",
+      "heading": "TOP Movies on Paramount+ in Chile on January 2, 2027",
       "category": "movies",
       "platform": "Paramount+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1033,11 +821,11 @@
         },
         {
           "rank": 3,
-          "title": "Off the Grid",
+          "title": "Drive Through Fire",
           "tmdb": {
-            "id": 1371151,
+            "id": 1378742,
             "media_type": "movie",
-            "release_date": "2025-06-27"
+            "release_date": "2026-09-11"
           }
         },
         {
@@ -1051,11 +839,11 @@
         },
         {
           "rank": 5,
-          "title": "The Courier",
+          "title": "Scary Movie",
           "tmdb": {
-            "id": 522241,
+            "id": 1273221,
             "media_type": "movie",
-            "release_date": "2020-01-24"
+            "release_date": "2026-06-03"
           }
         },
         {
@@ -1069,48 +857,48 @@
         },
         {
           "rank": 7,
-          "title": "Drive Through Fire",
+          "title": "Off the Grid",
           "tmdb": {
-            "id": 1378742,
+            "id": 1371151,
             "media_type": "movie",
-            "release_date": "2026-09-11"
+            "release_date": "2025-06-27"
           }
         },
         {
           "rank": 8,
+          "title": "The Courier",
+          "tmdb": {
+            "id": 522241,
+            "media_type": "movie",
+            "release_date": "2020-01-24"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Tuner",
+          "tmdb": {
+            "id": 1340206,
+            "media_type": "movie",
+            "release_date": "2026-05-21"
+          }
+        },
+        {
+          "rank": 10,
           "title": "The 12 Dates of Christmas",
           "tmdb": {
             "id": 1600653,
             "media_type": "movie",
             "release_date": "2026-12-31"
           }
-        },
-        {
-          "rank": 9,
-          "title": "Scary Movie",
-          "tmdb": {
-            "id": 1273221,
-            "media_type": "movie",
-            "release_date": "2026-06-03"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Exit 8",
-          "tmdb": {
-            "id": 1408208,
-            "media_type": "movie",
-            "release_date": "2025-08-03"
-          }
         }
       ]
     },
     {
       "catalog_id": "paramount.series",
-      "heading": "TOP TV Shows on Paramount+ in Chile on December 29, 2026",
+      "heading": "TOP TV Shows on Paramount+ in Chile on January 2, 2027",
       "category": "tv shows",
       "platform": "Paramount+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1124,15 +912,6 @@
         },
         {
           "rank": 2,
-          "title": "South Park",
-          "tmdb": {
-            "id": 2190,
-            "media_type": "tv",
-            "release_date": "1997-08-13"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Frisco King",
           "tmdb": {
             "id": 296244,
@@ -1141,52 +920,7 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Dexter",
-          "tmdb": {
-            "id": 1405,
-            "media_type": "tv",
-            "release_date": "2006-10-01"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Yellowstone",
-          "tmdb": {
-            "id": 73586,
-            "media_type": "tv",
-            "release_date": "2018-06-20"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "MobLand",
-          "tmdb": {
-            "id": 247718,
-            "media_type": "tv",
-            "release_date": "2025-03-30"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Sheriff Country",
-          "tmdb": {
-            "id": 253391,
-            "media_type": "tv",
-            "release_date": "2025-10-17"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Marshals",
-          "tmdb": {
-            "id": 290856,
-            "media_type": "tv",
-            "release_date": "2026-03-01"
-          }
-        },
-        {
-          "rank": 9,
+          "rank": 3,
           "title": "Dexter: Resurrection",
           "tmdb": {
             "id": 259909,
@@ -1195,22 +929,76 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 4,
+          "title": "South Park",
+          "tmdb": {
+            "id": 2190,
+            "media_type": "tv",
+            "release_date": "1997-08-13"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "MobLand",
+          "tmdb": {
+            "id": 247718,
+            "media_type": "tv",
+            "release_date": "2025-03-30"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Yellowstone",
+          "tmdb": {
+            "id": 73586,
+            "media_type": "tv",
+            "release_date": "2018-06-20"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Dexter",
+          "tmdb": {
+            "id": 1405,
+            "media_type": "tv",
+            "release_date": "2006-10-01"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Lioness",
           "tmdb": {
             "id": 113962,
             "media_type": "tv",
             "release_date": "2023-07-23"
           }
+        },
+        {
+          "rank": 9,
+          "title": "Marshals",
+          "tmdb": {
+            "id": 290856,
+            "media_type": "tv",
+            "release_date": "2026-03-01"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Sheriff Country",
+          "tmdb": {
+            "id": 253391,
+            "media_type": "tv",
+            "release_date": "2025-10-17"
+          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Chile on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Chile on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1251,15 +1039,6 @@
         },
         {
           "rank": 5,
-          "title": "Matchbox the Movie",
-          "tmdb": {
-            "id": 1148365,
-            "media_type": "movie",
-            "release_date": "2026-10-05"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Tenzing",
           "tmdb": {
             "id": 1288069,
@@ -1268,7 +1047,25 @@
           }
         },
         {
+          "rank": 6,
+          "title": "Wolfs",
+          "tmdb": {
+            "id": 877817,
+            "media_type": "movie",
+            "release_date": "2024-09-20"
+          }
+        },
+        {
           "rank": 7,
+          "title": "Matchbox the Movie",
+          "tmdb": {
+            "id": 1148365,
+            "media_type": "movie",
+            "release_date": "2026-10-05"
+          }
+        },
+        {
+          "rank": 8,
           "title": "The Family Plan 2",
           "tmdb": {
             "id": 1363123,
@@ -1277,7 +1074,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "Snoopy Presents: 12 Days of Snoopy",
           "tmdb": {
             "id": 1780407,
@@ -1286,49 +1083,40 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Minority Report",
-          "tmdb": {
-            "id": 180,
-            "media_type": "movie",
-            "release_date": "2002-06-20"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Wolfs",
+          "title": "Snoopy Presents: For Auld Lang Syne",
           "tmdb": {
-            "id": 877817,
+            "id": 881211,
             "media_type": "movie",
-            "release_date": "2024-09-20"
+            "release_date": "2021-12-09"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Chile on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Chile on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Nocturne",
-          "tmdb": {
-            "id": 292741,
-            "media_type": "tv",
-            "release_date": "2026-10-29"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Stick",
           "tmdb": {
             "id": 248830,
             "media_type": "tv",
             "release_date": "2025-06-03"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Nocturne",
+          "tmdb": {
+            "id": 292741,
+            "media_type": "tv",
+            "release_date": "2026-10-29"
           }
         },
         {
@@ -1342,20 +1130,20 @@
         },
         {
           "rank": 4,
+          "title": "Bad Monkey",
+          "tmdb": {
+            "id": 130853,
+            "media_type": "tv",
+            "release_date": "2024-08-13"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Ted Lasso",
           "tmdb": {
             "id": 97546,
             "media_type": "tv",
             "release_date": "2020-08-14"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Timberlake",
-          "tmdb": {
-            "id": 343253,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
           }
         },
         {
@@ -1369,20 +1157,20 @@
         },
         {
           "rank": 7,
+          "title": "Timberlake",
+          "tmdb": {
+            "id": 343253,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Slow Horses",
           "tmdb": {
             "id": 95480,
             "media_type": "tv",
             "release_date": "2022-04-01"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Bad Monkey",
-          "tmdb": {
-            "id": 130853,
-            "media_type": "tv",
-            "release_date": "2024-08-13"
           }
         },
         {
@@ -1407,10 +1195,10 @@
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Chile on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Chile on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1424,15 +1212,6 @@
         },
         {
           "rank": 2,
-          "title": "Heart of the Beast",
-          "tmdb": {
-            "id": 1263337,
-            "media_type": "movie",
-            "release_date": "2026-09-23"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Obsession",
           "tmdb": {
             "id": 1339713,
@@ -1441,12 +1220,21 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Coyote vs. Acme",
+          "rank": 3,
+          "title": "Heart of the Beast",
           "tmdb": {
-            "id": 1204680,
+            "id": 1263337,
             "media_type": "movie",
-            "release_date": "2026-08-20"
+            "release_date": "2026-09-23"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Ebenezer",
+          "tmdb": {
+            "id": 1567605,
+            "media_type": "movie",
+            "release_date": "2026-11-11"
           }
         },
         {
@@ -1460,11 +1248,11 @@
         },
         {
           "rank": 6,
-          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+          "title": "Digger",
           "tmdb": {
-            "id": 695721,
+            "id": 1248832,
             "media_type": "movie",
-            "release_date": "2023-11-15"
+            "release_date": "2026-09-28"
           }
         },
         {
@@ -1478,29 +1266,29 @@
         },
         {
           "rank": 8,
-          "title": "Fall 2: Deadpoint",
+          "title": "Coyote vs. Acme",
           "tmdb": {
-            "id": 1101412,
+            "id": 1204680,
             "media_type": "movie",
-            "release_date": "2026-09-01"
+            "release_date": "2026-08-20"
           }
         },
         {
           "rank": 9,
-          "title": "Three Steps Above Heaven",
+          "title": "Dune: Part Three",
           "tmdb": {
-            "id": 61979,
+            "id": 1170608,
             "media_type": "movie",
-            "release_date": "2010-12-03"
+            "release_date": "2026-12-15"
           }
         },
         {
           "rank": 10,
-          "title": "The Hunger Games",
+          "title": "Hope",
           "tmdb": {
-            "id": 70160,
+            "id": 1058424,
             "media_type": "movie",
-            "release_date": "2012-03-12"
+            "release_date": "2026-07-15"
           }
         }
       ]

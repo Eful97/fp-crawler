@@ -1,16 +1,16 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/antigua-and-barbuda/",
-  "page_title": "TOP 10 on Streaming in Antigua and Barbuda on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Antigua and Barbuda on January 2, 2027",
   "region": "antigua-and-barbuda",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T21:55:26.483606+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:21:57.896265+00:00",
   "charts": [
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in Antigua and Barbuda on December 29, 2026",
+      "heading": "TOP Movies on Disney+ in Antigua and Barbuda on January 2, 2027",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -33,15 +33,6 @@
         },
         {
           "rank": 3,
-          "title": "The Avengers",
-          "tmdb": {
-            "id": 24428,
-            "media_type": "movie",
-            "release_date": "2012-04-25"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Avengers: Endgame",
           "tmdb": {
             "id": 299534,
@@ -50,25 +41,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Deadpool & Wolverine",
-          "tmdb": {
-            "id": 533535,
-            "media_type": "movie",
-            "release_date": "2024-07-24"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Fantastic 4: First Steps",
-          "tmdb": {
-            "id": 617126,
-            "media_type": "movie",
-            "release_date": "2025-07-23"
-          }
-        },
-        {
-          "rank": 7,
+          "rank": 4,
           "title": "Ratatouille",
           "tmdb": {
             "id": 2062,
@@ -77,16 +50,25 @@
           }
         },
         {
-          "rank": 8,
-          "title": "The Dog Stars",
+          "rank": 5,
+          "title": "The Avengers",
           "tmdb": {
-            "id": 1384216,
+            "id": 24428,
             "media_type": "movie",
-            "release_date": "2026-08-26"
+            "release_date": "2012-04-25"
           }
         },
         {
-          "rank": 9,
+          "rank": 6,
+          "title": "Deadpool & Wolverine",
+          "tmdb": {
+            "id": 533535,
+            "media_type": "movie",
+            "release_date": "2024-07-24"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Avengers: Age of Ultron",
           "tmdb": {
             "id": 99861,
@@ -95,22 +77,40 @@
           }
         },
         {
-          "rank": 10,
-          "title": "The Grinch",
+          "rank": 8,
+          "title": "Iron Man",
           "tmdb": {
-            "id": 360920,
+            "id": 1726,
             "media_type": "movie",
-            "release_date": "2018-11-08"
+            "release_date": "2008-04-30"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Fantastic 4: First Steps",
+          "tmdb": {
+            "id": 617126,
+            "media_type": "movie",
+            "release_date": "2025-07-23"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Captain America: Civil War",
+          "tmdb": {
+            "id": 271110,
+            "media_type": "movie",
+            "release_date": "2016-04-27"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in Antigua and Barbuda on December 29, 2026",
+      "heading": "TOP TV Shows on Disney+ in Antigua and Barbuda on January 2, 2027",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -133,33 +133,6 @@
         },
         {
           "rank": 3,
-          "title": "The Remarried Empress",
-          "tmdb": {
-            "id": 279246,
-            "media_type": "tv",
-            "release_date": "2026-11-03"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "VisionQuest",
-          "tmdb": {
-            "id": 213375,
-            "media_type": "tv",
-            "release_date": "2026-10-13"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Percy Jackson and the Olympians",
-          "tmdb": {
-            "id": 103540,
-            "media_type": "tv",
-            "release_date": "2023-12-19"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Bluey",
           "tmdb": {
             "id": 82728,
@@ -168,25 +141,34 @@
           }
         },
         {
+          "rank": 4,
+          "title": "The Remarried Empress",
+          "tmdb": {
+            "id": 279246,
+            "media_type": "tv",
+            "release_date": "2026-11-03"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Bluey Compilations",
+          "tmdb": {
+            "id": 328337,
+            "media_type": "tv",
+            "release_date": "2026-07-02"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "VisionQuest",
+          "tmdb": {
+            "id": 213375,
+            "media_type": "tv",
+            "release_date": "2026-10-13"
+          }
+        },
+        {
           "rank": 7,
-          "title": "Tokyo Revengers",
-          "tmdb": {
-            "id": 105009,
-            "media_type": "tv",
-            "release_date": "2021-04-11"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Malcolm in the Middle",
-          "tmdb": {
-            "id": 2004,
-            "media_type": "tv",
-            "release_date": "2000-01-09"
-          }
-        },
-        {
-          "rank": 9,
           "title": "The Simpsons",
           "tmdb": {
             "id": 456,
@@ -195,80 +177,53 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Bluey Compilations",
+          "rank": 8,
+          "title": "Percy Jackson and the Olympians",
           "tmdb": {
-            "id": 328337,
+            "id": 103540,
             "media_type": "tv",
-            "release_date": "2026-07-02"
+            "release_date": "2023-12-19"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Malcolm in the Middle",
+          "tmdb": {
+            "id": 2004,
+            "media_type": "tv",
+            "release_date": "2000-01-09"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Miraculous: Tales of Ladybug & Cat Noir",
+          "tmdb": {
+            "id": 65334,
+            "media_type": "tv",
+            "release_date": "2015-10-19"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Antigua and Barbuda on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Antigua and Barbuda on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Gorge",
+          "title": "Catch Me If You Can",
           "tmdb": {
-            "id": 950396,
+            "id": 640,
             "media_type": "movie",
-            "release_date": "2025-02-13"
+            "release_date": "2002-12-16"
           }
         },
         {
           "rank": 2,
-          "title": "Way of the Warrior Kid",
-          "tmdb": {
-            "id": 1280115,
-            "media_type": "movie",
-            "release_date": "2026-11-24"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Wolfs",
-          "tmdb": {
-            "id": 877817,
-            "media_type": "movie",
-            "release_date": "2024-09-20"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Luck",
-          "tmdb": {
-            "id": 585511,
-            "media_type": "movie",
-            "release_date": "2022-08-05"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Men in Black",
-          "tmdb": {
-            "id": 607,
-            "media_type": "movie",
-            "release_date": "1997-07-02"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Snoopy Presents: A Summer Musical",
-          "tmdb": {
-            "id": 1484453,
-            "media_type": "movie",
-            "release_date": "2025-08-14"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Greyhound",
           "tmdb": {
             "id": 516486,
@@ -277,16 +232,34 @@
           }
         },
         {
-          "rank": 8,
-          "title": "A Charlie Brown Christmas",
+          "rank": 3,
+          "title": "'Twas the Fight Before Christmas",
           "tmdb": {
-            "id": 13187,
+            "id": 888652,
             "media_type": "movie",
-            "release_date": "1965-12-09"
+            "release_date": "2021-11-24"
           }
         },
         {
-          "rank": 9,
+          "rank": 4,
+          "title": "Men in Black",
+          "tmdb": {
+            "id": 607,
+            "media_type": "movie",
+            "release_date": "1997-07-02"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Way of the Warrior Kid",
+          "tmdb": {
+            "id": 1280115,
+            "media_type": "movie",
+            "release_date": "2026-11-24"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Sunshine",
           "tmdb": {
             "id": 1272,
@@ -295,40 +268,67 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 7,
+          "title": "Wolfwalkers",
+          "tmdb": {
+            "id": 441130,
+            "media_type": "movie",
+            "release_date": "2020-10-26"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Snoopy Presents: 12 Days of Snoopy",
           "tmdb": {
             "id": 1780407,
             "media_type": "movie",
             "release_date": "2026-11-12"
           }
+        },
+        {
+          "rank": 9,
+          "title": "Peanuts in Space: Secrets of Apollo 10",
+          "tmdb": {
+            "id": 606057,
+            "media_type": "movie",
+            "release_date": "2019-05-18"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Killers of the Flower Moon",
+          "tmdb": {
+            "id": 466420,
+            "media_type": "movie",
+            "release_date": "2023-10-18"
+          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Antigua and Barbuda on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Antigua and Barbuda on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Nocturne",
-          "tmdb": {
-            "id": 292741,
-            "media_type": "tv",
-            "release_date": "2026-10-29"
-          }
-        },
-        {
-          "rank": 2,
           "title": "12 12 12",
           "tmdb": {
             "id": 254630,
             "media_type": "tv",
             "release_date": "2026-11-12"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Nocturne",
+          "tmdb": {
+            "id": 292741,
+            "media_type": "tv",
+            "release_date": "2026-10-29"
           }
         },
         {
@@ -342,29 +342,29 @@
         },
         {
           "rank": 4,
-          "title": "Silo",
-          "tmdb": {
-            "id": 125988,
-            "media_type": "tv",
-            "release_date": "2023-05-04"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Slow Horses",
-          "tmdb": {
-            "id": 95480,
-            "media_type": "tv",
-            "release_date": "2022-04-01"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Stick",
           "tmdb": {
             "id": 248830,
             "media_type": "tv",
             "release_date": "2025-06-03"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Hijack",
+          "tmdb": {
+            "id": 198102,
+            "media_type": "tv",
+            "release_date": "2023-06-28"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Swagger",
+          "tmdb": {
+            "id": 94245,
+            "media_type": "tv",
+            "release_date": "2021-10-29"
           }
         },
         {
@@ -378,29 +378,29 @@
         },
         {
           "rank": 8,
-          "title": "Widow's Bay",
+          "title": "Pluribus",
           "tmdb": {
-            "id": 270476,
+            "id": 225171,
             "media_type": "tv",
-            "release_date": "2026-04-28"
+            "release_date": "2025-11-06"
           }
         },
         {
           "rank": 9,
-          "title": "Helpsters Help You",
+          "title": "Slow Horses",
           "tmdb": {
-            "id": 102817,
+            "id": 95480,
             "media_type": "tv",
-            "release_date": "2020-04-23"
+            "release_date": "2022-04-01"
           }
         },
         {
           "rank": 10,
-          "title": "Servant",
+          "title": "The Morning Show",
           "tmdb": {
-            "id": 88055,
+            "id": 90282,
             "media_type": "tv",
-            "release_date": "2019-11-28"
+            "release_date": "2019-11-01"
           }
         }
       ]

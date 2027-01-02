@@ -1,20 +1,29 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/vietnam/",
-  "page_title": "TOP 10 on Streaming in Vietnam on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Vietnam on January 2, 2027",
   "region": "vietnam",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:07:17.901200+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:25:42.706235+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Vietnam on December 29, 2026",
+      "heading": "TOP Movies on Netflix in Vietnam on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "One Last Shot",
+          "tmdb": {
+            "id": 1607127,
+            "media_type": "movie",
+            "release_date": "2026-09-22"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Mission: Cross 2",
           "tmdb": {
             "id": 1579433,
@@ -23,30 +32,21 @@
           }
         },
         {
-          "rank": 2,
-          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "rank": 3,
+          "title": "Mission: Cross",
           "tmdb": {
-            "id": 1457866,
+            "id": 1002088,
             "media_type": "movie",
-            "release_date": "2026-11-24"
+            "release_date": "2024-08-08"
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
             "media_type": "movie",
             "release_date": "2026-07-29"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Proxies",
-          "tmdb": {
-            "id": 1623160,
-            "media_type": "movie",
-            "release_date": "2026-12-11"
           }
         },
         {
@@ -60,61 +60,70 @@
         },
         {
           "rank": 6,
-          "title": "Mission: Cross",
+          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
           "tmdb": {
-            "id": 1002088,
+            "id": 1457866,
             "media_type": "movie",
-            "release_date": "2024-08-08"
+            "release_date": "2026-11-24"
           }
         },
         {
           "rank": 7,
-          "title": "Insidious: Out of the Further",
+          "title": "The Rope Curse 4: Kuntilanak",
           "tmdb": {
-            "id": 1291595,
+            "id": 1433568,
             "media_type": "movie",
-            "release_date": "2026-08-19"
+            "release_date": "2026-08-27"
           }
         },
         {
           "rank": 8,
-          "title": "The Replacement Killers",
+          "title": "Proxies",
           "tmdb": {
-            "id": 11702,
+            "id": 1623160,
             "media_type": "movie",
-            "release_date": "1998-02-06"
+            "release_date": "2026-12-11"
           }
         },
         {
           "rank": 9,
-          "title": "Ray Gunn",
+          "title": "Bunny!!",
           "tmdb": {
-            "id": 940009,
+            "id": 861756,
             "media_type": "movie",
-            "release_date": "2026-12-02"
+            "release_date": "2021-08-15"
           }
         },
         {
           "rank": 10,
-          "title": "Charlie and the Chocolate Factory",
+          "title": "Jumanji: Welcome to the Jungle",
           "tmdb": {
-            "id": 118,
+            "id": 353486,
             "media_type": "movie",
-            "release_date": "2005-07-13"
+            "release_date": "2017-12-20"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Vietnam on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in Vietnam on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Purple Dahlia",
+          "tmdb": {
+            "id": 297430,
+            "media_type": "tv",
+            "release_date": "2026-12-24"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Emily in Paris",
           "tmdb": {
             "id": 82596,
@@ -123,7 +132,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "Tantara",
           "tmdb": {
             "id": 256726,
@@ -132,21 +141,12 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "Gift",
           "tmdb": {
-            "id": 314647,
+            "id": 302987,
             "media_type": "tv",
-            "release_date": "2026-04-12"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Purple Dahlia",
-          "tmdb": {
-            "id": 297430,
-            "media_type": "tv",
-            "release_date": "2026-12-24"
+            "release_date": "2026-12-05"
           }
         },
         {
@@ -169,20 +169,20 @@
         },
         {
           "rank": 7,
-          "title": "Doctor X: Mafia in White",
+          "title": "Rick and Morty",
           "tmdb": {
-            "id": 293610,
+            "id": 60625,
             "media_type": "tv",
-            "release_date": "2026-10-09"
+            "release_date": "2013-12-02"
           }
         },
         {
           "rank": 8,
-          "title": "Lioness",
+          "title": "Love Your Enemy",
           "tmdb": {
-            "id": 113962,
+            "id": 244463,
             "media_type": "tv",
-            "release_date": "2023-07-23"
+            "release_date": "2024-11-23"
           }
         },
         {
@@ -196,9 +196,9 @@
         },
         {
           "rank": 10,
-          "title": "Firefly Wedding",
+          "title": "Doctor X: Mafia in White",
           "tmdb": {
-            "id": 320909,
+            "id": 293610,
             "media_type": "tv",
             "release_date": "2026-10-09"
           }
@@ -207,10 +207,10 @@
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Vietnam on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Vietnam on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -233,29 +233,29 @@
         },
         {
           "rank": 3,
-          "title": "A Charlie Brown Christmas",
+          "title": "Snoopy Presents: 12 Days of Snoopy",
           "tmdb": {
-            "id": 13187,
+            "id": 1780407,
             "media_type": "movie",
-            "release_date": "1965-12-09"
+            "release_date": "2026-11-12"
           }
         },
         {
           "rank": 4,
-          "title": "Mayday",
-          "tmdb": {
-            "id": 1137844,
-            "media_type": "movie",
-            "release_date": "2026-09-03"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Matchbox the Movie",
           "tmdb": {
             "id": 1148365,
             "media_type": "movie",
             "release_date": "2026-10-05"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Mayday",
+          "tmdb": {
+            "id": 1137844,
+            "media_type": "movie",
+            "release_date": "2026-09-03"
           }
         },
         {
@@ -278,57 +278,57 @@
         },
         {
           "rank": 8,
-          "title": "Snoopy Presents: 12 Days of Snoopy",
-          "tmdb": {
-            "id": 1780407,
-            "media_type": "movie",
-            "release_date": "2026-11-12"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Ghosted",
-          "tmdb": {
-            "id": 868759,
-            "media_type": "movie",
-            "release_date": "2023-04-18"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Napoleon",
           "tmdb": {
             "id": 753342,
             "media_type": "movie",
             "release_date": "2023-11-22"
           }
+        },
+        {
+          "rank": 9,
+          "title": "A Charlie Brown Christmas",
+          "tmdb": {
+            "id": 13187,
+            "media_type": "movie",
+            "release_date": "1965-12-09"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Ghosted",
+          "tmdb": {
+            "id": 868759,
+            "media_type": "movie",
+            "release_date": "2023-04-18"
+          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Vietnam on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Vietnam on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "12 12 12",
-          "tmdb": {
-            "id": 254630,
-            "media_type": "tv",
-            "release_date": "2026-11-12"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Monarch: Legacy of Monsters",
           "tmdb": {
             "id": 202411,
             "media_type": "tv",
             "release_date": "2023-11-16"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "12 12 12",
+          "tmdb": {
+            "id": 254630,
+            "media_type": "tv",
+            "release_date": "2026-11-12"
           }
         },
         {
@@ -342,24 +342,6 @@
         },
         {
           "rank": 4,
-          "title": "Slow Horses",
-          "tmdb": {
-            "id": 95480,
-            "media_type": "tv",
-            "release_date": "2022-04-01"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Ted Lasso",
-          "tmdb": {
-            "id": 97546,
-            "media_type": "tv",
-            "release_date": "2020-08-14"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Invasion",
           "tmdb": {
             "id": 127235,
@@ -368,16 +350,7 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Severance",
-          "tmdb": {
-            "id": 95396,
-            "media_type": "tv",
-            "release_date": "2022-02-17"
-          }
-        },
-        {
-          "rank": 8,
+          "rank": 5,
           "title": "Timberlake",
           "tmdb": {
             "id": 343253,
@@ -386,31 +359,58 @@
           }
         },
         {
+          "rank": 6,
+          "title": "Slow Horses",
+          "tmdb": {
+            "id": 95480,
+            "media_type": "tv",
+            "release_date": "2022-04-01"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Ted Lasso",
+          "tmdb": {
+            "id": 97546,
+            "media_type": "tv",
+            "release_date": "2020-08-14"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Severance",
+          "tmdb": {
+            "id": 95396,
+            "media_type": "tv",
+            "release_date": "2022-02-17"
+          }
+        },
+        {
           "rank": 9,
+          "title": "Stick",
+          "tmdb": {
+            "id": 248830,
+            "media_type": "tv",
+            "release_date": "2025-06-03"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Nocturne",
           "tmdb": {
             "id": 292741,
             "media_type": "tv",
             "release_date": "2026-10-29"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Dark Matter",
-          "tmdb": {
-            "id": 62425,
-            "media_type": "tv",
-            "release_date": "2015-06-12"
-          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Vietnam on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Vietnam on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -433,15 +433,20 @@
         },
         {
           "rank": 3,
-          "title": "Harry Potter and the Philosopher's Stone",
+          "title": "Project Hail Mary",
           "tmdb": {
-            "id": 671,
+            "id": 687163,
             "media_type": "movie",
-            "release_date": "2001-11-16"
+            "release_date": "2026-03-15"
           }
         },
         {
           "rank": 4,
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
+        },
+        {
+          "rank": 5,
           "title": "Dune",
           "tmdb": {
             "id": 438631,
@@ -450,21 +455,12 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Harry Potter and the Goblet of Fire",
-          "tmdb": {
-            "id": 674,
-            "media_type": "movie",
-            "release_date": "2005-11-16"
-          }
-        },
-        {
           "rank": 6,
-          "title": "Harry Potter and the Prisoner of Azkaban",
+          "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
-            "id": 673,
+            "id": 672,
             "media_type": "movie",
-            "release_date": "2004-05-31"
+            "release_date": "2002-11-13"
           }
         },
         {
@@ -487,20 +483,20 @@
         },
         {
           "rank": 9,
-          "title": "Harry Potter and the Chamber of Secrets",
+          "title": "Harry Potter and the Goblet of Fire",
           "tmdb": {
-            "id": 672,
+            "id": 674,
             "media_type": "movie",
-            "release_date": "2002-11-13"
+            "release_date": "2005-11-16"
           }
         },
         {
           "rank": 10,
-          "title": "Heart of the Beast",
+          "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
-            "id": 1263337,
+            "id": 673,
             "media_type": "movie",
-            "release_date": "2026-09-23"
+            "release_date": "2004-05-31"
           }
         }
       ]

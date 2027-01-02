@@ -1,29 +1,38 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/mexico/",
-  "page_title": "TOP 10 on Streaming in Mexico on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Mexico on January 2, 2027",
   "region": "mexico",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:02:11.736519+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:24:07.240313+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Mexico on December 29, 2026",
+      "heading": "TOP Movies on Netflix in Mexico on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Superman",
+          "title": "Repentance",
           "tmdb": {
-            "id": 1061474,
+            "id": 80920,
             "media_type": "movie",
-            "release_date": "2025-07-09"
+            "release_date": "2014-02-28"
           }
         },
         {
           "rank": 2,
+          "title": "Sonic the Hedgehog 2",
+          "tmdb": {
+            "id": 675353,
+            "media_type": "movie",
+            "release_date": "2022-03-30"
+          }
+        },
+        {
+          "rank": 3,
           "title": "The Grinch",
           "tmdb": {
             "id": 360920,
@@ -32,30 +41,21 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
+          "title": "Superman",
+          "tmdb": {
+            "id": 1061474,
+            "media_type": "movie",
+            "release_date": "2025-07-09"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Give Me Some Sugah",
           "tmdb": {
             "id": 1559982,
             "media_type": "movie",
             "release_date": "2026-12-16"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-          "tmdb": {
-            "id": 1457866,
-            "media_type": "movie",
-            "release_date": "2026-11-24"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Mission: Cross 2",
-          "tmdb": {
-            "id": 1579433,
-            "media_type": "movie",
-            "release_date": "2026-12-25"
           }
         },
         {
@@ -69,24 +69,15 @@
         },
         {
           "rank": 7,
-          "title": "Proxies",
+          "title": "Despicable Me 4",
           "tmdb": {
-            "id": 1623160,
+            "id": 519182,
             "media_type": "movie",
-            "release_date": "2026-12-11"
+            "release_date": "2024-06-20"
           }
         },
         {
           "rank": 8,
-          "title": "Top Gun: Maverick",
-          "tmdb": {
-            "id": 361743,
-            "media_type": "movie",
-            "release_date": "2022-05-21"
-          }
-        },
-        {
-          "rank": 9,
           "title": "How the Grinch Stole Christmas",
           "tmdb": {
             "id": 8871,
@@ -95,22 +86,31 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Despicable Me 4",
+          "rank": 9,
+          "title": "Shrek",
           "tmdb": {
-            "id": 519182,
+            "id": 808,
             "media_type": "movie",
-            "release_date": "2024-06-20"
+            "release_date": "2001-05-18"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Mission: Cross 2",
+          "tmdb": {
+            "id": 1579433,
+            "media_type": "movie",
+            "release_date": "2026-12-25"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Mexico on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in Mexico on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -124,15 +124,6 @@
         },
         {
           "rank": 2,
-          "title": "Emily in Paris",
-          "tmdb": {
-            "id": 82596,
-            "media_type": "tv",
-            "release_date": "2020-10-02"
-          }
-        },
-        {
-          "rank": 3,
           "title": "From",
           "tmdb": {
             "id": 124364,
@@ -141,16 +132,16 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Raw",
+          "rank": 3,
+          "title": "Emily in Paris",
           "tmdb": {
-            "id": 4656,
+            "id": 82596,
             "media_type": "tv",
-            "release_date": "1993-01-11"
+            "release_date": "2020-10-02"
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Alicia's Law",
           "tmdb": {
             "id": 338562,
@@ -159,12 +150,21 @@
           }
         },
         {
-          "rank": 6,
-          "title": "The Murder of JonBenét Ramsey",
+          "rank": 5,
+          "title": "The Åre Murders",
           "tmdb": {
-            "id": 270596,
+            "id": 224021,
             "media_type": "tv",
-            "release_date": "2026-12-10"
+            "release_date": "2025-02-06"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Rick and Morty",
+          "tmdb": {
+            "id": 60625,
+            "media_type": "tv",
+            "release_date": "2013-12-02"
           }
         },
         {
@@ -178,6 +178,15 @@
         },
         {
           "rank": 8,
+          "title": "The Murder of JonBenét Ramsey",
+          "tmdb": {
+            "id": 270596,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
+          }
+        },
+        {
+          "rank": 9,
           "title": "The Patrick Star Show",
           "tmdb": {
             "id": 126824,
@@ -186,231 +195,22 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Purple Dahlia",
-          "tmdb": {
-            "id": 297430,
-            "media_type": "tv",
-            "release_date": "2026-12-24"
-          }
-        },
-        {
           "rank": 10,
-          "title": "The Åre Murders",
+          "title": "Between Lands",
           "tmdb": {
-            "id": 224021,
+            "id": 233592,
             "media_type": "tv",
-            "release_date": "2025-02-06"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "netflix.kids-movies",
-      "heading": "TOP Kids Movies on Netflix in Mexico on December 29, 2026",
-      "category": "kids movies",
-      "platform": "Netflix",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "The Grinch",
-          "tmdb": {
-            "id": 360920,
-            "media_type": "movie",
-            "release_date": "2018-11-08"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "How the Grinch Stole Christmas",
-          "tmdb": {
-            "id": 8871,
-            "media_type": "movie",
-            "release_date": "2000-11-17"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Despicable Me 4",
-          "tmdb": {
-            "id": 519182,
-            "media_type": "movie",
-            "release_date": "2024-06-20"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Ray Gunn",
-          "tmdb": {
-            "id": 940009,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Shrek",
-          "tmdb": {
-            "id": 808,
-            "media_type": "movie",
-            "release_date": "2001-05-18"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Steps",
-          "tmdb": {
-            "id": 1595124,
-            "media_type": "movie",
-            "release_date": "2026-11-20"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Shrek 2",
-          "tmdb": {
-            "id": 809,
-            "media_type": "movie",
-            "release_date": "2004-05-19"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Ferdinand",
-          "tmdb": {
-            "id": 364689,
-            "media_type": "movie",
-            "release_date": "2017-12-09"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Rio",
-          "tmdb": {
-            "id": 46195,
-            "media_type": "movie",
-            "release_date": "2011-04-03"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Rio 2",
-          "tmdb": {
-            "id": 172385,
-            "media_type": "movie",
-            "release_date": "2014-03-19"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "netflix.kids-tv-shows",
-      "heading": "TOP Kids TV Shows on Netflix in Mexico on December 29, 2026",
-      "category": "kids tv shows",
-      "platform": "Netflix",
-      "date": "December 29, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "The Patrick Star Show",
-          "tmdb": {
-            "id": 126824,
-            "media_type": "tv",
-            "release_date": "2021-07-09"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "The Boss Baby: Christmas Bonus",
-          "tmdb": {
-            "id": 1045944,
-            "media_type": "movie",
-            "release_date": "2022-12-06"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Masha and the Bear",
-          "tmdb": {
-            "id": 46080,
-            "media_type": "tv",
-            "release_date": "2009-01-07"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Peppa Pig",
-          "tmdb": {
-            "id": 12225,
-            "media_type": "tv",
-            "release_date": "2004-05-31"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Salish's 12 Games of Christmas",
-          "tmdb": {
-            "id": 341600,
-            "media_type": "tv",
-            "release_date": "2026-11-28"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Plim Plim, A Hero's heart",
-          "tmdb": {
-            "id": 59172,
-            "media_type": "tv",
-            "release_date": "2011-09-21"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Sheriff Labrador",
-          "tmdb": {
-            "id": 219799,
-            "media_type": "tv",
-            "release_date": "2022-10-20"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Hot Wheels Let's Race: Attack of the T-Rex",
-          "tmdb": {
-            "id": 1802674,
-            "media_type": "movie",
-            "release_date": "2026-10-20"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Danny Go!",
-          "tmdb": {
-            "id": 258124,
-            "media_type": "tv",
-            "release_date": "2019-08-21"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Man Vs Baby",
-          "tmdb": {
-            "id": 279601,
-            "media_type": "tv",
-            "release_date": "2025-12-11"
+            "release_date": "2023-09-10"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in Mexico on December 29, 2026",
+      "heading": "TOP Movies on HBO Max in Mexico on January 2, 2027",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -433,15 +233,6 @@
         },
         {
           "rank": 3,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
@@ -450,16 +241,12 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Practical Magic 2",
-          "tmdb": {
-            "id": 1302904,
-            "media_type": "movie",
-            "release_date": "2026-09-09"
-          }
+          "rank": 4,
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
             "id": 672,
@@ -468,7 +255,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
             "id": 673,
@@ -477,7 +264,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "Harry Potter and the Goblet of Fire",
           "tmdb": {
             "id": 674,
@@ -486,31 +273,40 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Dune",
+          "rank": 8,
+          "title": "Practical Magic 2",
           "tmdb": {
-            "id": 438631,
+            "id": 1302904,
             "media_type": "movie",
-            "release_date": "2021-09-15"
+            "release_date": "2026-09-09"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Harry Potter and the Order of the Phoenix",
+          "tmdb": {
+            "id": 675,
+            "media_type": "movie",
+            "release_date": "2007-07-08"
           }
         },
         {
           "rank": 10,
-          "title": "The Super Mario Galaxy Movie",
+          "title": "Harry Potter and the Half-Blood Prince",
           "tmdb": {
-            "id": 1226863,
+            "id": 767,
             "media_type": "movie",
-            "release_date": "2026-04-01"
+            "release_date": "2009-07-15"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in Mexico on December 29, 2026",
+      "heading": "TOP TV Shows on HBO Max in Mexico on January 2, 2027",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -533,24 +329,6 @@
         },
         {
           "rank": 3,
-          "title": "Pesadilla en la Cocina México",
-          "tmdb": {
-            "id": 343945,
-            "media_type": "tv",
-            "release_date": "2026-11-26"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Georgie & Mandy's First Marriage",
-          "tmdb": {
-            "id": 243875,
-            "media_type": "tv",
-            "release_date": "2024-10-17"
-          }
-        },
-        {
-          "rank": 5,
           "title": "La Promesa",
           "tmdb": {
             "id": 212907,
@@ -559,25 +337,16 @@
           }
         },
         {
-          "rank": 6,
-          "title": "The Gilded Age",
+          "rank": 4,
+          "title": "Pesadilla en la Cocina México",
           "tmdb": {
-            "id": 81723,
+            "id": 343945,
             "media_type": "tv",
-            "release_date": "2022-01-24"
+            "release_date": "2026-11-26"
           }
         },
         {
-          "rank": 7,
-          "title": "Dragon Ball Super: Beerus",
-          "tmdb": {
-            "id": 312359,
-            "media_type": "tv",
-            "release_date": "2026-10-11"
-          }
-        },
-        {
-          "rank": 8,
+          "rank": 5,
           "title": "Leyla",
           "tmdb": {
             "id": 259812,
@@ -586,7 +355,16 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 6,
+          "title": "Georgie & Mandy's First Marriage",
+          "tmdb": {
+            "id": 243875,
+            "media_type": "tv",
+            "release_date": "2024-10-17"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Wild Heart",
           "tmdb": {
             "id": 231503,
@@ -595,22 +373,40 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Mother",
+          "rank": 8,
+          "title": "Like Water for Chocolate",
           "tmdb": {
-            "id": 34633,
+            "id": 235635,
             "media_type": "tv",
-            "release_date": "2010-04-14"
+            "release_date": "2024-11-03"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Gilded Age",
+          "tmdb": {
+            "id": 81723,
+            "media_type": "tv",
+            "release_date": "2022-01-24"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Dragon Ball Super: Beerus",
+          "tmdb": {
+            "id": 312359,
+            "media_type": "tv",
+            "release_date": "2026-10-11"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in Mexico on December 29, 2026",
+      "heading": "TOP Movies on Disney+ in Mexico on January 2, 2027",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -633,20 +429,20 @@
         },
         {
           "rank": 3,
-          "title": "Un mal partido",
-          "tmdb": {
-            "id": 1785139,
-            "media_type": "movie",
-            "release_date": "2026-10-08"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Avengers: Infinity War",
           "tmdb": {
             "id": 299536,
             "media_type": "movie",
             "release_date": "2018-04-25"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Un mal partido",
+          "tmdb": {
+            "id": 1785139,
+            "media_type": "movie",
+            "release_date": "2026-10-08"
           }
         },
         {
@@ -660,15 +456,6 @@
         },
         {
           "rank": 6,
-          "title": "The Avengers",
-          "tmdb": {
-            "id": 24428,
-            "media_type": "movie",
-            "release_date": "2012-04-25"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Avengers: Endgame",
           "tmdb": {
             "id": 299534,
@@ -677,7 +464,25 @@
           }
         },
         {
+          "rank": 7,
+          "title": "Ratatouille",
+          "tmdb": {
+            "id": 2062,
+            "media_type": "movie",
+            "release_date": "2007-06-28"
+          }
+        },
+        {
           "rank": 8,
+          "title": "The Avengers",
+          "tmdb": {
+            "id": 24428,
+            "media_type": "movie",
+            "release_date": "2012-04-25"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Deadpool & Wolverine",
           "tmdb": {
             "id": 533535,
@@ -686,31 +491,22 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Fantastic 4: First Steps",
-          "tmdb": {
-            "id": 617126,
-            "media_type": "movie",
-            "release_date": "2025-07-23"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Ratatouille",
+          "title": "Avengers: Age of Ultron",
           "tmdb": {
-            "id": 2062,
+            "id": 99861,
             "media_type": "movie",
-            "release_date": "2007-06-28"
+            "release_date": "2015-04-22"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in Mexico on December 29, 2026",
+      "heading": "TOP TV Shows on Disney+ in Mexico on January 2, 2027",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -733,33 +529,6 @@
         },
         {
           "rank": 3,
-          "title": "The Remarried Empress",
-          "tmdb": {
-            "id": 279246,
-            "media_type": "tv",
-            "release_date": "2026-11-03"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "VisionQuest",
-          "tmdb": {
-            "id": 213375,
-            "media_type": "tv",
-            "release_date": "2026-10-13"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Percy Jackson and the Olympians",
-          "tmdb": {
-            "id": 103540,
-            "media_type": "tv",
-            "release_date": "2023-12-19"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Bluey",
           "tmdb": {
             "id": 82728,
@@ -768,25 +537,34 @@
           }
         },
         {
+          "rank": 4,
+          "title": "The Remarried Empress",
+          "tmdb": {
+            "id": 279246,
+            "media_type": "tv",
+            "release_date": "2026-11-03"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Bluey Compilations",
+          "tmdb": {
+            "id": 328337,
+            "media_type": "tv",
+            "release_date": "2026-07-02"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "VisionQuest",
+          "tmdb": {
+            "id": 213375,
+            "media_type": "tv",
+            "release_date": "2026-10-13"
+          }
+        },
+        {
           "rank": 7,
-          "title": "Tokyo Revengers",
-          "tmdb": {
-            "id": 105009,
-            "media_type": "tv",
-            "release_date": "2021-04-11"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Malcolm in the Middle",
-          "tmdb": {
-            "id": 2004,
-            "media_type": "tv",
-            "release_date": "2000-01-09"
-          }
-        },
-        {
-          "rank": 9,
           "title": "The Simpsons",
           "tmdb": {
             "id": 456,
@@ -795,71 +573,44 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Bluey Compilations",
+          "rank": 8,
+          "title": "Percy Jackson and the Olympians",
           "tmdb": {
-            "id": 328337,
+            "id": 103540,
             "media_type": "tv",
-            "release_date": "2026-07-02"
+            "release_date": "2023-12-19"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Malcolm in the Middle",
+          "tmdb": {
+            "id": 2004,
+            "media_type": "tv",
+            "release_date": "2000-01-09"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Miraculous: Tales of Ladybug & Cat Noir",
+          "tmdb": {
+            "id": 65334,
+            "media_type": "tv",
+            "release_date": "2015-10-19"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.overall",
-      "heading": "TOP Overall on Amazon Prime in Mexico on December 29, 2026",
+      "heading": "TOP Overall on Amazon Prime in Mexico on January 2, 2027",
       "category": "overall",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Verity",
-          "tmdb": {
-            "id": 1283515,
-            "media_type": "movie",
-            "release_date": "2026-09-30"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "57 Seconds",
-          "tmdb": {
-            "id": 937249,
-            "media_type": "movie",
-            "release_date": "2023-09-29"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Runner",
-          "tmdb": {
-            "id": 1377237,
-            "media_type": "movie",
-            "release_date": "2026-09-07"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "The Man with the Bag",
-          "tmdb": {
-            "id": 1137888,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Yo soy Betty, la fea",
-          "tmdb": {
-            "id": 16286,
-            "media_type": "tv",
-            "release_date": "1999-10-25"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Beast Games",
           "tmdb": {
             "id": 249522,
@@ -868,49 +619,90 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Maxton Hall - The World Between Us",
+          "rank": 2,
+          "title": "Yo soy Betty, la fea",
           "tmdb": {
-            "id": 250670,
+            "id": 16286,
             "media_type": "tv",
-            "release_date": "2024-05-09"
+            "release_date": "1999-10-25"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Verity",
+          "tmdb": {
+            "id": 1283515,
+            "media_type": "movie",
+            "release_date": "2026-09-30"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Weekend in Taipei",
+          "tmdb": {
+            "id": 1167271,
+            "media_type": "movie",
+            "release_date": "2024-09-19"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Runner",
+          "tmdb": {
+            "id": 1377237,
+            "media_type": "movie",
+            "release_date": "2026-09-07"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "57 Seconds",
+          "tmdb": {
+            "id": 937249,
+            "media_type": "movie",
+            "release_date": "2023-09-29"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Man with the Bag",
+          "tmdb": {
+            "id": 1137888,
+            "media_type": "movie",
+            "release_date": "2026-12-02"
           }
         },
         {
           "rank": 8,
-          "title": "De viaje con los Derbez",
+          "title": "The Beekeeper",
           "tmdb": {
-            "id": 94667,
-            "media_type": "tv",
-            "release_date": "2019-10-18"
+            "id": 866398,
+            "media_type": "movie",
+            "release_date": "2024-01-08"
           }
         },
         {
           "rank": 9,
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
+        },
+        {
+          "rank": 10,
           "title": "Red One",
           "tmdb": {
             "id": 845781,
             "media_type": "movie",
             "release_date": "2024-10-31"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in Mexico on December 29, 2026",
+      "heading": "TOP Movies on Amazon Prime in Mexico on January 2, 2027",
       "category": "movies",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -924,11 +716,11 @@
         },
         {
           "rank": 2,
-          "title": "57 Seconds",
+          "title": "Weekend in Taipei",
           "tmdb": {
-            "id": 937249,
+            "id": 1167271,
             "media_type": "movie",
-            "release_date": "2023-09-29"
+            "release_date": "2024-09-19"
           }
         },
         {
@@ -942,6 +734,15 @@
         },
         {
           "rank": 4,
+          "title": "57 Seconds",
+          "tmdb": {
+            "id": 937249,
+            "media_type": "movie",
+            "release_date": "2023-09-29"
+          }
+        },
+        {
+          "rank": 5,
           "title": "The Man with the Bag",
           "tmdb": {
             "id": 1137888,
@@ -950,7 +751,21 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
+          "title": "The Beekeeper",
+          "tmdb": {
+            "id": 866398,
+            "media_type": "movie",
+            "release_date": "2024-01-08"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
+        },
+        {
+          "rank": 8,
           "title": "Red One",
           "tmdb": {
             "id": 845781,
@@ -959,71 +774,35 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Invite",
-          "tmdb": {
-            "id": 950028,
-            "media_type": "movie",
-            "release_date": "2026-06-25"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Badh",
-          "tmdb": {
-            "id": 1383247,
-            "media_type": "movie",
-            "release_date": "2025-08-06"
-          }
-        },
-        {
           "rank": 9,
-          "title": "Sacrifice",
+          "title": "Harry Potter and the Goblet of Fire",
           "tmdb": {
-            "id": 1284186,
+            "id": 674,
             "media_type": "movie",
-            "release_date": "2026-08-12"
+            "release_date": "2005-11-16"
           }
         },
         {
           "rank": 10,
-          "title": "Karate Kid: Legends",
+          "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
-            "id": 1011477,
+            "id": 672,
             "media_type": "movie",
-            "release_date": "2025-05-08"
+            "release_date": "2002-11-13"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in Mexico on December 29, 2026",
+      "heading": "TOP TV Shows on Amazon Prime in Mexico on January 2, 2027",
       "category": "tv shows",
       "platform": "Amazon Prime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Yo soy Betty, la fea",
-          "tmdb": {
-            "id": 16286,
-            "media_type": "tv",
-            "release_date": "1999-10-25"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Beast Games",
           "tmdb": {
             "id": 249522,
@@ -1032,21 +811,30 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Maxton Hall - The World Between Us",
+          "rank": 2,
+          "title": "Yo soy Betty, la fea",
           "tmdb": {
-            "id": 250670,
+            "id": 16286,
             "media_type": "tv",
-            "release_date": "2024-05-09"
+            "release_date": "1999-10-25"
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "De viaje con los Derbez",
           "tmdb": {
             "id": 94667,
             "media_type": "tv",
             "release_date": "2019-10-18"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Maxton Hall - The World Between Us",
+          "tmdb": {
+            "id": 250670,
+            "media_type": "tv",
+            "release_date": "2024-05-09"
           }
         },
         {
@@ -1078,6 +866,15 @@
         },
         {
           "rank": 8,
+          "title": "The Five Star Weekend",
+          "tmdb": {
+            "id": 283151,
+            "media_type": "tv",
+            "release_date": "2026-07-09"
+          }
+        },
+        {
+          "rank": 9,
           "title": "The Trial",
           "tmdb": {
             "id": 228718,
@@ -1086,31 +883,22 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Love in Disguise",
-          "tmdb": {
-            "id": 303745,
-            "media_type": "tv",
-            "release_date": "2026-10-19"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Campus Drivers",
+          "title": "La oficina",
           "tmdb": {
-            "id": 303044,
+            "id": 275202,
             "media_type": "tv",
-            "release_date": "2026-11-06"
+            "release_date": "2026-03-13"
           }
         }
       ]
     },
     {
       "catalog_id": "paramount.movies",
-      "heading": "TOP Movies on Paramount+ in Mexico on December 29, 2026",
+      "heading": "TOP Movies on Paramount+ in Mexico on January 2, 2027",
       "category": "movies",
       "platform": "Paramount+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1133,42 +921,15 @@
         },
         {
           "rank": 3,
-          "title": "Off the Grid",
+          "title": "Scary Movie",
           "tmdb": {
-            "id": 1371151,
+            "id": 1273221,
             "media_type": "movie",
-            "release_date": "2025-06-27"
+            "release_date": "2026-06-03"
           }
         },
         {
           "rank": 4,
-          "title": "Aftermath",
-          "tmdb": {
-            "id": 390051,
-            "media_type": "movie",
-            "release_date": "2017-02-28"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Oscar Shaw",
-          "tmdb": {
-            "id": 1601243,
-            "media_type": "movie",
-            "release_date": "2026-01-09"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Courier",
-          "tmdb": {
-            "id": 522241,
-            "media_type": "movie",
-            "release_date": "2020-01-24"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Drive Through Fire",
           "tmdb": {
             "id": 1378742,
@@ -1177,21 +938,48 @@
           }
         },
         {
-          "rank": 8,
-          "title": "The 12 Dates of Christmas",
+          "rank": 5,
+          "title": "Aftermath",
           "tmdb": {
-            "id": 1600653,
+            "id": 390051,
             "media_type": "movie",
-            "release_date": "2026-12-31"
+            "release_date": "2017-02-28"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Oscar Shaw",
+          "tmdb": {
+            "id": 1601243,
+            "media_type": "movie",
+            "release_date": "2026-01-09"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Off the Grid",
+          "tmdb": {
+            "id": 1371151,
+            "media_type": "movie",
+            "release_date": "2025-06-27"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Courier",
+          "tmdb": {
+            "id": 522241,
+            "media_type": "movie",
+            "release_date": "2020-01-24"
           }
         },
         {
           "rank": 9,
-          "title": "Scary Movie",
+          "title": "Tuner",
           "tmdb": {
-            "id": 1273221,
+            "id": 1340206,
             "media_type": "movie",
-            "release_date": "2026-06-03"
+            "release_date": "2026-05-21"
           }
         },
         {
@@ -1207,10 +995,10 @@
     },
     {
       "catalog_id": "paramount.series",
-      "heading": "TOP TV Shows on Paramount+ in Mexico on December 29, 2026",
+      "heading": "TOP TV Shows on Paramount+ in Mexico on January 2, 2027",
       "category": "tv shows",
       "platform": "Paramount+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1224,15 +1012,6 @@
         },
         {
           "rank": 2,
-          "title": "South Park",
-          "tmdb": {
-            "id": 2190,
-            "media_type": "tv",
-            "release_date": "1997-08-13"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Frisco King",
           "tmdb": {
             "id": 296244,
@@ -1241,52 +1020,7 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Dexter",
-          "tmdb": {
-            "id": 1405,
-            "media_type": "tv",
-            "release_date": "2006-10-01"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Yellowstone",
-          "tmdb": {
-            "id": 73586,
-            "media_type": "tv",
-            "release_date": "2018-06-20"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "MobLand",
-          "tmdb": {
-            "id": 247718,
-            "media_type": "tv",
-            "release_date": "2025-03-30"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Sheriff Country",
-          "tmdb": {
-            "id": 253391,
-            "media_type": "tv",
-            "release_date": "2025-10-17"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Marshals",
-          "tmdb": {
-            "id": 290856,
-            "media_type": "tv",
-            "release_date": "2026-03-01"
-          }
-        },
-        {
-          "rank": 9,
+          "rank": 3,
           "title": "Dexter: Resurrection",
           "tmdb": {
             "id": 259909,
@@ -1295,22 +1029,76 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 4,
+          "title": "South Park",
+          "tmdb": {
+            "id": 2190,
+            "media_type": "tv",
+            "release_date": "1997-08-13"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "MobLand",
+          "tmdb": {
+            "id": 247718,
+            "media_type": "tv",
+            "release_date": "2025-03-30"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Yellowstone",
+          "tmdb": {
+            "id": 73586,
+            "media_type": "tv",
+            "release_date": "2018-06-20"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Dexter",
+          "tmdb": {
+            "id": 1405,
+            "media_type": "tv",
+            "release_date": "2006-10-01"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Lioness",
           "tmdb": {
             "id": 113962,
             "media_type": "tv",
             "release_date": "2023-07-23"
           }
+        },
+        {
+          "rank": 9,
+          "title": "Marshals",
+          "tmdb": {
+            "id": 290856,
+            "media_type": "tv",
+            "release_date": "2026-03-01"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Sheriff Country",
+          "tmdb": {
+            "id": 253391,
+            "media_type": "tv",
+            "release_date": "2025-10-17"
+          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Mexico on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Mexico on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1351,20 +1139,20 @@
         },
         {
           "rank": 5,
+          "title": "Mayday",
+          "tmdb": {
+            "id": 1137844,
+            "media_type": "movie",
+            "release_date": "2026-09-03"
+          }
+        },
+        {
+          "rank": 6,
           "title": "The Proposal",
           "tmdb": {
             "id": 18240,
             "media_type": "movie",
             "release_date": "2009-06-02"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Snoopy Presents: 12 Days of Snoopy",
-          "tmdb": {
-            "id": 1780407,
-            "media_type": "movie",
-            "release_date": "2026-11-12"
           }
         },
         {
@@ -1378,39 +1166,39 @@
         },
         {
           "rank": 8,
-          "title": "Spider-Man: Far from Home",
+          "title": "Men in Black",
           "tmdb": {
-            "id": 429617,
+            "id": 607,
             "media_type": "movie",
-            "release_date": "2019-06-28"
+            "release_date": "1997-07-02"
           }
         },
         {
           "rank": 9,
-          "title": "Spirited",
+          "title": "Snoopy Presents: 12 Days of Snoopy",
           "tmdb": {
-            "id": 632856,
+            "id": 1780407,
             "media_type": "movie",
-            "release_date": "2022-11-10"
+            "release_date": "2026-11-12"
           }
         },
         {
           "rank": 10,
-          "title": "A Charlie Brown Christmas",
+          "title": "The Family Plan 2",
           "tmdb": {
-            "id": 13187,
+            "id": 1363123,
             "media_type": "movie",
-            "release_date": "1965-12-09"
+            "release_date": "2025-11-11"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Mexico on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Mexico on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1433,15 +1221,6 @@
         },
         {
           "rank": 3,
-          "title": "12 12 12",
-          "tmdb": {
-            "id": 254630,
-            "media_type": "tv",
-            "release_date": "2026-11-12"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Ted Lasso",
           "tmdb": {
             "id": 97546,
@@ -1450,16 +1229,16 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Timberlake",
+          "rank": 4,
+          "title": "12 12 12",
           "tmdb": {
-            "id": 343253,
+            "id": 254630,
             "media_type": "tv",
-            "release_date": "2026-12-10"
+            "release_date": "2026-11-12"
           }
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "Silo",
           "tmdb": {
             "id": 125988,
@@ -1468,12 +1247,21 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "Bad Monkey",
           "tmdb": {
             "id": 130853,
             "media_type": "tv",
             "release_date": "2024-08-13"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Timberlake",
+          "tmdb": {
+            "id": 343253,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
           }
         },
         {
@@ -1496,21 +1284,21 @@
         },
         {
           "rank": 10,
-          "title": "Women in Blue",
+          "title": "Slow Horses",
           "tmdb": {
-            "id": 253983,
+            "id": 95480,
             "media_type": "tv",
-            "release_date": "2024-07-30"
+            "release_date": "2022-04-01"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon.movies",
-      "heading": "TOP Movies on Amazon in Mexico on December 29, 2026",
+      "heading": "TOP Movies on Amazon in Mexico on January 2, 2027",
       "category": "movies",
       "platform": "Amazon",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1533,6 +1321,24 @@
         },
         {
           "rank": 3,
+          "title": "Ghost Soldier",
+          "tmdb": {
+            "id": 1562642,
+            "media_type": "movie",
+            "release_date": "2026-11-04"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Resident Evil",
+          "tmdb": {
+            "id": 1423191,
+            "media_type": "movie",
+            "release_date": "2026-09-16"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Street Fighter",
           "tmdb": {
             "id": 1153576,
@@ -1541,43 +1347,16 @@
           }
         },
         {
-          "rank": 4,
-          "title": "The Housemaid",
-          "tmdb": {
-            "id": 1368166,
-            "media_type": "movie",
-            "release_date": "2025-12-18"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Spider-Man: Brand New Day",
-          "tmdb": {
-            "id": 969681,
-            "media_type": "movie",
-            "release_date": "2026-07-29"
-          }
-        },
-        {
           "rank": 6,
-          "title": "The Hunger Games",
+          "title": "The Invite",
           "tmdb": {
-            "id": 70160,
+            "id": 950028,
             "media_type": "movie",
-            "release_date": "2012-03-12"
+            "release_date": "2026-06-25"
           }
         },
         {
           "rank": 7,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Hope",
           "tmdb": {
             "id": 1058424,
@@ -1586,31 +1365,40 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Daniel and the Fiery Furnace",
+          "rank": 8,
+          "title": "The End of Oak Street",
           "tmdb": {
-            "id": 1706702,
+            "id": 1101383,
             "media_type": "movie",
-            "release_date": "2026-09-18"
+            "release_date": "2026-08-12"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Spider-Man: Brand New Day",
+          "tmdb": {
+            "id": 969681,
+            "media_type": "movie",
+            "release_date": "2026-07-29"
           }
         },
         {
           "rank": 10,
-          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+          "title": "Obsession",
           "tmdb": {
-            "id": 695721,
+            "id": 1339713,
             "media_type": "movie",
-            "release_date": "2023-11-15"
+            "release_date": "2026-05-13"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Mexico on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Mexico on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1624,15 +1412,6 @@
         },
         {
           "rank": 2,
-          "title": "Heart of the Beast",
-          "tmdb": {
-            "id": 1263337,
-            "media_type": "movie",
-            "release_date": "2026-09-23"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Obsession",
           "tmdb": {
             "id": 1339713,
@@ -1641,7 +1420,34 @@
           }
         },
         {
+          "rank": 3,
+          "title": "Ebenezer",
+          "tmdb": {
+            "id": 1567605,
+            "media_type": "movie",
+            "release_date": "2026-11-11"
+          }
+        },
+        {
           "rank": 4,
+          "title": "Heart of the Beast",
+          "tmdb": {
+            "id": 1263337,
+            "media_type": "movie",
+            "release_date": "2026-09-23"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "I Play Rocky",
+          "tmdb": {
+            "id": 1286656,
+            "media_type": "movie",
+            "release_date": "2026-11-06"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Coyote vs. Acme",
           "tmdb": {
             "id": 1204680,
@@ -1650,7 +1456,16 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 7,
+          "title": "Digger",
+          "tmdb": {
+            "id": 1248832,
+            "media_type": "movie",
+            "release_date": "2026-09-28"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Three Steps Above Heaven",
           "tmdb": {
             "id": 61979,
@@ -1659,58 +1474,31 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 9,
+          "title": "Fall 2: Deadpoint",
+          "tmdb": {
+            "id": 1101412,
+            "media_type": "movie",
+            "release_date": "2026-09-01"
+          }
+        },
+        {
+          "rank": 10,
           "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
           "tmdb": {
             "id": 695721,
             "media_type": "movie",
             "release_date": "2023-11-15"
           }
-        },
-        {
-          "rank": 7,
-          "title": "Shrek 2",
-          "tmdb": {
-            "id": 809,
-            "media_type": "movie",
-            "release_date": "2004-05-19"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Shrek",
-          "tmdb": {
-            "id": 808,
-            "media_type": "movie",
-            "release_date": "2001-05-18"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Wildwood",
-          "tmdb": {
-            "id": 791523,
-            "media_type": "movie",
-            "release_date": "2026-10-22"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Clayface",
-          "tmdb": {
-            "id": 1400940,
-            "media_type": "movie",
-            "release_date": "2026-10-19"
-          }
         }
       ]
     },
     {
       "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in Mexico on December 29, 2026",
+      "heading": "TOP Movies on Google in Mexico on January 2, 2027",
       "category": "movies",
       "platform": "Google",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -1724,20 +1512,20 @@
         },
         {
           "rank": 2,
-          "title": "Heart of the Beast",
-          "tmdb": {
-            "id": 1263337,
-            "media_type": "movie",
-            "release_date": "2026-09-23"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Obsession",
           "tmdb": {
             "id": 1339713,
             "media_type": "movie",
             "release_date": "2026-05-13"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Heart of the Beast",
+          "tmdb": {
+            "id": 1263337,
+            "media_type": "movie",
+            "release_date": "2026-09-23"
           }
         },
         {
@@ -1796,52 +1584,25 @@
         },
         {
           "rank": 10,
-          "title": "Other Mommy",
+          "title": "Resident Evil",
           "tmdb": {
-            "id": 1400837,
+            "id": 1423191,
             "media_type": "movie",
-            "release_date": "2026-10-07"
+            "release_date": "2026-09-16"
           }
         }
       ]
     },
     {
       "catalog_id": "claro-video.movies",
-      "heading": "TOP Movies on Claro Video in Mexico on December 29, 2026",
+      "heading": "TOP Movies on Claro Video in Mexico on January 2, 2027",
       "category": "movies",
       "platform": "Claro Video",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Grinch",
-          "tmdb": {
-            "id": 360920,
-            "media_type": "movie",
-            "release_date": "2018-11-08"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "How the Grinch Stole Christmas",
-          "tmdb": {
-            "id": 8871,
-            "media_type": "movie",
-            "release_date": "2000-11-17"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "The Polar Express",
-          "tmdb": {
-            "id": 5255,
-            "media_type": "movie",
-            "release_date": "2004-11-10"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Coraline",
           "tmdb": {
             "id": 14836,
@@ -1850,16 +1611,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "The Garfield Movie",
-          "tmdb": {
-            "id": 748783,
-            "media_type": "movie",
-            "release_date": "2024-04-30"
-          }
-        },
-        {
-          "rank": 6,
+          "rank": 2,
           "title": "The Super Mario Bros. Movie",
           "tmdb": {
             "id": 502356,
@@ -1868,49 +1620,85 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Kung Fu Panda",
+          "rank": 3,
+          "title": "Hotel Transylvania 2",
           "tmdb": {
-            "id": 9502,
+            "id": 159824,
             "media_type": "movie",
-            "release_date": "2008-06-04"
+            "release_date": "2015-09-21"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Shrek the Third",
+          "tmdb": {
+            "id": 810,
+            "media_type": "movie",
+            "release_date": "2007-05-17"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Shrek Forever After",
+          "tmdb": {
+            "id": 10192,
+            "media_type": "movie",
+            "release_date": "2010-05-16"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Migration",
+          "tmdb": {
+            "id": 940551,
+            "media_type": "movie",
+            "release_date": "2023-12-06"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Rango",
+          "tmdb": {
+            "id": 44896,
+            "media_type": "movie",
+            "release_date": "2011-03-02"
           }
         },
         {
           "rank": 8,
-          "title": "Justice League",
+          "title": "How to Train Your Dragon 2",
           "tmdb": {
-            "id": 141052,
+            "id": 82702,
             "media_type": "movie",
-            "release_date": "2017-11-15"
+            "release_date": "2014-06-05"
           }
         },
         {
           "rank": 9,
-          "title": "Fred Claus",
+          "title": "The Angry Birds Movie",
           "tmdb": {
-            "id": 5375,
+            "id": 153518,
             "media_type": "movie",
-            "release_date": "2007-11-09"
+            "release_date": "2016-05-11"
           }
         },
         {
           "rank": 10,
-          "title": "Despicable Me 3",
+          "title": "Dora and the Lost City of Gold",
           "tmdb": {
-            "id": 324852,
+            "id": 499701,
             "media_type": "movie",
-            "release_date": "2017-06-15"
+            "release_date": "2019-08-08"
           }
         }
       ]
     },
     {
       "catalog_id": "claro-video.series",
-      "heading": "TOP TV Shows on Claro Video in Mexico on December 29, 2026",
+      "heading": "TOP TV Shows on Claro Video in Mexico on January 2, 2027",
       "category": "tv shows",
       "platform": "Claro Video",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -2007,28 +1795,28 @@
     },
     {
       "catalog_id": "vix.overall",
-      "heading": "TOP Overall on VIX in Mexico on December 29, 2026",
+      "heading": "TOP Overall on VIX in Mexico on January 2, 2027",
       "category": "overall",
       "platform": "VIX",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Cruzando destinos: Marruecos en el corazón",
+          "tmdb": {
+            "id": 322546,
+            "media_type": "tv",
+            "release_date": "2026-12-11"
+          }
+        },
+        {
+          "rank": 2,
           "title": "The Lord of the Skies",
           "tmdb": {
             "id": 821940,
             "media_type": "movie",
             "release_date": "2018-04-23"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Mujeres Asesinas",
-          "tmdb": {
-            "id": 37796,
-            "media_type": "tv",
-            "release_date": "2005-07-19"
           }
         },
         {
@@ -2042,11 +1830,11 @@
         },
         {
           "rank": 4,
-          "title": "Cruzando destinos: Marruecos en el corazón",
+          "title": "Mujeres Asesinas",
           "tmdb": {
-            "id": 322546,
+            "id": 37796,
             "media_type": "tv",
-            "release_date": "2026-12-11"
+            "release_date": "2005-07-19"
           }
         },
         {
@@ -2069,20 +1857,20 @@
         },
         {
           "rank": 7,
-          "title": "La rosa de Guadalupe",
-          "tmdb": {
-            "id": 30826,
-            "media_type": "tv",
-            "release_date": "2008-02-05"
-          }
-        },
-        {
-          "rank": 8,
           "title": "La familia P. Luche",
           "tmdb": {
             "id": 31072,
             "media_type": "tv",
             "release_date": "2002-08-07"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "La rosa de Guadalupe",
+          "tmdb": {
+            "id": 30826,
+            "media_type": "tv",
+            "release_date": "2008-02-05"
           }
         },
         {

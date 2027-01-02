@@ -1,20 +1,29 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/ghana/",
-  "page_title": "TOP 10 on Streaming in Ghana on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Ghana on January 2, 2027",
   "region": "ghana",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T21:59:10.790710+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:23:07.301588+00:00",
   "charts": [
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Ghana on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Ghana on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Catch Me If You Can",
+          "tmdb": {
+            "id": 640,
+            "media_type": "movie",
+            "release_date": "2002-12-16"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Matchbox the Movie",
           "tmdb": {
             "id": 1148365,
@@ -23,7 +32,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "Way of the Warrior Kid",
           "tmdb": {
             "id": 1280115,
@@ -32,7 +41,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "Ghosted",
           "tmdb": {
             "id": 868759,
@@ -41,34 +50,16 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Mayday",
-          "tmdb": {
-            "id": 1137844,
-            "media_type": "movie",
-            "release_date": "2026-09-03"
-          }
-        },
-        {
           "rank": 5,
-          "title": "Spider-Man: Far from Home",
+          "title": "The Gorge",
           "tmdb": {
-            "id": 429617,
+            "id": 950396,
             "media_type": "movie",
-            "release_date": "2019-06-28"
+            "release_date": "2025-02-13"
           }
         },
         {
           "rank": 6,
-          "title": "The Family Plan 2",
-          "tmdb": {
-            "id": 1363123,
-            "media_type": "movie",
-            "release_date": "2025-11-11"
-          }
-        },
-        {
-          "rank": 7,
           "title": "F1",
           "tmdb": {
             "id": 911430,
@@ -77,7 +68,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "Mad Max: Fury Road",
           "tmdb": {
             "id": 76341,
@@ -86,31 +77,40 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Ready Player One",
+          "rank": 8,
+          "title": "Mayday",
           "tmdb": {
-            "id": 333339,
+            "id": 1137844,
             "media_type": "movie",
-            "release_date": "2018-03-28"
+            "release_date": "2026-09-03"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Family Plan",
+          "tmdb": {
+            "id": 1029575,
+            "media_type": "movie",
+            "release_date": "2023-12-14"
           }
         },
         {
           "rank": 10,
-          "title": "The Gorge",
+          "title": "The Family Plan 2",
           "tmdb": {
-            "id": 950396,
+            "id": 1363123,
             "media_type": "movie",
-            "release_date": "2025-02-13"
+            "release_date": "2025-11-11"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Ghana on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Ghana on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -151,20 +151,20 @@
         },
         {
           "rank": 5,
+          "title": "Stick",
+          "tmdb": {
+            "id": 248830,
+            "media_type": "tv",
+            "release_date": "2025-06-03"
+          }
+        },
+        {
+          "rank": 6,
           "title": "See",
           "tmdb": {
             "id": 80752,
             "media_type": "tv",
             "release_date": "2019-11-01"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Timberlake",
-          "tmdb": {
-            "id": 343253,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
           }
         },
         {
@@ -178,15 +178,6 @@
         },
         {
           "rank": 8,
-          "title": "Stick",
-          "tmdb": {
-            "id": 248830,
-            "media_type": "tv",
-            "release_date": "2025-06-03"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Slow Horses",
           "tmdb": {
             "id": 95480,
@@ -195,26 +186,44 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "Hijack",
           "tmdb": {
             "id": 198102,
             "media_type": "tv",
             "release_date": "2023-06-28"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Foundation",
+          "tmdb": {
+            "id": 93740,
+            "media_type": "tv",
+            "release_date": "2021-09-23"
+          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Ghana on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Ghana on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Mutiny",
+          "tmdb": {
+            "id": 1288445,
+            "media_type": "movie",
+            "release_date": "2026-08-19"
+          }
+        },
+        {
+          "rank": 2,
           "title": "The Odyssey",
           "tmdb": {
             "id": 1368337,
@@ -223,7 +232,25 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
+          "title": "Coming to America",
+          "tmdb": {
+            "id": 9602,
+            "media_type": "movie",
+            "release_date": "1988-06-29"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "After",
+          "tmdb": {
+            "id": 537915,
+            "media_type": "movie",
+            "release_date": "2019-04-11"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Home Alone",
           "tmdb": {
             "id": 771,
@@ -232,75 +259,48 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Thunderbolts*",
-          "tmdb": {
-            "id": 986056,
-            "media_type": "movie",
-            "release_date": "2025-04-30"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Un funeral de locos",
-          "tmdb": {
-            "id": 1358013,
-            "media_type": "movie",
-            "release_date": "2025-04-11"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Dawn of the Planet of the Apes",
-          "tmdb": {
-            "id": 119450,
-            "media_type": "movie",
-            "release_date": "2014-07-08"
-          }
-        },
-        {
           "rank": 6,
-          "title": "Sleight",
+          "title": "The Smurfs 2",
           "tmdb": {
-            "id": 347882,
+            "id": 77931,
             "media_type": "movie",
-            "release_date": "2017-04-28"
+            "release_date": "2013-07-30"
           }
         },
         {
           "rank": 7,
-          "title": "Stomp the Yard",
+          "title": "The Fantastic 4: First Steps",
           "tmdb": {
-            "id": 1931,
+            "id": 617126,
             "media_type": "movie",
-            "release_date": "2007-05-16"
+            "release_date": "2025-07-23"
           }
         },
         {
           "rank": 8,
-          "title": "Narco Killer",
-          "tmdb": {
-            "id": 678502,
-            "media_type": "movie",
-            "release_date": "2020-01-01"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Desperate Measures",
-          "tmdb": {
-            "id": 9458,
-            "media_type": "movie",
-            "release_date": "1998-01-30"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
             "media_type": "movie",
             "release_date": "2026-07-29"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Street Fighter",
+          "tmdb": {
+            "id": 1153576,
+            "media_type": "movie",
+            "release_date": "2026-10-13"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Spider-Man: Across the Spider-Verse",
+          "tmdb": {
+            "id": 569094,
+            "media_type": "movie",
+            "release_date": "2023-05-31"
           }
         }
       ]

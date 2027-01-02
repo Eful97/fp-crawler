@@ -1,16 +1,16 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/qatar/",
-  "page_title": "TOP 10 on Streaming in Qatar on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Qatar on January 2, 2027",
   "region": "qatar",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:04:29.551700+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:24:48.393726+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Qatar on December 29, 2026",
+      "heading": "TOP Movies on Netflix in Qatar on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -24,6 +24,24 @@
         },
         {
           "rank": 2,
+          "title": "A Minecraft Movie",
+          "tmdb": {
+            "id": 950387,
+            "media_type": "movie",
+            "release_date": "2025-03-31"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Always Yours, Never Mine",
+          "tmdb": {
+            "id": 1748404,
+            "media_type": "movie",
+            "release_date": "2026-09-30"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Hail Mary",
           "tmdb": {
             "id": 1704200,
@@ -32,34 +50,7 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Cosmic Samson",
-          "tmdb": {
-            "id": 1179380,
-            "media_type": "movie",
-            "release_date": "2026-11-27"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Mission: Cross 2",
-          "tmdb": {
-            "id": 1579433,
-            "media_type": "movie",
-            "release_date": "2026-12-25"
-          }
-        },
-        {
           "rank": 5,
-          "title": "Give Me Some Sugah",
-          "tmdb": {
-            "id": 1559982,
-            "media_type": "movie",
-            "release_date": "2026-12-16"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Proxies",
           "tmdb": {
             "id": 1623160,
@@ -68,49 +59,58 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Woman in the Yard",
+          "rank": 6,
+          "title": "Mission: Cross 2",
           "tmdb": {
-            "id": 1244944,
+            "id": 1579433,
             "media_type": "movie",
-            "release_date": "2025-03-27"
+            "release_date": "2026-12-25"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Give Me Some Sugah",
+          "tmdb": {
+            "id": 1559982,
+            "media_type": "movie",
+            "release_date": "2026-12-16"
           }
         },
         {
           "rank": 8,
+          "title": "Alias Rukmini",
+          "tmdb": {
+            "id": 1713050,
+            "media_type": "movie",
+            "release_date": "2026-12-03"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Cosmic Samson",
+          "tmdb": {
+            "id": 1179380,
+            "media_type": "movie",
+            "release_date": "2026-11-27"
+          }
+        },
+        {
+          "rank": 10,
           "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
           "tmdb": {
             "id": 1457866,
             "media_type": "movie",
             "release_date": "2026-11-24"
           }
-        },
-        {
-          "rank": 9,
-          "title": "Black Bag",
-          "tmdb": {
-            "id": 1233575,
-            "media_type": "movie",
-            "release_date": "2025-03-12"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Adhure Hum Adhure Tum",
-          "tmdb": {
-            "id": 1395907,
-            "media_type": "movie",
-            "release_date": "2026-12-24"
-          }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Qatar on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in Qatar on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -142,24 +142,15 @@
         },
         {
           "rank": 4,
-          "title": "Gift",
+          "title": "Rick and Morty",
           "tmdb": {
-            "id": 314647,
+            "id": 60625,
             "media_type": "tv",
-            "release_date": "2026-04-12"
+            "release_date": "2013-12-02"
           }
         },
         {
           "rank": 5,
-          "title": "Tantara",
-          "tmdb": {
-            "id": 256726,
-            "media_type": "tv",
-            "release_date": "2026-12-11"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Trinity",
           "tmdb": {
             "id": 294607,
@@ -168,16 +159,16 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Unaccustomed Earth",
+          "rank": 6,
+          "title": "Ghosts",
           "tmdb": {
-            "id": 289729,
+            "id": 126027,
             "media_type": "tv",
-            "release_date": "2026-12-17"
+            "release_date": "2021-10-07"
           }
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "The Murder of JonBenét Ramsey",
           "tmdb": {
             "id": 270596,
@@ -186,35 +177,53 @@
           }
         },
         {
+          "rank": 8,
+          "title": "The Åre Murders",
+          "tmdb": {
+            "id": 224021,
+            "media_type": "tv",
+            "release_date": "2025-02-06"
+          }
+        },
+        {
           "rank": 9,
+          "title": "Unaccustomed Earth",
+          "tmdb": {
+            "id": 289729,
+            "media_type": "tv",
+            "release_date": "2026-12-17"
+          }
+        },
+        {
+          "rank": 10,
           "title": "From",
           "tmdb": {
             "id": 124364,
             "media_type": "tv",
             "release_date": "2022-02-20"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Raising the Cannons",
-          "tmdb": {
-            "id": 342511,
-            "media_type": "tv",
-            "release_date": "2026-12-18"
-          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Qatar on December 29, 2026",
+      "heading": "TOP Movies on Apple TV in Qatar on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "F1",
+          "tmdb": {
+            "id": 911430,
+            "media_type": "movie",
+            "release_date": "2025-06-25"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Way of the Warrior Kid",
           "tmdb": {
             "id": 1280115,
@@ -223,30 +232,21 @@
           }
         },
         {
-          "rank": 2,
-          "title": "Mayday",
-          "tmdb": {
-            "id": 1137844,
-            "media_type": "movie",
-            "release_date": "2026-09-03"
-          }
-        },
-        {
           "rank": 3,
-          "title": "The Gorge",
+          "title": "The Instigators",
           "tmdb": {
-            "id": 950396,
+            "id": 1059064,
             "media_type": "movie",
-            "release_date": "2025-02-13"
+            "release_date": "2024-08-02"
           }
         },
         {
           "rank": 4,
-          "title": "F1",
+          "title": "Greyhound",
           "tmdb": {
-            "id": 911430,
+            "id": 516486,
             "media_type": "movie",
-            "release_date": "2025-06-25"
+            "release_date": "2020-07-09"
           }
         },
         {
@@ -260,11 +260,11 @@
         },
         {
           "rank": 6,
-          "title": "Luck",
+          "title": "The Gorge",
           "tmdb": {
-            "id": 585511,
+            "id": 950396,
             "media_type": "movie",
-            "release_date": "2022-08-05"
+            "release_date": "2025-02-13"
           }
         },
         {
@@ -278,39 +278,39 @@
         },
         {
           "rank": 8,
-          "title": "The Instigators",
+          "title": "Luck",
           "tmdb": {
-            "id": 1059064,
+            "id": 585511,
             "media_type": "movie",
-            "release_date": "2024-08-02"
+            "release_date": "2022-08-05"
           }
         },
         {
           "rank": 9,
-          "title": "Greyhound",
+          "title": "The Family Plan 2",
           "tmdb": {
-            "id": 516486,
+            "id": 1363123,
             "media_type": "movie",
-            "release_date": "2020-07-09"
+            "release_date": "2025-11-11"
           }
         },
         {
           "rank": 10,
-          "title": "Wolfs",
+          "title": "The Family Plan",
           "tmdb": {
-            "id": 877817,
+            "id": 1029575,
             "media_type": "movie",
-            "release_date": "2024-09-20"
+            "release_date": "2023-12-14"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Qatar on December 29, 2026",
+      "heading": "TOP TV Shows on Apple TV in Qatar on January 2, 2027",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -360,11 +360,11 @@
         },
         {
           "rank": 6,
-          "title": "Ted Lasso",
+          "title": "Timberlake",
           "tmdb": {
-            "id": 97546,
+            "id": 343253,
             "media_type": "tv",
-            "release_date": "2020-08-14"
+            "release_date": "2026-12-10"
           }
         },
         {
@@ -378,11 +378,11 @@
         },
         {
           "rank": 8,
-          "title": "See",
+          "title": "Ted Lasso",
           "tmdb": {
-            "id": 80752,
+            "id": 97546,
             "media_type": "tv",
-            "release_date": "2019-11-01"
+            "release_date": "2020-08-14"
           }
         },
         {
@@ -407,28 +407,28 @@
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Qatar on December 29, 2026",
+      "heading": "TOP Movies on Apple TV Store in Qatar on January 2, 2027",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "The Odyssey",
+          "tmdb": {
+            "id": 1368337,
+            "media_type": "movie",
+            "release_date": "2026-07-15"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
             "media_type": "movie",
             "release_date": "2026-07-29"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Resident Evil",
-          "tmdb": {
-            "id": 1423191,
-            "media_type": "movie",
-            "release_date": "2026-09-16"
           }
         },
         {
@@ -442,33 +442,6 @@
         },
         {
           "rank": 4,
-          "title": "Home Alone 2: Lost in New York",
-          "tmdb": {
-            "id": 772,
-            "media_type": "movie",
-            "release_date": "1992-11-15"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Avengers: Infinity War",
-          "tmdb": {
-            "id": 299536,
-            "media_type": "movie",
-            "release_date": "2018-04-25"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Odyssey",
-          "tmdb": {
-            "id": 1368337,
-            "media_type": "movie",
-            "release_date": "2026-07-15"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Heart of the Beast",
           "tmdb": {
             "id": 1263337,
@@ -477,50 +450,73 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Southpaw",
+          "rank": 5,
+          "title": "Hope",
           "tmdb": {
-            "id": 307081,
+            "id": 1058424,
             "media_type": "movie",
-            "release_date": "2015-07-22"
+            "release_date": "2026-07-15"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Obsession",
+          "tmdb": {
+            "id": 1339713,
+            "media_type": "movie",
+            "release_date": "2026-05-13"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Home Alone 2: Lost in New York",
+          "tmdb": {
+            "id": 772,
+            "media_type": "movie",
+            "release_date": "1992-11-15"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+          "tmdb": {
+            "id": 695721,
+            "media_type": "movie",
+            "release_date": "2023-11-15"
           }
         },
         {
           "rank": 9,
-          "title": "Verity",
+          "title": "Disclosure Day",
           "tmdb": {
-            "id": 1283515,
+            "id": 1275779,
             "media_type": "movie",
-            "release_date": "2026-09-30"
+            "release_date": "2026-06-10"
           }
         },
         {
           "rank": 10,
-          "title": "The Super Mario Galaxy Movie",
+          "title": "Resident Evil",
           "tmdb": {
-            "id": 1226863,
+            "id": 1423191,
             "media_type": "movie",
-            "release_date": "2026-04-01"
+            "release_date": "2026-09-16"
           }
         }
       ]
     },
     {
       "catalog_id": "osn.movies",
-      "heading": "TOP Movies on OSN in Qatar on December 29, 2026",
+      "heading": "TOP Movies on OSN in Qatar on January 2, 2027",
       "category": "movies",
       "platform": "OSN",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 2,
@@ -533,24 +529,6 @@
         },
         {
           "rank": 3,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
             "id": 673,
@@ -559,12 +537,30 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 4,
           "title": "Harry Potter and the Goblet of Fire",
           "tmdb": {
             "id": 674,
             "media_type": "movie",
             "release_date": "2005-11-16"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Harry Potter and the Order of the Phoenix",
+          "tmdb": {
+            "id": 675,
+            "media_type": "movie",
+            "release_date": "2007-07-08"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Dune: Part Two",
+          "tmdb": {
+            "id": 693134,
+            "media_type": "movie",
+            "release_date": "2024-02-27"
           }
         },
         {
@@ -578,11 +574,11 @@
         },
         {
           "rank": 8,
-          "title": "Harry Potter and the Order of the Phoenix",
+          "title": "Dune",
           "tmdb": {
-            "id": 675,
+            "id": 438631,
             "media_type": "movie",
-            "release_date": "2007-07-08"
+            "release_date": "2021-09-15"
           }
         },
         {
@@ -607,10 +603,10 @@
     },
     {
       "catalog_id": "osn.series",
-      "heading": "TOP TV Shows on OSN in Qatar on December 29, 2026",
+      "heading": "TOP TV Shows on OSN in Qatar on January 2, 2027",
       "category": "tv shows",
       "platform": "OSN",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -692,21 +688,21 @@
         },
         {
           "rank": 10,
-          "title": "Harry Potter and the Philosopher's Stone: Inside the Episode",
+          "title": "The Pitt",
           "tmdb": {
-            "id": 224377,
+            "id": 250307,
             "media_type": "tv",
-            "release_date": "2026-12-25"
+            "release_date": "2025-01-09"
           }
         }
       ]
     },
     {
       "catalog_id": "shahid.movies",
-      "heading": "TOP Movies on Shahid in Qatar on December 29, 2026",
+      "heading": "TOP Movies on Shahid in Qatar on January 2, 2027",
       "category": "movies",
       "platform": "Shahid",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -720,11 +716,11 @@
         },
         {
           "rank": 2,
-          "title": "What is the matter?",
+          "title": "Masha and the Bear: Friends – At Yeti's",
           "tmdb": {
-            "id": 1513183,
+            "id": 1866426,
             "media_type": "movie",
-            "release_date": "2026-05-13"
+            "release_date": "2026-12-01"
           }
         },
         {
@@ -738,20 +734,15 @@
         },
         {
           "rank": 4,
-          "title": "Ma Waraa' Anbar El Mout",
-          "tmdb": null
-        },
-        {
-          "rank": 5,
-          "title": "Jumanji: Welcome to the Jungle",
+          "title": "What is the matter?",
           "tmdb": {
-            "id": 353486,
+            "id": 1513183,
             "media_type": "movie",
-            "release_date": "2017-12-20"
+            "release_date": "2026-05-13"
           }
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "Another One",
           "tmdb": {
             "id": 961761,
@@ -760,7 +751,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "AlGaid",
           "tmdb": {
             "id": 1231929,
@@ -769,12 +760,21 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "Jumanji: The Next Level",
           "tmdb": {
             "id": 512200,
             "media_type": "movie",
             "release_date": "2019-12-04"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Jumanji: Welcome to the Jungle",
+          "tmdb": {
+            "id": 353486,
+            "media_type": "movie",
+            "release_date": "2017-12-20"
           }
         },
         {
@@ -788,21 +788,17 @@
         },
         {
           "rank": 10,
-          "title": "A Break of Happy Moments",
-          "tmdb": {
-            "id": 1224392,
-            "media_type": "movie",
-            "release_date": "2024-04-10"
-          }
+          "title": "Ma Waraa' Anbar El Mout",
+          "tmdb": null
         }
       ]
     },
     {
       "catalog_id": "shahid.series",
-      "heading": "TOP TV Shows on Shahid in Qatar on December 29, 2026",
+      "heading": "TOP TV Shows on Shahid in Qatar on January 2, 2027",
       "category": "tv shows",
       "platform": "Shahid",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -812,51 +808,6 @@
         },
         {
           "rank": 2,
-          "title": "Sins and Roses",
-          "tmdb": {
-            "id": 300388,
-            "media_type": "tv",
-            "release_date": "2025-10-11"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Hob Aswad",
-          "tmdb": {
-            "id": 338385,
-            "media_type": "tv",
-            "release_date": "2026-10-18"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "You are the One I Love",
-          "tmdb": {
-            "id": 306215,
-            "media_type": "tv",
-            "release_date": "2026-02-12"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Underground",
-          "tmdb": {
-            "id": 309328,
-            "media_type": "tv",
-            "release_date": "2026-01-28"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Master Omur",
-          "tmdb": {
-            "id": 322280,
-            "media_type": "tv",
-            "release_date": "2026-09-27"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Far Away",
           "tmdb": {
             "id": 274556,
@@ -865,7 +816,34 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 3,
+          "title": "Master Omur",
+          "tmdb": {
+            "id": 322280,
+            "media_type": "tv",
+            "release_date": "2026-09-27"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Torn Apart",
+          "tmdb": {
+            "id": 317883,
+            "media_type": "tv",
+            "release_date": "2026-05-31"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Hob Aswad",
+          "tmdb": {
+            "id": 338385,
+            "media_type": "tv",
+            "release_date": "2026-10-18"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Dad's house",
           "tmdb": {
             "id": 309165,
@@ -874,103 +852,76 @@
           }
         },
         {
+          "rank": 7,
+          "title": "Sins and Roses",
+          "tmdb": {
+            "id": 300388,
+            "media_type": "tv",
+            "release_date": "2025-10-11"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Underground",
+          "tmdb": {
+            "id": 309328,
+            "media_type": "tv",
+            "release_date": "2026-01-28"
+          }
+        },
+        {
           "rank": 9,
-          "title": "Death Ward",
-          "tmdb": null
+          "title": "You are the One I Love",
+          "tmdb": {
+            "id": 306215,
+            "media_type": "tv",
+            "release_date": "2026-02-12"
+          }
         },
         {
           "rank": 10,
-          "title": "Torn Apart",
-          "tmdb": {
-            "id": 317883,
-            "media_type": "tv",
-            "release_date": "2026-05-31"
-          }
+          "title": "Death Ward",
+          "tmdb": null
         }
       ]
     },
     {
       "catalog_id": "starz.movies",
-      "heading": "TOP Movies on Starz in Qatar on December 29, 2026",
+      "heading": "TOP Movies on Starz in Qatar on January 2, 2027",
       "category": "movies",
       "platform": "Starz",
-      "date": "December 29, 2026",
-      "title_count": 10,
+      "date": "January 2, 2027",
+      "title_count": 9,
       "entries": [
         {
           "rank": 1,
-          "title": "Home Alone",
+          "title": "Bambi: The Reckoning",
           "tmdb": {
-            "id": 771,
+            "id": 1049942,
             "media_type": "movie",
-            "release_date": "1990-11-16"
+            "release_date": "2025-07-11"
           }
         },
         {
           "rank": 2,
-          "title": "Home Alone 2: Lost in New York",
+          "title": "Avengers: Endgame",
           "tmdb": {
-            "id": 772,
+            "id": 299534,
             "media_type": "movie",
-            "release_date": "1992-11-15"
+            "release_date": "2019-04-24"
           }
         },
         {
           "rank": 3,
-          "title": "Avengers: Infinity War",
+          "title": "Bethlehem Kudumba Unit",
           "tmdb": {
-            "id": 299536,
+            "id": 1508168,
             "media_type": "movie",
-            "release_date": "2018-04-25"
+            "release_date": "2026-08-21"
           }
         },
         {
           "rank": 4,
-          "title": "Melcow Pondicherry",
-          "tmdb": {
-            "id": 1434462,
-            "media_type": "movie",
-            "release_date": "2026-11-13"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "The Martian",
-          "tmdb": {
-            "id": 286217,
-            "media_type": "movie",
-            "release_date": "2015-09-30"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Beekeeper",
-          "tmdb": {
-            "id": 866398,
-            "media_type": "movie",
-            "release_date": "2024-01-08"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Jumanji: The Next Level",
-          "tmdb": {
-            "id": 512200,
-            "media_type": "movie",
-            "release_date": "2019-12-04"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Turbulence",
-          "tmdb": {
-            "id": 1401778,
-            "media_type": "movie",
-            "release_date": "2025-11-26"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Jumanji: Welcome to the Jungle",
           "tmdb": {
             "id": 353486,
@@ -979,40 +930,76 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Icefall",
+          "rank": 5,
+          "title": "Jumanji: The Next Level",
           "tmdb": {
-            "id": 1242501,
+            "id": 512200,
             "media_type": "movie",
-            "release_date": "2025-10-16"
+            "release_date": "2019-12-04"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Until Dawn",
+          "tmdb": {
+            "id": 1232546,
+            "media_type": "movie",
+            "release_date": "2025-04-23"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Melcow Pondicherry",
+          "tmdb": {
+            "id": 1434462,
+            "media_type": "movie",
+            "release_date": "2026-11-13"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Beekeeper",
+          "tmdb": {
+            "id": 866398,
+            "media_type": "movie",
+            "release_date": "2024-01-08"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Premalu",
+          "tmdb": {
+            "id": 1149791,
+            "media_type": "movie",
+            "release_date": "2024-02-09"
           }
         }
       ]
     },
     {
       "catalog_id": "starz.series",
-      "heading": "TOP TV Shows on Starz in Qatar on December 29, 2026",
+      "heading": "TOP TV Shows on Starz in Qatar on January 2, 2027",
       "category": "tv shows",
       "platform": "Starz",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Koffee with Karan",
+          "tmdb": {
+            "id": 14544,
+            "media_type": "tv",
+            "release_date": "2004-11-19"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Bigg Boss",
           "tmdb": {
             "id": 72908,
             "media_type": "tv",
             "release_date": "2017-06-25"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "MTV Roadies",
-          "tmdb": {
-            "id": 8426,
-            "media_type": "tv",
-            "release_date": "2003-11-03"
           }
         },
         {
@@ -1035,15 +1022,6 @@
         },
         {
           "rank": 5,
-          "title": "Koffee with Karan",
-          "tmdb": {
-            "id": 14544,
-            "media_type": "tv",
-            "release_date": "2004-11-19"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Pyaar Ka Pressure Cooker",
           "tmdb": {
             "id": 346490,
@@ -1052,21 +1030,30 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Bigg Boss",
+          "rank": 6,
+          "title": "The Court",
           "tmdb": {
-            "id": 72908,
+            "id": 331750,
             "media_type": "tv",
-            "release_date": "2017-06-25"
+            "release_date": "2026-09-04"
           }
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "Young Sheldon",
           "tmdb": {
             "id": 71728,
             "media_type": "tv",
             "release_date": "2017-09-25"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Lioness",
+          "tmdb": {
+            "id": 113962,
+            "media_type": "tv",
+            "release_date": "2023-07-23"
           }
         },
         {
@@ -1080,11 +1067,11 @@
         },
         {
           "rank": 10,
-          "title": "Ghosts",
+          "title": "Bigg Boss",
           "tmdb": {
-            "id": 126027,
+            "id": 72908,
             "media_type": "tv",
-            "release_date": "2021-10-07"
+            "release_date": "2017-06-25"
           }
         }
       ]

@@ -1,20 +1,29 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/kenya/",
-  "page_title": "TOP 10 on Streaming in Kenya on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Kenya on January 2, 2027",
   "region": "kenya",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:00:57.187711+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:23:43.896298+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Kenya on December 29, 2026",
+      "heading": "TOP Movies on Netflix in Kenya on January 2, 2027",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "One Last Shot",
+          "tmdb": {
+            "id": 1607127,
+            "media_type": "movie",
+            "release_date": "2026-09-22"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Proxies",
           "tmdb": {
             "id": 1623160,
@@ -23,21 +32,12 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "Give Me Some Sugah",
           "tmdb": {
             "id": 1559982,
             "media_type": "movie",
             "release_date": "2026-12-16"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Mission: Cross 2",
-          "tmdb": {
-            "id": 1579433,
-            "media_type": "movie",
-            "release_date": "2026-12-25"
           }
         },
         {
@@ -60,6 +60,15 @@
         },
         {
           "rank": 6,
+          "title": "Mission: Cross 2",
+          "tmdb": {
+            "id": 1579433,
+            "media_type": "movie",
+            "release_date": "2026-12-25"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Bad Day",
           "tmdb": {
             "id": 1515392,
@@ -68,21 +77,12 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Chelot",
-          "tmdb": {
-            "id": 1601174,
-            "media_type": "movie",
-            "release_date": "2026-08-27"
-          }
-        },
-        {
           "rank": 8,
-          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "title": "Revenge",
           "tmdb": {
-            "id": 1457866,
+            "id": 1620334,
             "media_type": "movie",
-            "release_date": "2026-11-24"
+            "release_date": "2026-12-23"
           }
         },
         {
@@ -107,10 +107,10 @@
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Kenya on December 29, 2026",
+      "heading": "TOP TV Shows on Netflix in Kenya on January 2, 2027",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -133,20 +133,20 @@
         },
         {
           "rank": 3,
+          "title": "Rick and Morty",
+          "tmdb": {
+            "id": 60625,
+            "media_type": "tv",
+            "release_date": "2013-12-02"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Lioness",
           "tmdb": {
             "id": 113962,
             "media_type": "tv",
             "release_date": "2023-07-23"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Love Is Blind: South Africa",
-          "tmdb": {
-            "id": 334629,
-            "media_type": "tv",
-            "release_date": "2026-12-04"
           }
         },
         {
@@ -169,15 +169,24 @@
         },
         {
           "rank": 7,
-          "title": "Unaccustomed Earth",
+          "title": "Love Is Blind: South Africa",
           "tmdb": {
-            "id": 289729,
+            "id": 334629,
             "media_type": "tv",
-            "release_date": "2026-12-17"
+            "release_date": "2026-12-04"
           }
         },
         {
           "rank": 8,
+          "title": "Between Lands",
+          "tmdb": {
+            "id": 233592,
+            "media_type": "tv",
+            "release_date": "2023-09-10"
+          }
+        },
+        {
+          "rank": 9,
           "title": "The Hunting Wives",
           "tmdb": {
             "id": 244447,
@@ -186,21 +195,12 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Million Dollar Secret: Mexico",
-          "tmdb": {
-            "id": 344510,
-            "media_type": "tv",
-            "release_date": "2026-12-18"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Between Lands",
+          "title": "Unaccustomed Earth",
           "tmdb": {
-            "id": 233592,
+            "id": 289729,
             "media_type": "tv",
-            "release_date": "2023-09-10"
+            "release_date": "2026-12-17"
           }
         }
       ]

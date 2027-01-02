@@ -1,16 +1,16 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/libya/",
-  "page_title": "TOP 10 on Streaming in Libya on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Libya on January 2, 2027",
   "region": "libya",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:01:28.390117+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:23:52.723150+00:00",
   "charts": [
     {
       "catalog_id": "shahid.movies",
-      "heading": "TOP Movies on Shahid in Libya on December 29, 2026",
+      "heading": "TOP Movies on Shahid in Libya on January 2, 2027",
       "category": "movies",
       "platform": "Shahid",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -33,11 +33,6 @@
         },
         {
           "rank": 3,
-          "title": "Ma Waraa' Anbar El Mout",
-          "tmdb": null
-        },
-        {
-          "rank": 4,
           "title": "What is the matter?",
           "tmdb": {
             "id": 1513183,
@@ -46,13 +41,18 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Shelter",
+          "rank": 4,
+          "title": "Masha and the Bear: Friends – At Yeti's",
           "tmdb": {
-            "id": 1290821,
+            "id": 1866426,
             "media_type": "movie",
-            "release_date": "2026-01-28"
+            "release_date": "2026-12-01"
           }
+        },
+        {
+          "rank": 5,
+          "title": "Ma Waraa' Anbar El Mout",
+          "tmdb": null
         },
         {
           "rank": 6,
@@ -65,24 +65,6 @@
         },
         {
           "rank": 7,
-          "title": "Ahmed & Ahmed",
-          "tmdb": {
-            "id": 1316404,
-            "media_type": "movie",
-            "release_date": "2025-07-02"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "A Break of Happy Moments",
-          "tmdb": {
-            "id": 1224392,
-            "media_type": "movie",
-            "release_date": "2024-04-10"
-          }
-        },
-        {
-          "rank": 9,
           "title": "What's the Big Deal?!",
           "tmdb": {
             "id": 1324315,
@@ -91,22 +73,40 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 8,
+          "title": "Shelter",
+          "tmdb": {
+            "id": 1290821,
+            "media_type": "movie",
+            "release_date": "2026-01-28"
+          }
+        },
+        {
+          "rank": 9,
           "title": "The Beekeeper",
           "tmdb": {
             "id": 866398,
             "media_type": "movie",
             "release_date": "2024-01-08"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Ahmed & Ahmed",
+          "tmdb": {
+            "id": 1316404,
+            "media_type": "movie",
+            "release_date": "2025-07-02"
+          }
         }
       ]
     },
     {
       "catalog_id": "shahid.series",
-      "heading": "TOP TV Shows on Shahid in Libya on December 29, 2026",
+      "heading": "TOP TV Shows on Shahid in Libya on January 2, 2027",
       "category": "tv shows",
       "platform": "Shahid",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -116,15 +116,6 @@
         },
         {
           "rank": 2,
-          "title": "Sins and Roses",
-          "tmdb": {
-            "id": 300388,
-            "media_type": "tv",
-            "release_date": "2025-10-11"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Torn Apart",
           "tmdb": {
             "id": 317883,
@@ -133,16 +124,7 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Underground",
-          "tmdb": {
-            "id": 309328,
-            "media_type": "tv",
-            "release_date": "2026-01-28"
-          }
-        },
-        {
-          "rank": 5,
+          "rank": 3,
           "title": "Master Omur",
           "tmdb": {
             "id": 322280,
@@ -151,16 +133,16 @@
           }
         },
         {
-          "rank": 6,
-          "title": "You are the One I Love",
+          "rank": 4,
+          "title": "Sins and Roses",
           "tmdb": {
-            "id": 306215,
+            "id": 300388,
             "media_type": "tv",
-            "release_date": "2026-02-12"
+            "release_date": "2025-10-11"
           }
         },
         {
-          "rank": 7,
+          "rank": 5,
           "title": "Far Away",
           "tmdb": {
             "id": 274556,
@@ -169,7 +151,16 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 6,
+          "title": "Underground",
+          "tmdb": {
+            "id": 309328,
+            "media_type": "tv",
+            "release_date": "2026-01-28"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Esref Ruya",
           "tmdb": {
             "id": 283123,
@@ -178,7 +169,7 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "The Pit",
           "tmdb": {
             "id": 74823,
@@ -187,44 +178,35 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Hob Aswad",
+          "rank": 9,
+          "title": "You are the One I Love",
           "tmdb": {
-            "id": 338385,
+            "id": 306215,
             "media_type": "tv",
-            "release_date": "2026-10-18"
+            "release_date": "2026-02-12"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Dad's house",
+          "tmdb": {
+            "id": 309165,
+            "media_type": "tv",
+            "release_date": "2026-01-11"
           }
         }
       ]
     },
     {
       "catalog_id": "starz.movies",
-      "heading": "TOP Movies on Starz in Libya on December 29, 2026",
+      "heading": "TOP Movies on Starz in Libya on January 2, 2027",
       "category": "movies",
       "platform": "Starz",
-      "date": "December 29, 2026",
-      "title_count": 10,
+      "date": "January 2, 2027",
+      "title_count": 9,
       "entries": [
         {
           "rank": 1,
-          "title": "The Knower: Younis's Return",
-          "tmdb": {
-            "id": 823353,
-            "media_type": "movie",
-            "release_date": "2021-07-12"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Love the Coopers",
-          "tmdb": {
-            "id": 333348,
-            "media_type": "movie",
-            "release_date": "2015-11-12"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Crank: High Voltage",
           "tmdb": {
             "id": 15092,
@@ -233,76 +215,81 @@
           }
         },
         {
-          "rank": 4,
-          "title": "The 12 Dates of Christmas",
-          "tmdb": {
-            "id": 1600653,
-            "media_type": "movie",
-            "release_date": "2026-12-31"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Abdu Mouta",
-          "tmdb": {
-            "id": 175195,
-            "media_type": "movie",
-            "release_date": "2012-10-23"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Joy",
-          "tmdb": {
-            "id": 274479,
-            "media_type": "movie",
-            "release_date": "2015-12-24"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Tarek's Situation",
-          "tmdb": {
-            "id": 42322,
-            "media_type": "movie",
-            "release_date": "2006-01-03"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Harley",
-          "tmdb": {
-            "id": 1095178,
-            "media_type": "movie",
-            "release_date": "2023-04-21"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "1000 Mabrouk",
-          "tmdb": {
-            "id": 44090,
-            "media_type": "movie",
-            "release_date": "2009-06-26"
-          }
-        },
-        {
-          "rank": 10,
+          "rank": 2,
           "title": "Not Me",
           "tmdb": {
             "id": 882178,
             "media_type": "movie",
             "release_date": "2018-03-01"
           }
+        },
+        {
+          "rank": 3,
+          "title": "Cash Out",
+          "tmdb": {
+            "id": 1116490,
+            "media_type": "movie",
+            "release_date": "2024-04-26"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Mama's Boy",
+          "tmdb": {
+            "id": 13167,
+            "media_type": "movie",
+            "release_date": "2007-12-14"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Man of War",
+          "tmdb": {
+            "id": 1705729,
+            "media_type": "movie",
+            "release_date": "2026-07-03"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Wicker Park",
+          "tmdb": {
+            "id": 11208,
+            "media_type": "movie",
+            "release_date": "2004-09-03"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "From Japan to Egypt",
+          "tmdb": {
+            "id": 445681,
+            "media_type": "movie",
+            "release_date": "2017-01-18"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Lion Heart",
+          "tmdb": {
+            "id": 1593388,
+            "media_type": "movie",
+            "release_date": null
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Tawaam Rouhy",
+          "tmdb": null
         }
       ]
     },
     {
       "catalog_id": "starz.series",
-      "heading": "TOP TV Shows on Starz in Libya on December 29, 2026",
+      "heading": "TOP TV Shows on Starz in Libya on January 2, 2027",
       "category": "tv shows",
       "platform": "Starz",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -316,15 +303,6 @@
         },
         {
           "rank": 2,
-          "title": "Ali Klay",
-          "tmdb": {
-            "id": 301329,
-            "media_type": "tv",
-            "release_date": "2026-02-18"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Resurrection: Ertugrul",
           "tmdb": {
             "id": 66017,
@@ -333,7 +311,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "The Shadow Team",
           "tmdb": {
             "id": 119806,
@@ -342,7 +320,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Father of the Bride",
           "tmdb": {
             "id": 13514,
@@ -351,40 +329,53 @@
           }
         },
         {
+          "rank": 5,
+          "title": "Ali Klay",
+          "tmdb": {
+            "id": 301329,
+            "media_type": "tv",
+            "release_date": "2026-02-18"
+          }
+        },
+        {
           "rank": 6,
-          "title": "Miracle Doctor",
-          "tmdb": null
-        },
-        {
-          "rank": 7,
-          "title": "Fahd The Hero",
-          "tmdb": null
-        },
-        {
-          "rank": 8,
-          "title": "Mehmed: Sultan of Conquests",
-          "tmdb": {
-            "id": 246621,
-            "media_type": "tv",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Back to Love",
-          "tmdb": {
-            "id": 195460,
-            "media_type": "tv",
-            "release_date": "2022-04-02"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Child Treatment Certificate",
           "tmdb": {
             "id": 276514,
             "media_type": "tv",
             "release_date": "2025-03-01"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Miracle Doctor",
+          "tmdb": null
+        },
+        {
+          "rank": 8,
+          "title": "Dear X",
+          "tmdb": {
+            "id": 256226,
+            "media_type": "tv",
+            "release_date": "2025-11-06"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Haqq Arab",
+          "tmdb": {
+            "id": 238077,
+            "media_type": "tv",
+            "release_date": "2024-03-11"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Phobia",
+          "tmdb": {
+            "id": 345812,
+            "media_type": "tv",
+            "release_date": "2026-12-15"
           }
         }
       ]

@@ -1,47 +1,34 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/montenegro/",
-  "page_title": "TOP 10 on Streaming in Montenegro on December 29, 2026",
+  "page_title": "TOP 10 on Streaming in Montenegro on January 2, 2027",
   "region": "montenegro",
-  "date": "December 29, 2026",
-  "scraped_at_utc": "2026-12-29T22:02:30.945736+00:00",
+  "date": "January 2, 2027",
+  "scraped_at_utc": "2027-01-02T10:24:14.554201+00:00",
   "charts": [
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in Montenegro on December 29, 2026",
+      "heading": "TOP Movies on HBO Max in Montenegro on January 2, 2027",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Harry Potter and the Philosopher's Stone",
+          "title": "Undertone",
           "tmdb": {
-            "id": 671,
+            "id": 1480387,
             "media_type": "movie",
-            "release_date": "2001-11-16"
+            "release_date": "2026-03-12"
           }
         },
         {
           "rank": 2,
-          "title": "Practical Magic 2",
-          "tmdb": {
-            "id": 1302904,
-            "media_type": "movie",
-            "release_date": "2026-09-09"
-          }
+          "title": "Harry Potter and the Philosopher&#39;s Stone",
+          "tmdb": null
         },
         {
           "rank": 3,
-          "title": "Harry Potter and the Chamber of Secrets",
-          "tmdb": {
-            "id": 672,
-            "media_type": "movie",
-            "release_date": "2002-11-13"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
             "id": 673,
@@ -50,16 +37,16 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Anora",
+          "rank": 4,
+          "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
-            "id": 1064213,
+            "id": 672,
             "media_type": "movie",
-            "release_date": "2024-10-14"
+            "release_date": "2002-11-13"
           }
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "Harry Potter and the Goblet of Fire",
           "tmdb": {
             "id": 674,
@@ -68,49 +55,58 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Killer",
+          "rank": 6,
+          "title": "Harry Potter and the Order of the Phoenix",
           "tmdb": {
-            "id": 800158,
+            "id": 675,
             "media_type": "movie",
-            "release_date": "2023-10-25"
+            "release_date": "2007-07-08"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Harry Potter and the Half-Blood Prince",
+          "tmdb": {
+            "id": 767,
+            "media_type": "movie",
+            "release_date": "2009-07-15"
           }
         },
         {
           "rank": 8,
-          "title": "Dune: Part Two",
+          "title": "Harry Potter and the Deathly Hallows: Part 1",
           "tmdb": {
-            "id": 693134,
+            "id": 12444,
             "media_type": "movie",
-            "release_date": "2024-02-27"
+            "release_date": "2010-11-17"
           }
         },
         {
           "rank": 9,
-          "title": "Tuner",
+          "title": "Harry Potter and the Deathly Hallows: Part 2",
           "tmdb": {
-            "id": 1340206,
+            "id": 12445,
             "media_type": "movie",
-            "release_date": "2026-05-21"
+            "release_date": "2011-07-12"
           }
         },
         {
           "rank": 10,
-          "title": "The Lord of the Rings: The Return of the King",
+          "title": "Practical Magic 2",
           "tmdb": {
-            "id": 122,
+            "id": 1302904,
             "media_type": "movie",
-            "release_date": "2003-12-17"
+            "release_date": "2026-09-09"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in Montenegro on December 29, 2026",
+      "heading": "TOP TV Shows on HBO Max in Montenegro on January 2, 2027",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -124,24 +120,6 @@
         },
         {
           "rank": 2,
-          "title": "Strike",
-          "tmdb": {
-            "id": 72748,
-            "media_type": "tv",
-            "release_date": "2017-08-27"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "The Gilded Age",
-          "tmdb": {
-            "id": 81723,
-            "media_type": "tv",
-            "release_date": "2022-01-24"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Silent Night",
           "tmdb": {
             "id": 305245,
@@ -150,25 +128,34 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Georgie & Mandy's First Marriage",
+          "rank": 3,
+          "title": "Making Magic",
           "tmdb": {
-            "id": 243875,
+            "id": 346891,
             "media_type": "tv",
-            "release_date": "2024-10-17"
+            "release_date": "2026-12-28"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "The Gilded Age",
+          "tmdb": {
+            "id": 81723,
+            "media_type": "tv",
+            "release_date": "2022-01-24"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Strike",
+          "tmdb": {
+            "id": 72748,
+            "media_type": "tv",
+            "release_date": "2017-08-27"
           }
         },
         {
           "rank": 6,
-          "title": "The Pitt",
-          "tmdb": {
-            "id": 250307,
-            "media_type": "tv",
-            "release_date": "2025-01-09"
-          }
-        },
-        {
-          "rank": 7,
           "title": "A Knight of the Seven Kingdoms",
           "tmdb": {
             "id": 224372,
@@ -177,53 +164,53 @@
           }
         },
         {
-          "rank": 8,
-          "title": "90 Day: The Last Resort",
+          "rank": 7,
+          "title": "The Pitt",
           "tmdb": {
-            "id": 230272,
+            "id": 250307,
             "media_type": "tv",
-            "release_date": "2023-08-14"
+            "release_date": "2025-01-09"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Georgie & Mandy's First Marriage",
+          "tmdb": {
+            "id": 243875,
+            "media_type": "tv",
+            "release_date": "2024-10-17"
           }
         },
         {
           "rank": 9,
+          "title": "Lanterns",
+          "tmdb": {
+            "id": 95350,
+            "media_type": "tv",
+            "release_date": "2026-08-16"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Andrew Tate: Toxic Empire",
           "tmdb": {
             "id": 343245,
             "media_type": "tv",
             "release_date": "2026-11-25"
           }
-        },
-        {
-          "rank": 10,
-          "title": "90 Day: Florida",
-          "tmdb": {
-            "id": 342304,
-            "media_type": "tv",
-            "release_date": "2026-12-14"
-          }
         }
       ]
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in Montenegro on December 29, 2026",
+      "heading": "TOP Movies on Disney+ in Montenegro on January 2, 2027",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Home Alone 2: Lost in New York",
-          "tmdb": {
-            "id": 772,
-            "media_type": "movie",
-            "release_date": "1992-11-15"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Home Alone",
           "tmdb": {
             "id": 771,
@@ -232,16 +219,16 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Avengers: Endgame",
+          "rank": 2,
+          "title": "Home Alone 2: Lost in New York",
           "tmdb": {
-            "id": 299534,
+            "id": 772,
             "media_type": "movie",
-            "release_date": "2019-04-24"
+            "release_date": "1992-11-15"
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Frozen",
           "tmdb": {
             "id": 109445,
@@ -250,43 +237,34 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Avatar: Fire and Ash",
+          "rank": 4,
+          "title": "Avengers: Endgame",
           "tmdb": {
-            "id": 83533,
+            "id": 299534,
             "media_type": "movie",
-            "release_date": "2025-12-17"
+            "release_date": "2019-04-24"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "The Avengers",
+          "tmdb": {
+            "id": 24428,
+            "media_type": "movie",
+            "release_date": "2012-04-25"
           }
         },
         {
           "rank": 6,
-          "title": "Home Alone 4",
+          "title": "Zootopia 2",
           "tmdb": {
-            "id": 12536,
+            "id": 1084242,
             "media_type": "movie",
-            "release_date": "2002-11-03"
+            "release_date": "2025-11-26"
           }
         },
         {
           "rank": 7,
-          "title": "Frozen II",
-          "tmdb": {
-            "id": 330457,
-            "media_type": "movie",
-            "release_date": "2019-11-20"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Home Alone 3",
-          "tmdb": {
-            "id": 9714,
-            "media_type": "movie",
-            "release_date": "1997-12-12"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Avengers: Infinity War",
           "tmdb": {
             "id": 299536,
@@ -295,22 +273,40 @@
           }
         },
         {
-          "rank": 10,
-          "title": "The Avengers",
+          "rank": 8,
+          "title": "Frozen II",
           "tmdb": {
-            "id": 24428,
+            "id": 330457,
             "media_type": "movie",
-            "release_date": "2012-04-25"
+            "release_date": "2019-11-20"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Avatar: Fire and Ash",
+          "tmdb": {
+            "id": 83533,
+            "media_type": "movie",
+            "release_date": "2025-12-17"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Avengers: Age of Ultron",
+          "tmdb": {
+            "id": 99861,
+            "media_type": "movie",
+            "release_date": "2015-04-22"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in Montenegro on December 29, 2026",
+      "heading": "TOP TV Shows on Disney+ in Montenegro on January 2, 2027",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
@@ -324,24 +320,6 @@
         },
         {
           "rank": 2,
-          "title": "Percy Jackson and the Olympians",
-          "tmdb": {
-            "id": 103540,
-            "media_type": "tv",
-            "release_date": "2023-12-19"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Loki",
-          "tmdb": {
-            "id": 84958,
-            "media_type": "tv",
-            "release_date": "2021-06-09"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Tracker",
           "tmdb": {
             "id": 211288,
@@ -350,7 +328,52 @@
           }
         },
         {
+          "rank": 3,
+          "title": "Animal Oddballs",
+          "tmdb": {
+            "id": 343816,
+            "media_type": "tv",
+            "release_date": "2026-12-26"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Percy Jackson and the Olympians",
+          "tmdb": {
+            "id": 103540,
+            "media_type": "tv",
+            "release_date": "2023-12-19"
+          }
+        },
+        {
           "rank": 5,
+          "title": "Loki",
+          "tmdb": {
+            "id": 84958,
+            "media_type": "tv",
+            "release_date": "2021-06-09"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Bluey Compilations",
+          "tmdb": {
+            "id": 328337,
+            "media_type": "tv",
+            "release_date": "2026-07-02"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "High Potential",
+          "tmdb": {
+            "id": 226637,
+            "media_type": "tv",
+            "release_date": "2024-09-17"
+          }
+        },
+        {
+          "rank": 8,
           "title": "VisionQuest",
           "tmdb": {
             "id": 213375,
@@ -359,116 +382,53 @@
           }
         },
         {
-          "rank": 6,
-          "title": "The Lowdown",
-          "tmdb": {
-            "id": 273247,
-            "media_type": "tv",
-            "release_date": "2025-09-23"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Remarried Empress",
-          "tmdb": {
-            "id": 279246,
-            "media_type": "tv",
-            "release_date": "2026-11-03"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Coven Academy",
-          "tmdb": {
-            "id": 298505,
-            "media_type": "tv",
-            "release_date": "2026-10-01"
-          }
-        },
-        {
           "rank": 9,
+          "title": "Your Friendly Neighborhood Spider-Man",
+          "tmdb": {
+            "id": 138503,
+            "media_type": "tv",
+            "release_date": "2025-01-29"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Grey's Anatomy",
           "tmdb": {
             "id": 1416,
             "media_type": "tv",
             "release_date": "2005-03-27"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Animal Oddballs",
-          "tmdb": {
-            "id": 343816,
-            "media_type": "tv",
-            "release_date": "2026-12-26"
-          }
         }
       ]
     },
     {
       "catalog_id": "skyshowtime.movies",
-      "heading": "TOP Movies on SkyShowtime in Montenegro on December 29, 2026",
+      "heading": "TOP Movies on SkyShowtime in Montenegro on January 2, 2027",
       "category": "movies",
       "platform": "SkyShowtime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Despicable Me 3",
+          "title": "Obsession",
           "tmdb": {
-            "id": 324852,
+            "id": 1339713,
             "media_type": "movie",
-            "release_date": "2017-06-15"
+            "release_date": "2026-05-13"
           }
         },
         {
           "rank": 2,
-          "title": "The Infernal Machine",
+          "title": "You, Me & Tuscany",
           "tmdb": {
-            "id": 916605,
+            "id": 1455079,
             "media_type": "movie",
-            "release_date": "2022-09-23"
+            "release_date": "2026-04-09"
           }
         },
         {
           "rank": 3,
-          "title": "Michael",
-          "tmdb": {
-            "id": 936075,
-            "media_type": "movie",
-            "release_date": "2026-04-22"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "The Super Mario Galaxy Movie",
-          "tmdb": {
-            "id": 1226863,
-            "media_type": "movie",
-            "release_date": "2026-04-01"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Despicable Me",
-          "tmdb": {
-            "id": 20352,
-            "media_type": "movie",
-            "release_date": "2010-07-08"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Allied",
-          "tmdb": {
-            "id": 369885,
-            "media_type": "movie",
-            "release_date": "2016-11-23"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Scary Movie",
           "tmdb": {
             "id": 1273221,
@@ -477,58 +437,94 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Night Patrol",
+          "rank": 4,
+          "title": "There Will Be Blood",
           "tmdb": {
-            "id": 1323625,
+            "id": 7345,
             "media_type": "movie",
-            "release_date": "2026-01-16"
+            "release_date": "2007-12-26"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Boyzone: One for the Road",
+          "tmdb": {
+            "id": 1702689,
+            "media_type": "movie",
+            "release_date": "2026-11-02"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Michael",
+          "tmdb": {
+            "id": 936075,
+            "media_type": "movie",
+            "release_date": "2026-04-22"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "American Beauty",
+          "tmdb": {
+            "id": 14,
+            "media_type": "movie",
+            "release_date": "1999-09-15"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "American Refugee",
+          "tmdb": {
+            "id": 827315,
+            "media_type": "movie",
+            "release_date": "2021-12-10"
           }
         },
         {
           "rank": 9,
-          "title": "No Country for Old Men",
+          "title": "Failure to Launch",
           "tmdb": {
-            "id": 6977,
+            "id": 6877,
             "media_type": "movie",
-            "release_date": "2007-11-09"
+            "release_date": "2006-03-10"
           }
         },
         {
           "rank": 10,
-          "title": "In Cold Light",
+          "title": "The Infernal Machine",
           "tmdb": {
-            "id": 1128377,
+            "id": 916605,
             "media_type": "movie",
-            "release_date": "2026-01-23"
+            "release_date": "2022-09-23"
           }
         }
       ]
     },
     {
       "catalog_id": "skyshowtime.series",
-      "heading": "TOP TV Shows on SkyShowtime in Montenegro on December 29, 2026",
+      "heading": "TOP TV Shows on SkyShowtime in Montenegro on January 2, 2027",
       "category": "tv shows",
       "platform": "SkyShowtime",
-      "date": "December 29, 2026",
+      "date": "January 2, 2027",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Frisco King",
-          "tmdb": {
-            "id": 296244,
-            "media_type": "tv",
-            "release_date": "2026-12-18"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Tulsa King",
           "tmdb": {
             "id": 153312,
             "media_type": "tv",
             "release_date": "2022-11-13"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Frisco King",
+          "tmdb": {
+            "id": 296244,
+            "media_type": "tv",
+            "release_date": "2026-12-18"
           }
         },
         {
@@ -542,24 +538,6 @@
         },
         {
           "rank": 4,
-          "title": "Piedone - A Cop in Naples",
-          "tmdb": {
-            "id": 276021,
-            "media_type": "tv",
-            "release_date": "2024-12-02"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Miami Vice",
-          "tmdb": {
-            "id": 1908,
-            "media_type": "tv",
-            "release_date": "1984-09-16"
-          }
-        },
-        {
-          "rank": 6,
           "title": "MobLand",
           "tmdb": {
             "id": 247718,
@@ -568,39 +546,57 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Sweetpea",
+          "rank": 5,
+          "title": "Yellowjackets",
           "tmdb": {
-            "id": 218347,
+            "id": 117488,
             "media_type": "tv",
-            "release_date": "2024-10-10"
+            "release_date": "2021-11-14"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "The F Ward",
+          "tmdb": {
+            "id": 325549,
+            "media_type": "tv",
+            "release_date": "2026-07-17"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Crime Scene Raw",
+          "tmdb": {
+            "id": 333609,
+            "media_type": "tv",
+            "release_date": "2026-08-31"
           }
         },
         {
           "rank": 8,
-          "title": "Marshals",
+          "title": "Miami Vice",
           "tmdb": {
-            "id": 290856,
+            "id": 1908,
             "media_type": "tv",
-            "release_date": "2026-03-01"
+            "release_date": "1984-09-16"
           }
         },
         {
           "rank": 9,
-          "title": "Lioness",
-          "tmdb": {
-            "id": 113962,
-            "media_type": "tv",
-            "release_date": "2023-07-23"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Yellowstone",
           "tmdb": {
             "id": 73586,
             "media_type": "tv",
             "release_date": "2018-06-20"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Dexter",
+          "tmdb": {
+            "id": 1405,
+            "media_type": "tv",
+            "release_date": "2006-10-01"
           }
         }
       ]
