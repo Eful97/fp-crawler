@@ -13,6 +13,13 @@ $tools = $PSScriptRoot
 $repo = Split-Path -Parent $tools
 Set-Location $repo
 
+# Prevent overlapping manual click / scheduled runs in the same logon session.
+$runMutex = New-Object System.Threading.Mutex($false, "FP-Crawler-Local-Update")
+if (-not $runMutex.WaitOne(0)) {
+  Write-Host "Un aggiornamento FP e' gia' in corso in questa sessione: attendi che finisca."
+  exit 0
+}
+
 $logDir = Join-Path $tools "logs"
 New-Item -ItemType Directory -Force -Path $logDir | Out-Null
 $logFile = Join-Path $logDir ("run-" + (Get-Date).ToString("yyyyMMdd-HHmmss") + ".log")
