@@ -39,3 +39,10 @@ exports/
 .catalog-state/
 catalog-publish-*/
 tmp_*.json
+
+# Local residential runner (secrets, session cookie, logs, node tools)
+tools/local.env
+tools/.cf-clearance.json
+tools/logs/
+tools/node_modules/
+tools/.browser-profile/

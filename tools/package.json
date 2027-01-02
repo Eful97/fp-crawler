@@ -1,0 +1,9 @@
+{
+  "name": "fp-crawler-local-tools",
+  "private": true,
+  "type": "module",
+  "description": "Local-only helpers that solve the FlixPatrol Cloudflare challenge from a residential IP.",
+  "dependencies": {
+    "playwright-core": "1.66.1"
+  }
+}
