@@ -68,6 +68,23 @@ try {
   $updateExit = $LASTEXITCODE
   Write-Host "update_catalogs exit code: $updateExit"
 
+  # 3b) Self-heal pass: Cloudflare answers a few scattered requests with 429.
+  #     The checkpoint makes a second pass fetch ONLY pending regions (old
+  #     valid files are retained meanwhile). One retry is enough in practice.
+  $reportPath = Join-Path $repo "exports\update\report.json"
+  if (Test-Path $reportPath) {
+    $report = Get-Content $reportPath -Raw | ConvertFrom-Json
+    $pending = @($report.pending_regions)
+    if ($pending.Count -gt 0) {
+      Write-Host "== $($pending.Count) pending region(s): cooling down 75s, then retrying only those =="
+      Start-Sleep -Seconds 75
+      & $python (Join-Path $repo "scripts\update_catalogs.py")
+      $retryExit = $LASTEXITCODE
+      Write-Host "retry update_catalogs exit code: $retryExit"
+      if ($retryExit -ne 0) { $updateExit = $retryExit }
+    }
+  }
+
   # 4) Publish whatever valid catalogs changed (partial success is intentional).
   if ($NoPublish) {
     Write-Host "== -NoPublish: catalogs updated on disk, commit/push skipped =="
